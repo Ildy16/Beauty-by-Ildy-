@@ -74,6 +74,23 @@ const labels={
   en:{eyebrow:"BEAUTY BY ILDY · DEVICES",lead:"Discover OlyLife's beauty and wellness technologies.",notice:"Explore OlyLife wellness and beauty devices, their technologies and everyday applications.",button:"Purchasing coming soon",source:"Official OlyLife product list",categories:{beauty:"Beauty",wellness:"Wellness",home:"Home environment"}},
   de:{eyebrow:"BEAUTY BY ILDY · GERÄTE",lead:"Entdecke Beauty- und Wellness-Technologien von OlyLife.",notice:"Entdecke OlyLife Wellness- und Beauty-Geräte, ihre Technologien und Anwendungsmöglichkeiten.",button:"Kauf bald verfügbar",source:"Offizielle OlyLife-Produktliste",categories:{beauty:"Beauty",wellness:"Wellness",home:"Wohnumfeld"}}
 };
+const olyWhy={
+ hu:{title:"Miért az OlyLife?",items:[
+  ["01 · RENDSZER","Nem egy készülék – egy egész rendszer","Az OlyLife a technológiákat nem különálló termékekként, hanem egy összehangolt wellnessrendszer részeiként kezeli. A THZ Tera-P90+ a kiegészítőivel együtt öt technológiát egyesít: PEMF, terahertz, vörös fény, EMS és RF."],
+  ["02 · TANÚSÍTÁS","Tesztelt, tanúsított készülékek","A gyártó szerint a készülékek szigorú teszteken mentek át, és nemzetközi szabványok szerinti tanúsítással rendelkeznek."],
+  ["03 · NEMZETKÖZI HÁTTÉR","Nemzetközi vállalat, hivatalos képviseletekkel","2022 óta működő nemzetközi wellness-technológiai vállalat, öt országban hivatalos képviseletekkel. Termékei a forgalmazók szerint több mint 80 országban elérhetők."],
+  ["04 · TECHNOLÓGIÁK","PEMF. Terahertz. Vörös fény. EMS. RF.","Több technológia, többféle felhasználásra: az otthoni relaxációtól és a testi jólléttől a szépségápolásig."]]},
+ en:{title:"Why OlyLife?",items:[
+  ["01 · SYSTEM","Not just a device – a complete system","OlyLife treats its technologies not as separate products but as parts of a coordinated wellness system. Together with its accessories, the THZ Tera-P90+ combines five technologies: PEMF, terahertz, red light, EMS and RF."],
+  ["02 · CERTIFICATION","Tested, certified devices","According to the manufacturer, the devices have passed stringent testing and are certified to international standards."],
+  ["03 · INTERNATIONAL BACKGROUND","An international company with official offices","An international wellness technology company operating since 2022, with official offices in five countries. According to its distributors, its products are available in more than 80 countries."],
+  ["04 · TECHNOLOGIES","PEMF. Terahertz. Red light. EMS. RF.","Several technologies for different uses: from relaxation at home and physical well-being to beauty care."]]},
+ de:{title:"Warum OlyLife?",items:[
+  ["01 · SYSTEM","Nicht nur ein Gerät – ein ganzes System","OlyLife behandelt seine Technologien nicht als Einzelprodukte, sondern als Teile eines abgestimmten Wellness-Systems. Mit seinem Zubehör vereint das THZ Tera-P90+ fünf Technologien: PEMF, Terahertz, Rotlicht, EMS und RF."],
+  ["02 · ZERTIFIZIERUNG","Geprüfte, zertifizierte Geräte","Laut Hersteller wurden die Geräte strengen Tests unterzogen und nach internationalen Normen zertifiziert."],
+  ["03 · INTERNATIONALER HINTERGRUND","Ein internationales Unternehmen mit offiziellen Niederlassungen","Ein seit 2022 tätiges internationales Wellness-Technologieunternehmen mit offiziellen Niederlassungen in fünf Ländern. Laut Vertriebspartnern sind die Produkte in mehr als 80 Ländern erhältlich."],
+  ["04 · TECHNOLOGIEN","PEMF. Terahertz. Rotlicht. EMS. RF.","Mehrere Technologien für verschiedene Anwendungen: von Entspannung zu Hause und körperlichem Wohlbefinden bis zur Schönheitspflege."]]}
+};
 const brandStory = {
  hu:{
   title:"Amikor a technológia találkozik a jólléttel",
@@ -96,7 +113,7 @@ export function OlyLifePage({lang="hu"}){
  const t=labels[lang]||labels.hu;
  return <main className="olyPage">
   <header className="olyHero"><p>{t.eyebrow}</p><h1>OLYLIFE</h1><div className="olyGoldRule"/><p className="olyLead">{t.lead}</p></header>
-  <div className="olyContent"><section className="olyStory" aria-labelledby="olyStoryTitle"><p className="olyStoryKicker">OLYLIFE · BEAUTY BY ILDY</p><h2 id="olyStoryTitle">{brandStory[lang]?.title||brandStory.hu.title}</h2><p className="olyStoryTagline">{brandStory[lang]?.tagline||brandStory.hu.tagline}</p><div className="olyStorySections">{(brandStory[lang]?.sections||brandStory.hu.sections).map(([heading,...paragraphs])=><section key={heading} className="olyStorySection"><h3>{heading}</h3>{paragraphs.map((paragraph)=><p key={paragraph}>{paragraph}</p>)}</section>)}</div><p className="olyStoryClosing">{brandStory[lang]?.closing||brandStory.hu.closing}</p></section><h2 className="olyCollectionTitle">{brandStory[lang]?.collection||brandStory.hu.collection}</h2>
+  <div className="olyContent"><section className="olyStory" aria-labelledby="olyStoryTitle"><p className="olyStoryKicker">OLYLIFE · BEAUTY BY ILDY</p><h2 id="olyStoryTitle">{brandStory[lang]?.title||brandStory.hu.title}</h2><p className="olyStoryTagline">{brandStory[lang]?.tagline||brandStory.hu.tagline}</p><div className="olyStorySections">{(brandStory[lang]?.sections||brandStory.hu.sections).map(([heading,...paragraphs])=><section key={heading} className="olyStorySection"><h3>{heading}</h3>{paragraphs.map((paragraph)=><p key={paragraph}>{paragraph}</p>)}</section>)}</div><section className="olyWhy" aria-labelledby="olyWhyTitle"><h2 id="olyWhyTitle">{(olyWhy[lang]||olyWhy.hu).title}</h2><div className="olyWhyGrid">{(olyWhy[lang]||olyWhy.hu).items.map(([kicker,title,text])=><article key={kicker}><small>{kicker}</small><h3>{title}</h3><p>{text}</p></article>)}</div></section><p className="olyStoryClosing">{brandStory[lang]?.closing||brandStory.hu.closing}</p></section><h2 className="olyCollectionTitle">{brandStory[lang]?.collection||brandStory.hu.collection}</h2>
    <div className="olyGrid">{products.map((p)=><article className="olyCard" key={p.name}>
     <div className="olyVisual">{p.image?<img src={p.image} alt={p.name} loading="lazy" decoding="async" onError={(event)=>{event.currentTarget.hidden=true;event.currentTarget.nextElementSibling.hidden=false}}/>:null}<div className="olyVisualFallback" hidden={Boolean(p.image)} aria-hidden="true"><span>OLYLIFE</span><strong>{p.name}</strong></div></div>
     <div className="olyCardBody"><small>{p.upcoming?(p.upcoming[lang]||p.upcoming.hu):t.categories[p.category]}</small><h2>{p.name}</h2><p>{p.desc[lang]||p.desc.hu}</p><p className="olyTech">{p.tech}</p>

@@ -358,7 +358,8 @@ article > a,
   .olyStoryClosing,
   .olyCardBody > p,
   .olyDetails p,
-  .olyDetails li
+  .olyDetails li,
+  .olyWhyGrid p
 ) {
   font-family: var(--bbi-font-body);
   font-size: 13px;
@@ -458,7 +459,8 @@ article > a,
 #root main :is(
   .huPromotionsHeading > h2,
   .olyStory > h2,
-  .olyCollectionTitle
+  .olyCollectionTitle,
+  .olyWhy > h2
 ) {
   font-family: var(--bbi-font-heading);
   font-size: var(--bbi-section-title);
@@ -470,6 +472,7 @@ article > a,
   .huPromotionCard > h3,
   .olyCardBody > h2,
   .olyStorySection h3,
+  .olyWhyGrid h3,
   .doterraCard h2,
   .brandProductCard.isInfo:not(.nuskinCard) h2,
   .productsPage .productCard h2
