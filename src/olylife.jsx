@@ -1,7 +1,8 @@
-import React from "react";
+import React,{useEffect,useState} from "react";
 import "./olylife.css";
 import { olyDetails } from "./olylifeDetails.js";
 import { TopicHero } from "./topicHero.jsx";
+import { OlyProductPage, olyProductPages } from "./olylifeProducts.jsx";
 
 const olyDetailsTranslated = {
   "OlyLife THZ Tera-P90+": {
@@ -63,7 +64,7 @@ const olyDetailsTranslated = {
 };
 
 const products = [
-  {name:"OlyLife THZ Tera-P90+",image:"https://www.olylifeint.com/Res/img/product/OLY-HCA002A.png",category:"wellness",tech:"PEMF · terahertz · RF · EMS · TENS",desc:{hu:"Komplex készülékrendszer főegységgel, Frost Age szépségápolási fejjel és Revitaluxe masszírozóval.",en:"Multi-device system with a main unit, Frost Age beauty attachment and Revitaluxe massager.",de:"Gerätesystem mit Haupteinheit, Frost-Age-Beauty-Aufsatz und Revitaluxe-Massagegerät."}},
+  {name:"OlyLife THZ Tera-P90+",page:"tera-p90-plus",price:"1 650 USD",image:"https://www.olylifeint.com/Res/img/product/OLY-HCA002A.png",category:"wellness",tech:"PEMF · terahertz · RF · EMS · TENS",desc:{hu:"Komplex készülékrendszer főegységgel, Frost Age szépségápolási fejjel és Revitaluxe masszírozóval.",en:"Multi-device system with a main unit, Frost Age beauty attachment and Revitaluxe massager.",de:"Gerätesystem mit Haupteinheit, Frost-Age-Beauty-Aufsatz und Revitaluxe-Massagegerät."}},
   {name:"OlyLife Tera-P90",image:"https://www.olylifeint.com/Main/assets/product/OLY-HCA002.png",category:"wellness",tech:"PEMF · terahertz",desc:{hu:"Elektromágneses és terahertz-technológiát alkalmazó wellnesskészülék.",en:"Wellness device using electromagnetic and terahertz technologies.",de:"Wellnessgerät mit elektromagnetischer und Terahertz-Technologie."}},
   {name:"OlyLife Shaken Massager",infographic:{hu:"/media/olylife/olylife-shaken-massager-info-hu.jpg"},image:"/media/olylife/olylife-shaken-massager.jpg",category:"beauty",tech:"7 az 1-ben: ultrahang · RF · PEMF · vörös fény · vibráció · hő · masszázs",desc:{hu:"Ülő helyzetben használható, intelligens testmasszírozó, amely 7 az 1-ben technológiát egyesít – többek között ultrahangot, rádiófrekvenciát (RF) és PEMF-et. A jövőben az Oly Watch okosórával párosítva személyre szabott, mesterséges intelligenciával támogatott használatra is alkalmas lesz; az óra később érkezik a kínálatba.",en:"An intelligent body massager used while seated, combining 7-in-1 technology – including ultrasound, radiofrequency (RF) and PEMF. In the future it can be paired with the Oly Watch smartwatch for a personalised, AI-supported experience; the watch will be added to the range later.",de:"Ein intelligentes Körpermassagegerät für die Anwendung im Sitzen, das 7-in-1-Technologie vereint – darunter Ultraschall, Radiofrequenz (RF) und PEMF. Künftig lässt es sich mit der Oly Watch Smartwatch für eine personalisierte, KI-gestützte Anwendung koppeln; die Uhr kommt später ins Sortiment."}},
   {name:"OlyLife Vitality Wand",infographic:{hu:"/media/olylife/olylife-vitality-wand-info-hu.jpg"},image:"https://www.olylifeint.com/Res/img/product/OLY-TPC003.png",category:"wellness",tech:"Kézi wellnesskészülék",desc:{hu:"Kézi készülék a márka wellness-kínálatából.",en:"Handheld wellness device from the brand range.",de:"Handgerät aus dem Wellness-Sortiment der Marke."}},
@@ -131,6 +132,11 @@ const brandStory = {
 };
 export function OlyLifePage({lang="hu"}){
  const t=labels[lang]||labels.hu;
+ const readSlug=()=>window.location.hash.replace("#","").split("/")[1]||"";
+ const [slug,setSlug]=useState(readSlug);
+ useEffect(()=>{const fn=()=>{setSlug(readSlug());};window.addEventListener("hashchange",fn);return()=>window.removeEventListener("hashchange",fn);},[]);
+ useEffect(()=>{if(olyProductPages[slug])window.scrollTo(0,0);},[slug]);
+ if(olyProductPages[slug])return <main className="olyPage"><div className="olyContent"><OlyProductPage slug={slug}/></div></main>;
  return <main className="olyPage">
   <TopicHero eyebrow={t.eyebrow} title="OLYLIFE" lead={t.lead} note={(lang==="hu"?"Hamarosan":lang==="de"?"Demnächst":"Coming soon")+" · Galaxy G1\u2011MAX · SW\u2011LITE"} backLabel={lang==="hu"?"Vissza a főoldalra":lang==="de"?"Zurück zur Startseite":"Back to home"} videoSrc="/media/olylife/olylife-hero.mp4" videoPoster="/media/olylife/olylife-hero-poster.jpg"/>
   <div className="olyContent"><section className="olyStory" aria-labelledby="olyStoryTitle"><p className="olyStoryKicker">OLYLIFE · BEAUTY BY ILDY</p><h2 id="olyStoryTitle">{brandStory[lang]?.title||brandStory.hu.title}</h2><p className="olyStoryTagline">{brandStory[lang]?.tagline||brandStory.hu.tagline}</p><div className="olyStorySections">{(brandStory[lang]?.sections||brandStory.hu.sections).map(([heading,...paragraphs])=><section key={heading} className="olyStorySection"><h3>{heading}</h3>{paragraphs.map((paragraph)=><p key={paragraph}>{paragraph}</p>)}</section>)}</div><section className="olyWhy" aria-labelledby="olyWhyTitle"><h2 id="olyWhyTitle">{(olyWhy[lang]||olyWhy.hu).title}</h2><div className="olyWhyGrid">{(olyWhy[lang]||olyWhy.hu).items.map(([kicker,title,text])=><article key={kicker}><small>{kicker}</small><h3>{title}</h3><p>{text}</p></article>)}</div></section><section className="olyTechBand" aria-labelledby="olyTechTitle"><h2 id="olyTechTitle">{(olyTech[lang]||olyTech.hu).title}</h2><div className="olyTechGrid">{(olyTech[lang]||olyTech.hu).items.map(([name,full,text,devices])=><article key={name}><strong>{name}</strong><h3>{full}</h3><p>{text}</p><p className="olyTechDevices"><span>{(olyTech[lang]||olyTech.hu).found}</span> {devices}</p></article>)}</div></section><p className="olyStoryClosing">{brandStory[lang]?.closing||brandStory.hu.closing}</p></section><h2 className="olyCollectionTitle">{brandStory[lang]?.collection||brandStory.hu.collection}</h2>
@@ -142,7 +148,7 @@ export function OlyLifePage({lang="hu"}){
     {olyDetails[p.name]&&<details className="olyDetails"><summary>{lang==="hu"?"Részletes termékismertető":lang==="de"?"Ausführliche Produktinformationen":"Detailed product information"}</summary>
     {(()=>{const detail=lang==="hu"?olyDetails[p.name]:olyDetailsTranslated[p.name]?.[lang]||olyDetails[p.name];const headings=lang==="de"?["Technologien und Funktionsweise","Funktionen und Ausstattung","Was es bietet"]:lang==="en"?["Technologies and operation","Features and design","What it offers"]:["Technológiák és működés","Funkciók és kialakítás","Amit nyújt"];return <><p>{detail.intro}</p><h3>{headings[0]}</h3><p>{detail.technology}</p><h3>{headings[1]}</h3><p>{detail.features}</p><h3>{headings[2]}</h3><p>{detail.claims}</p></>;})()}
     <a href={olyDetails[p.name].source} target="_blank" rel="noopener noreferrer">{lang==="hu"?"Hivatalos OlyLife termékadatlap":lang==="de"?"Offizielle OlyLife-Produktseite":"Official OlyLife product page"} ↗</a>
-    </details>}<span className="olyDisabled">{t.button}</span></div>
+    </details>}{p.price&&<p className="olyPrice">{p.price}</p>}{p.page?<a className="olyMore" href={"#olylife/"+p.page}>{lang==="hu"?"Részletek és ár":lang==="de"?"Details und Preis":"Details and price"}</a>:null}<span className="olyDisabled">{t.button}</span></div>
    </article>)}</div>
    <a className="olySource" href="https://www.olylifeint.com/Main/En/products.php" target="_blank" rel="noopener noreferrer">{t.source} ↗</a>
   </div>
