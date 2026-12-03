@@ -358,8 +358,7 @@ article > a,
   .olyStoryClosing,
   .olyCardBody > p,
   .olyDetails p,
-  .olyDetails li,
-  .olyFaq details p
+  .olyDetails li
 ) {
   font-family: var(--bbi-font-body);
   font-size: 13px;
@@ -459,8 +458,7 @@ article > a,
 #root main :is(
   .huPromotionsHeading > h2,
   .olyStory > h2,
-  .olyCollectionTitle,
-  .olyFaq > h2
+  .olyCollectionTitle
 ) {
   font-family: var(--bbi-font-heading);
   font-size: var(--bbi-section-title);

@@ -74,26 +74,6 @@ const labels={
   en:{eyebrow:"BEAUTY BY ILDY · DEVICES",lead:"Discover OlyLife's beauty and wellness technologies.",notice:"Explore OlyLife wellness and beauty devices, their technologies and everyday applications.",button:"Purchasing coming soon",source:"Official OlyLife product list",categories:{beauty:"Beauty",wellness:"Wellness",home:"Home environment"}},
   de:{eyebrow:"BEAUTY BY ILDY · GERÄTE",lead:"Entdecke Beauty- und Wellness-Technologien von OlyLife.",notice:"Entdecke OlyLife Wellness- und Beauty-Geräte, ihre Technologien und Anwendungsmöglichkeiten.",button:"Kauf bald verfügbar",source:"Offizielle OlyLife-Produktliste",categories:{beauty:"Beauty",wellness:"Wellness",home:"Wohnumfeld"}}
 };
-const olyFaq={
- hu:{title:"Gyakori kérdések",items:[
-  ["Gyógyászati eszközök az OlyLife készülékei?","Nem. Az OlyLife készülékei otthoni wellness- és szépségápolási eszközök, nem betegségek diagnosztizálására vagy kezelésére szolgálnak."],
-  ["Otthon is használhatók?","Igen. A készülékeket otthoni használatra tervezték, hogy a mindennapi rutin kényelmes részei lehessenek."],
-  ["Mire figyeljek használat előtt?","Mindig a használati útmutató szerint használd a készüléket. Pacemaker vagy más beültetett elektronikus eszköz, várandósság, epilepszia vagy komolyabb egészségi probléma esetén használat előtt kérd ki orvosod véleményét."],
-  ["Melyik készülék való nekem?","A THZ Tera-P90+ a legösszetettebb rendszer, a Tera-P90 kompaktabb PEMF- és terahertz-készülék, a Vitality Wand kézi eszköz, a Shaken Massager pedig ülő testmasszázsra készült. Ha bizonytalan vagy, írj nekünk, és segítünk választani."],
-  ["Mikor érkeznek az új készülékek?","A Galaxy G1-MAX 2027 januárjában, az SW-LITE 2027 márciusában érkezik."]]},
- en:{title:"Frequently asked questions",items:[
-  ["Are OlyLife devices medical devices?","No. OlyLife devices are home wellness and beauty devices; they are not intended to diagnose or treat any disease."],
-  ["Can they be used at home?","Yes. The devices are designed for home use as a comfortable part of your daily routine."],
-  ["What should I check before use?","Always follow the user manual. If you have a pacemaker or another implanted electronic device, are pregnant, have epilepsy or a serious health condition, ask your doctor before use."],
-  ["Which device is right for me?","The THZ Tera-P90+ is the most complete system, the Tera-P90 is a more compact PEMF and terahertz device, the Vitality Wand is handheld and the Shaken Massager is designed for seated body massage. If you are unsure, write to us and we will help you choose."],
-  ["When will the new devices arrive?","The Galaxy G1-MAX arrives in January 2027 and the SW-LITE in March 2027."]]},
- de:{title:"Häufige Fragen",items:[
-  ["Sind OlyLife-Geräte Medizinprodukte?","Nein. OlyLife-Geräte sind Wellness- und Beauty-Geräte für zu Hause; sie dienen nicht der Diagnose oder Behandlung von Krankheiten."],
-  ["Kann man sie zu Hause verwenden?","Ja. Die Geräte sind für die Anwendung zu Hause als angenehmer Teil der täglichen Routine konzipiert."],
-  ["Worauf sollte ich vor der Anwendung achten?","Befolge immer die Bedienungsanleitung. Bei Herzschrittmacher oder anderen implantierten elektronischen Geräten, in der Schwangerschaft, bei Epilepsie oder ernsthaften gesundheitlichen Problemen frage vor der Anwendung deinen Arzt."],
-  ["Welches Gerät passt zu mir?","Das THZ Tera-P90+ ist das umfassendste System, das Tera-P90 ein kompakteres PEMF- und Terahertz-Gerät, der Vitality Wand ein Handgerät und der Shaken Massager für die Körpermassage im Sitzen gedacht. Wenn du unsicher bist, schreib uns – wir helfen dir bei der Auswahl."],
-  ["Wann kommen die neuen Geräte?","Der Galaxy G1-MAX erscheint im Januar 2027, der SW-LITE im März 2027."]]}
-};
 const brandStory = {
  hu:{
   title:"Amikor a technológia találkozik a jólléttel",
@@ -127,7 +107,6 @@ export function OlyLifePage({lang="hu"}){
     <a href={olyDetails[p.name].source} target="_blank" rel="noopener noreferrer">{lang==="hu"?"Hivatalos gyártói termékadatlap":lang==="de"?"Offizielle Herstellerseite":"Official manufacturer page"} ↗</a>
     </details>}<span className="olyDisabled">{t.button}</span></div>
    </article>)}</div>
-   <section className="olyFaq" aria-labelledby="olyFaqTitle"><h2 id="olyFaqTitle">{(olyFaq[lang]||olyFaq.hu).title}</h2>{(olyFaq[lang]||olyFaq.hu).items.map(([q,answer])=><details key={q}><summary>{q}</summary><p>{answer}</p></details>)}</section>
    <a className="olySource" href="https://www.olylifeint.com/Main/En/products.php" target="_blank" rel="noopener noreferrer">{t.source} ↗</a>
   </div>
  </main>;
