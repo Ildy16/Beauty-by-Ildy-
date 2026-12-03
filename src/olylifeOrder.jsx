@@ -13,9 +13,9 @@ const preorder = {
     de: "Vormerkung – bestellbar ab 1. Januar 2027.",
   },
   "sw-lite": {
-    hu: "Előjegyzés – rendelhető 2027. március 1-jétől. Az árról egyeztetéskor tájékoztatunk.",
-    en: "Pre-order – available to order from 1 March 2027. We will tell you the price when we get in touch.",
-    de: "Vormerkung – bestellbar ab 1. März 2027. Den Preis teilen wir dir bei der Abstimmung mit.",
+    hu: "Előjegyzés – rendelhető 2027. március 1-jétől.",
+    en: "Pre-order – available to order from 1 March 2027.",
+    de: "Vormerkung – bestellbar ab 1. März 2027.",
   },
 };
 

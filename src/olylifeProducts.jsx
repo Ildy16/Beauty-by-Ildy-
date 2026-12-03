@@ -295,6 +295,7 @@ export const olyProductPages = {
   "sw-lite": {
     name: "OlyLife SW-LITE",
     image: "/media/olylife/olylife-sw-lite.jpg",
+    price: "600 USD",
     eyebrow: "OLYLIFE · HIDROGÉNES VÍZ",
     subtitle: "A H Bar megújult utódja.",
     intro: "Az SW-LITE modern vízrendszer, amely hidrogénben gazdag vizet állít elő. Továbbfejlesztett vízszűréssel és nagyobb kapacitással a hidrogénes víz a mindennapi folyadékbevitel természetes része lehet.",
