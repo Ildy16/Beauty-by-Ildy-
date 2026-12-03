@@ -1002,3 +1002,41 @@
     text-align:center;
   }
 }
+
+/* Korean skincare discount code notice inside the hero rail (HU only). */
+:is(main#top, main#solutionsPage) .homeVideoHero .heroOffer{
+  order:2;
+  margin:20px 0 0;
+  padding:12px 14px;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  border:1px solid rgba(199,169,107,.62);
+  background:rgba(6,23,45,.38);
+  color:#f3efe6;
+  font:400 13px/1.55 var(--bbi-font-body);
+}
+:is(main#top, main#solutionsPage) .homeVideoHero .heroOffer small{
+  color:var(--bbi-gold);
+  font:500 9px/1.4 var(--bbi-font-body);
+  letter-spacing:1.4px;
+  text-transform:uppercase;
+}
+:is(main#top, main#solutionsPage) .homeVideoHero .heroOffer strong{
+  color:var(--bbi-gold);
+  font-weight:600;
+  letter-spacing:.5px;
+  white-space:nowrap;
+}
+:is(main#top, main#solutionsPage) .homeVideoHero .heroOffer a{
+  color:#fff;
+  text-decoration:underline;
+  text-decoration-color:rgba(199,169,107,.8);
+  text-underline-offset:3px;
+}
+:is(main#top, main#solutionsPage) .homeVideoHero .heroOffer a:hover,
+:is(main#top, main#solutionsPage) .homeVideoHero .heroOffer a:focus-visible{color:var(--bbi-gold)}
+@media(max-width:620px){
+  :is(main#top, main#solutionsPage) .homeVideoHero .heroOffer{margin-top:14px;padding:10px 11px;font-size:12px;line-height:1.5}
+  :is(main#top, main#solutionsPage) .homeVideoHero .heroOffer small{font-size:8px;letter-spacing:1.1px}
+}
