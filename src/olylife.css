@@ -50,3 +50,4 @@
 .olyVideo{margin:6px auto 18px;max-width:360px}
 .olyVideo video{display:block;width:100%;aspect-ratio:9/16;height:auto;background:#071b33;border:1px solid #e4d7c1;border-radius:2px;object-fit:cover}
 .olyVideo figcaption{margin-top:8px;color:#7a817f;font:400 11px/1.6 Montserrat,sans-serif}
+.olyInfographic{margin:6px auto 18px;max-width:420px}.olyInfographic img{display:block;width:100%;height:auto;border:1px solid #e4d7c1;border-radius:2px}.olyInfographic figcaption{margin-top:8px;color:#7a817f;font:400 11px/1.6 Montserrat,sans-serif}
