@@ -298,7 +298,7 @@ export const olyProductPages = {
     subtitle: "A H Bar megújult utódja.",
     intro: "Az SW-LITE modern vízrendszer, amely hidrogénben gazdag vizet állít elő. Továbbfejlesztett vízszűréssel és nagyobb kapacitással a hidrogénes víz a mindennapi folyadékbevitel természetes része lehet.",
     availability: "Várhatóan 2027. március 1-jétől rendelhető.",
-    benefits: ["segíthet a megfelelő hidratáltság fenntartásában", "lendületesebb napokat támogathat", "hozzájárulhat a regenerációhoz és a pihenéshez", "tisztább, szűrt vizet ad a mindennapokra"],
+    benefits: ["antioxidánsként segíthet csökkenteni az oxidatív stresszt", "támogathatja a sejtek védelmét és egészséges működését", "hozzájárulhat a gyulladásos folyamatok mérsékléséhez", "segíthet a gyorsabb regenerációban sport és fizikai terhelés után", "mérsékelheti a fáradtságérzetet, több energiát adhat", "támogathatja a bőr hidratáltságát és üde megjelenését", "segít a megfelelő folyadékbevitelben", "tisztább, szűrt vizet ad a mindennapokra"],
     hook: {
       title: "Hidrogénben gazdag víz, minden nap",
       text: "Az SW-LITE a H Bar továbbfejlesztett változata: nagyobb kapacitással és új kialakítással még könnyebben beilleszthető a hidrogénes víz a mindennapjaidba – otthon vagy az irodában.",
@@ -312,7 +312,7 @@ export const olyProductPages = {
       ["Modern dizájn", "Kompakt, prémium megjelenés."],
     ],
     modules: [
-      { title: "Miben segítheti a hidrogénes víz a szervezetet?", lead: "Apró molekula, sokrétű támogatás", text: "A molekuláris hidrogén (H₂) a legkisebb molekula, ezért könnyen eljut a sejtekhez. Antioxidánsként segíthet semlegesíteni a káros szabad gyököket, így támogathatja a szervezet természetes védekezését az oxidatív stresszel szemben.", listTitle: "A hidrogénben gazdag víz:", list: ["antioxidánsként segíthet csökkenteni az oxidatív stresszt", "támogathatja a sejtek védelmét és egészséges működését", "hozzájárulhat a gyulladásos folyamatok mérsékléséhez", "segíthet a gyorsabb regenerációban sport és fizikai terhelés után", "mérsékelheti a fáradtságérzetet, több energiát adhat", "támogathatja a bőr hidratáltságát és üde megjelenését", "segít a megfelelő folyadékbevitelben"] },
+      { title: "Miben segítheti a hidrogénes víz a szervezetet?", lead: "Apró molekula, sokrétű támogatás", text: "A molekuláris hidrogén (H₂) a legkisebb molekula, ezért könnyen eljut a sejtekhez. Antioxidánsként segíthet semlegesíteni a káros szabad gyököket, így támogathatja a szervezet természetes védekezését az oxidatív stresszel szemben." },
       {
         title: "Miben segít az SW-LITE?",
         lead: "Vele könnyebb, hogy:",

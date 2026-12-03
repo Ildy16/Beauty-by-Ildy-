@@ -164,7 +164,7 @@ export const olyProductText = {
       subtitle: "The renewed successor of the H Bar.",
       intro: "The SW-LITE is a modern water system that produces hydrogen-rich water. With improved water filtration and a larger capacity, hydrogen water can become a natural part of your daily fluid intake.",
       availability: "Expected to be available to order from 1 March 2027.",
-      benefits: ["can help you stay well hydrated", "may support more energetic days", "may contribute to recovery and rest", "provides cleaner, filtered water for every day"],
+      benefits: ["as an antioxidant, may help reduce oxidative stress", "may support the protection and healthy function of cells", "may contribute to calming inflammatory processes", "can help faster recovery after sport and physical exertion", "may ease feelings of tiredness and give you more energy", "may support skin hydration and a fresh appearance", "helps you get enough fluids", "provides cleaner, filtered water for every day"],
       hook: { title: "Hydrogen-rich water, every day", text: "The SW-LITE is the improved version of the H Bar: with a larger capacity and a new design, it makes it even easier to bring hydrogen water into your everyday life – at home or in the office." },
       techsTitle: "What it can do",
       techs: [
@@ -175,7 +175,7 @@ export const olyProductText = {
         ["Modern design", "Compact, premium look."],
       ],
       modules: [
-        { title: "How can hydrogen water support your body?", lead: "A tiny molecule with wide-ranging support", text: "Molecular hydrogen (H₂) is the smallest molecule, so it easily reaches the cells. As an antioxidant it can help neutralise harmful free radicals, supporting the body's natural defence against oxidative stress.", listTitle: "Hydrogen-rich water:", list: ["as an antioxidant, may help reduce oxidative stress", "may support the protection and healthy function of cells", "may contribute to calming inflammatory processes", "can help faster recovery after sport and physical exertion", "may ease feelings of tiredness and give you more energy", "may support skin hydration and a fresh appearance", "helps you get enough fluids"] },
+        { title: "How can hydrogen water support your body?", lead: "A tiny molecule with wide-ranging support", text: "Molecular hydrogen (H₂) is the smallest molecule, so it easily reaches the cells. As an antioxidant it can help neutralise harmful free radicals, supporting the body's natural defence against oxidative stress." },
         { title: "How does the SW-LITE help?", lead: "It makes it easier to:", text: "", list: ["drink enough fluids every day", "stay well hydrated", "have more energetic days", "always have hydrogen-rich water at hand", "drink water more consciously", "build a regular drinking habit", "drink cleaner, filtered water", "get enough fluids alongside sport and an active lifestyle", "support rest and recovery", "make it part of a health-conscious lifestyle"], note: "In short: hydrogen-rich, filtered water for everyday hydration and an active lifestyle." },
       ],
       specs: [
@@ -320,7 +320,7 @@ export const olyProductText = {
       subtitle: "Der erneuerte Nachfolger der H Bar.",
       intro: "Der SW-LITE ist ein modernes Wassersystem, das wasserstoffreiches Wasser herstellt. Mit verbesserter Wasserfilterung und größerer Kapazität kann Wasserstoffwasser zu einem natürlichen Teil deiner täglichen Flüssigkeitszufuhr werden.",
       availability: "Voraussichtlich ab 1. März 2027 bestellbar.",
-      benefits: ["kann helfen, gut hydriert zu bleiben", "kann schwungvollere Tage unterstützen", "kann zu Regeneration und Erholung beitragen", "liefert saubereres, gefiltertes Wasser für jeden Tag"],
+      benefits: ["kann als Antioxidans helfen, oxidativen Stress zu verringern", "kann den Schutz und die gesunde Funktion der Zellen unterstützen", "kann zur Beruhigung entzündlicher Prozesse beitragen", "kann nach Sport und körperlicher Belastung eine schnellere Regeneration unterstützen", "kann Müdigkeit lindern und mehr Energie schenken", "kann die Feuchtigkeit und das frische Aussehen der Haut unterstützen", "hilft dir, ausreichend Flüssigkeit aufzunehmen", "liefert saubereres, gefiltertes Wasser für jeden Tag"],
       hook: { title: "Wasserstoffreiches Wasser, jeden Tag", text: "Der SW-LITE ist die verbesserte Version der H Bar: Mit größerer Kapazität und neuem Design lässt sich Wasserstoffwasser noch leichter in deinen Alltag integrieren – zu Hause oder im Büro." },
       techsTitle: "Was er kann",
       techs: [
@@ -331,7 +331,7 @@ export const olyProductText = {
         ["Modernes Design", "Kompakt, hochwertiger Look."],
       ],
       modules: [
-        { title: "Wobei kann Wasserstoffwasser deinen Körper unterstützen?", lead: "Ein winziges Molekül mit vielseitiger Unterstützung", text: "Molekularer Wasserstoff (H₂) ist das kleinste Molekül und gelangt daher leicht zu den Zellen. Als Antioxidans kann er helfen, schädliche freie Radikale zu neutralisieren, und so die natürliche Abwehr des Körpers gegen oxidativen Stress unterstützen.", listTitle: "Wasserstoffreiches Wasser:", list: ["kann als Antioxidans helfen, oxidativen Stress zu verringern", "kann den Schutz und die gesunde Funktion der Zellen unterstützen", "kann zur Beruhigung entzündlicher Prozesse beitragen", "kann nach Sport und körperlicher Belastung eine schnellere Regeneration unterstützen", "kann Müdigkeit lindern und mehr Energie schenken", "kann die Feuchtigkeit und das frische Aussehen der Haut unterstützen", "hilft dir, ausreichend Flüssigkeit aufzunehmen"] },
+        { title: "Wobei kann Wasserstoffwasser deinen Körper unterstützen?", lead: "Ein winziges Molekül mit vielseitiger Unterstützung", text: "Molekularer Wasserstoff (H₂) ist das kleinste Molekül und gelangt daher leicht zu den Zellen. Als Antioxidans kann er helfen, schädliche freie Radikale zu neutralisieren, und so die natürliche Abwehr des Körpers gegen oxidativen Stress unterstützen." },
         { title: "Wobei hilft der SW-LITE?", lead: "Mit ihm fällt es leichter:", text: "", list: ["täglich ausreichend zu trinken", "gut hydriert zu bleiben", "schwungvollere Tage zu haben", "wasserstoffreiches Wasser immer griffbereit zu haben", "bewusster Wasser zu trinken", "eine regelmäßige Trinkgewohnheit aufzubauen", "saubereres, gefiltertes Wasser zu trinken", "auch bei Sport und aktivem Lebensstil genug Flüssigkeit aufzunehmen", "Ruhe und Regeneration zu unterstützen", "es zu einem Teil eines gesundheitsbewussten Lebensstils zu machen"], note: "Kurz gesagt: wasserstoffreiches, gefiltertes Wasser für die tägliche Hydration und einen aktiven Lebensstil." },
       ],
       specs: [
