@@ -615,7 +615,6 @@ function App() {
             </div>
           </div>
         </section>
-        <Promotions lang={lang} compact />
         <section id="magazine" className="magazine">
           <h2>{t.magTitle}</h2>
           <div className="magGrid">
