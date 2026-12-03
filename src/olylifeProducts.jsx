@@ -312,6 +312,7 @@ export const olyProductPages = {
       ["Modern dizájn", "Kompakt, prémium megjelenés."],
     ],
     modules: [
+      { title: "Miben segítheti a hidrogénes víz a szervezetet?", lead: "Apró molekula, sokrétű támogatás", text: "A molekuláris hidrogén (H₂) a legkisebb molekula, ezért könnyen eljut a sejtekhez. Antioxidánsként segíthet semlegesíteni a káros szabad gyököket, így támogathatja a szervezet természetes védekezését az oxidatív stresszel szemben.", listTitle: "A hidrogénben gazdag víz:", list: ["antioxidánsként segíthet csökkenteni az oxidatív stresszt", "támogathatja a sejtek védelmét és egészséges működését", "hozzájárulhat a gyulladásos folyamatok mérsékléséhez", "segíthet a gyorsabb regenerációban sport és fizikai terhelés után", "mérsékelheti a fáradtságérzetet, több energiát adhat", "támogathatja a bőr hidratáltságát és üde megjelenését", "segít a megfelelő folyadékbevitelben"] },
       {
         title: "Miben segít az SW-LITE?",
         lead: "Vele könnyebb, hogy:",
