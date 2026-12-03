@@ -92,8 +92,8 @@ export const olyProductPages = {
       ["Szín", "Fehér / zöld"],
     ],
     usage: ["Egy kezelés legfeljebb 20 perc.", "Naponta legfeljebb 2 alkalom, a kezelések között legalább 4 óra szünettel.", "A talpad teljes felülettel érjen a kezelőfelületre, a lábad legyen kényelmesen, kis terpeszben.", "Tiszta, száraz bőrfelületen használd.", "A mindennapi otthoni rutin része lehet."],
-    contra: ["Beültetett elektronikus eszköz: szívritmus-szabályozó (pacemaker), beültetett defibrillátor.", "Terhesség alatt.", "Súlyos szívritmuszavar vagy angina.", "Epilepszia - nyakon és fejen nem használható.", "Akut fertőzés vagy láz.", "Daganatos betegség – a daganaton és annak közelében nem használható", "Mélyvénás trombózis – az érintett végtagon nem használható"],
-    contraLocal: ["Sérült bőr: nyílt seb, friss műtéti heg, kiütés, leégés.", "Érzéketlen bőrterület (pl. súlyos neuropátia) – égési sérülés észrevétlenül is kialakulhat.", "A nyak elülső oldala (nyaki verőér, carotis-szinusz) – hirtelen vérnyomásesést okozhat.", "Szem és száj – fejen és arcon csak erre kialakított mikroáramú készülék használható, hagyományos TENS nem."],
+    contra: ["Beültetett elektronikus eszköz: szívritmus-szabályozó (pacemaker), beültetett defibrillátor.", "Terhesség alatt.", "Súlyos szívritmuszavar vagy angina.", "Epilepszia.", "Akut fertőzés vagy láz.", "Daganatos betegség.", "Mélyvénás trombózis."],
+    contraLocal: ["Sérült bőr: nyílt seb, friss műtéti heg, kiütés, leégés.", "Érzéketlen bőrterület (pl. súlyos neuropátia) – égési sérülés észrevétlenül is kialakulhat."],
   },
   "tera-p90": {
     name: "OlyLife THz Tera-P90",
@@ -183,7 +183,7 @@ export const olyProductPages = {
       {
         title: "Irányítás a csuklódról",
         lead: "Mozgás közben is kézben tartod",
-        text: "A készülék beépített Bluetooth-kapcsolattal működik, és okosórával is vezérelhető. A dokumentáció szerint az okosóra beépített érzékelőkkel a pulzust, a véroxigénszintet és az alvásminőséget is követi.",
+        text: "A készülék beépített Bluetooth-kapcsolattal működik, és okosórával is vezérelhető. Az okosóra beépített érzékelőivel a pulzusodat, a véroxigénszintedet és az alvásod minőségét is nyomon követheted.",
         listTitle: "Az okosórával:",
         list: ["üzemmódot válthatsz", "állíthatod az intenzitást", "használat közben is eléred a funkciókat", "mozgás közben is vezérelheted"],
         note: "Az Oly Watch okosóra később érkezik a kínálatba.",
