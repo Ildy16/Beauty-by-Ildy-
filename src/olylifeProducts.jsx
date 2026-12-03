@@ -110,7 +110,6 @@ export function OlyProductPage({ slug }) {
           <p className="olyPdpIntro">{p.intro}</p>
           <h2 className="olyPdpSmallTitle">A csomag tartalma</h2>
           <ul className="olyPdpChecks">{p.box.map((x) => <li key={x}><Check size={15} />{x}</li>)}</ul>
-          <span className="olyDisabled">Vásárlás hamarosan</span>
         </div>
       </header>
 
