@@ -6,58 +6,58 @@ import { TopicHero } from "./topicHero.jsx";
 const olyDetailsTranslated = {
   "OlyLife THZ Tera-P90+": {
     "en": {
-      "intro": "A three-part system combining wellness, massage and cosmetic functions.",
-      "technology": "The main unit uses pulsed electromagnetic fields (PEMF) and terahertz technology. The Frost Age attachment combines radiofrequency (RF) and electrical muscle stimulation (EMS). The Revitaluxe massager combines pulsed, static and rotating magnetic fields, EMS/TENS and red light.",
-      "features": "The manufacturer lists 20 intensity settings, an enlarged foot panel designed for shoe sizes up to EU 47, an infrared remote, fuse protection and two additional handheld units.",
-      "claims": "The manufacturer promotes relaxation, general wellbeing, skin-firming and scalp-care benefits. These are not independently established clinical outcomes for this device."
+      "intro": "The THZ Tera-P90+ is a premium three-part home wellness system that brings wellness, massage and beauty-care applications together in one set.",
+      "technology": "The main unit works with pulsed electromagnetic fields (PEMF) and terahertz technology. The Frost Age attachment combines radiofrequency (RF) and electrical muscle stimulation (EMS) for face and body care. The Revitaluxe massager combines pulsed, static and rotating magnetic fields, EMS/TENS and red light.",
+      "features": "20 intensity levels, an enlarged foot panel that comfortably fits shoe sizes up to EU 47, an infrared remote control, fuse protection and two additional handheld units.",
+      "claims": "A complete home wellness experience in one system: deep relaxation, a pleasant recharge and everyday well-being, complemented by face, body and scalp-care routines."
     },
     "de": {
-      "intro": "Ein dreiteiliges Gerätesystem, das Wellness-, Massage- und kosmetische Anwendungen kombiniert.",
-      "technology": "Das Hauptgerät nutzt gepulste elektromagnetische Felder (PEMF) und Terahertz-Technologie. Der Frost-Age-Aufsatz kombiniert Radiofrequenz (RF) und elektrische Muskelstimulation (EMS). Das Revitaluxe-Massagegerät verbindet gepulste, statische und rotierende Magnetfelder mit EMS/TENS und Rotlicht.",
-      "features": "Der Hersteller nennt 20 Intensitätsstufen, ein vergrößertes Fußpanel für Schuhgrößen bis EU 47, eine Infrarot-Fernbedienung, Sicherungsschutz und zwei zusätzliche Handgeräte.",
-      "claims": "Der Hersteller bewirbt Entspannung, allgemeines Wohlbefinden, Hautstraffung und Kopfhautpflege. Klinisch belegte Wirkungen speziell dieses Geräts sind damit nicht nachgewiesen."
+      "intro": "Das THZ Tera-P90+ ist ein hochwertiges, dreiteiliges Wellness-System für zu Hause, das Wellness-, Massage- und Schönheitspflege-Anwendungen in einem Set vereint.",
+      "technology": "Das Hauptgerät arbeitet mit gepulsten elektromagnetischen Feldern (PEMF) und Terahertz-Technologie. Der Frost-Age-Aufsatz verbindet Radiofrequenz (RF) und elektrische Muskelstimulation (EMS) für die Gesichts- und Körperpflege. Das Revitaluxe-Massagegerät kombiniert gepulste, statische und rotierende Magnetfelder, EMS/TENS und Rotlicht.",
+      "features": "20 Intensitätsstufen, ein vergrößertes Fußpanel, das bequem bis Schuhgröße EU 47 passt, eine Infrarot-Fernbedienung, Sicherungsschutz und zwei zusätzliche Handgeräte.",
+      "claims": "Ein komplettes Wellness-Erlebnis für zu Hause in einem System: tiefe Entspannung, angenehmes Auftanken und tägliches Wohlbefinden, ergänzt durch Gesichts-, Körper- und Kopfhautpflege."
     }
   },
   "OlyLife Tera-P90": {
     "en": {
-      "intro": "A foot-panel wellness device presented by the manufacturer as combining PEMF and terahertz technologies.",
-      "technology": "The manufacturer refers to bioelectromagnetic and terahertz energy. According to the manufacturer, the terahertz energy works in a 3–3,000 µm wavelength range and penetrates 4–5 cm beneath the skin.",
-      "features": "Two energy modes, an energy-transfer foot panel and straightforward home operation are described.",
-      "claims": "Claims about microcirculation, metabolism, pain, inflammation, fatigue and body contouring are manufacturer claims, not established therapeutic benefits."
+      "intro": "The Tera-P90 is the brand's popular foot-panel wellness device, combining PEMF and terahertz technology for comfortable use at home.",
+      "technology": "It works with two forms of energy: pulsed electromagnetic fields (PEMF) and terahertz energy in the 3–3,000 µm wavelength range.",
+      "features": "Two selectable energy modes, an energy-transfer foot panel and simple operation that fits easily into a daily routine.",
+      "claims": "Pleasant, calming rest at the end of the day, freshness and a recharge – for everyday well-being."
     },
     "de": {
-      "intro": "Ein Wellnessgerät mit Fußpanel, das laut Hersteller PEMF- und Terahertz-Technologien kombiniert.",
-      "technology": "Der Hersteller nennt bioelektromagnetische und Terahertz-Energie. Laut Hersteller arbeitet die Terahertz-Energie im Wellenlängenbereich von 3–3.000 µm und dringt 4–5 cm unter die Haut ein.",
-      "features": "Beschrieben werden zwei Energiemodi, ein Fußpanel zur Energieübertragung und eine einfache Anwendung zu Hause.",
-      "claims": "Aussagen zu Mikrozirkulation, Stoffwechsel, Schmerzen, Entzündungen, Müdigkeit und Körperformung stammen vom Hersteller und sind keine nachgewiesenen therapeutischen Wirkungen."
+      "intro": "Das Tera-P90 ist das beliebte Wellnessgerät der Marke mit Fußpanel, das PEMF- und Terahertz-Technologie für die bequeme Anwendung zu Hause vereint.",
+      "technology": "Es arbeitet mit zwei Energieformen: gepulsten elektromagnetischen Feldern (PEMF) und Terahertz-Energie im Wellenlängenbereich von 3–3.000 µm.",
+      "features": "Zwei wählbare Energiemodi, ein Fußpanel zur Energieübertragung und eine einfache Bedienung, die sich leicht in den Alltag einfügt.",
+      "claims": "Angenehme, beruhigende Erholung am Abend, Frische und neue Energie – für das tägliche Wohlbefinden."
     }
   },
   "OlyLife Shaken Massager": {
     "en": {
-      "intro": "A foldable device for seated body massage, marketed for massage and body contouring.",
-      "technology": "The manufacturer lists ultrasound, red light, vibration, radiofrequency (RF), massage, heat and PEMF. The named modes are Sculpt, Massage, Thermal and AI Personalized.",
-      "features": "A dual-display control panel, foldable construction and skin-friendly materials are described. The manufacturer says an Oly Watch can enable personalised settings and data synchronisation.",
-      "claims": "Fat-burning, body-shaping and core-muscle-strengthening claims have not been substantiated by independent clinical evidence for this particular device."
+      "intro": "The Shaken Massager is a foldable smart body massager that is worn around the waist and can be used while seated, combining seven technologies in a single device.",
+      "technology": "Ultrasound, red light, vibration, radiofrequency (RF), massage, heat and PEMF work together in it. You can choose from four modes: Sculpt, Massage, Thermal and AI Personalized.",
+      "features": "A dual-display control panel, space-saving foldable design and skin-friendly material. In the future it can be paired with the Oly Watch smartwatch for personalised settings and data sync; the watch will be added to the range later.",
+      "claims": "A comfortable, pleasant massage and warming experience around the waist and core, relaxation while working or resting – for everyday well-being."
     },
     "de": {
-      "intro": "Ein faltbares Gerät für die Körpermassage im Sitzen, das auch zur Körperkonturierung beworben wird.",
-      "technology": "Der Hersteller nennt Ultraschall, Rotlicht, Vibration, Radiofrequenz (RF), Massage, Wärme und PEMF. Die Programme heißen Sculpt, Massage, Thermal und AI Personalized.",
-      "features": "Beschrieben werden ein Bedienfeld mit zwei Displays, eine faltbare Konstruktion und hautfreundliche Materialien. Laut Hersteller ermöglicht die Verbindung mit einer Oly Watch personalisierte Einstellungen und Datensynchronisation.",
-      "claims": "Behauptungen über Fettverbrennung, Körperformung und Stärkung der Rumpfmuskulatur sind für dieses konkrete Gerät nicht durch unabhängige klinische Nachweise belegt."
+      "intro": "Der Shaken Massager ist ein faltbares, smartes Körpermassagegerät, das um die Taille getragen und im Sitzen verwendet werden kann und sieben Technologien in einem Gerät vereint.",
+      "technology": "Ultraschall, Rotlicht, Vibration, Radiofrequenz (RF), Massage, Wärme und PEMF arbeiten darin zusammen. Du kannst zwischen vier Modi wählen: Sculpt, Massage, Thermal und AI Personalized.",
+      "features": "Ein Bedienfeld mit zwei Displays, ein platzsparendes, faltbares Design und hautfreundliches Material. Künftig lässt es sich mit der Oly Watch Smartwatch für personalisierte Einstellungen und Datensynchronisation koppeln; die Uhr kommt später ins Sortiment.",
+      "claims": "Ein bequemes, angenehmes Massage- und Wärmeerlebnis rund um Taille und Rumpf, Entspannung beim Arbeiten oder Ausruhen – für das tägliche Wohlbefinden."
     }
   },
   "OlyLife Vitality Wand": {
     "en": {
-      "intro": "A handheld wellness device combining several energy and massage functions.",
-      "technology": "The manufacturer describes terahertz waves, low-frequency PEMF, heat transfer and air massage using controlled airflow intended to deliver relatively even pressure.",
-      "features": "Single-button operation, selectable temperature and a smart stand for hands-free use are described.",
-      "claims": "Claims concerning improved microcirculation, relief of fatigue or pain, detoxification and anti-inflammatory effects have not been independently established for this device."
+      "intro": "The Vitality Wand is a versatile handheld wellness device that combines several energy and massage functions in one elegant wand.",
+      "technology": "Terahertz waves, low-frequency PEMF, pleasant heat and air massage with controlled airflow work together in it. The airflow provides even, gentle pressure.",
+      "features": "Simple one-button operation, selectable temperature and a smart stand for comfortable hands-free use.",
+      "claims": "Targeted, pleasant pampering for any part of the body: relaxation, warmth and a recharge – for everyday well-being."
     },
     "de": {
-      "intro": "Ein handgeführtes Wellnessgerät, das mehrere Energie- und Massagefunktionen verbindet.",
-      "technology": "Der Hersteller beschreibt Terahertz-Wellen, niederfrequente PEMF, Wärmeübertragung und Luftmassage mit kontrolliertem Luftstrom für möglichst gleichmäßigen Druck.",
-      "features": "Genannt werden Ein-Knopf-Bedienung, einstellbare Temperatur und ein intelligenter Ständer zur freihändigen Anwendung.",
-      "claims": "Aussagen zur Mikrozirkulation, zur Linderung von Müdigkeit oder Schmerzen sowie zu Entgiftung und entzündungshemmenden Wirkungen sind für dieses Gerät nicht unabhängig belegt."
+      "intro": "Der Vitality Wand ist ein vielseitiges Wellness-Handgerät, das mehrere Energie- und Massagefunktionen in einem eleganten Stab vereint.",
+      "technology": "Terahertz-Wellen, niederfrequentes PEMF, angenehme Wärme und Luftmassage mit gesteuertem Luftstrom arbeiten darin zusammen. Der Luftstrom sorgt für gleichmäßigen, sanften Druck.",
+      "features": "Einfache Ein-Knopf-Bedienung, wählbare Temperatur und ein smarter Ständer für die bequeme Anwendung ohne Hände.",
+      "claims": "Gezielte, angenehme Verwöhnung für jeden Körperbereich: Entspannung, Wärme und neue Energie – für das tägliche Wohlbefinden."
     }
   }
 };
@@ -78,36 +78,36 @@ const labels={
 const olyWhy={
  hu:{title:"Miért az OlyLife?",items:[
   ["01 · RENDSZER","Nem egy készülék – egy egész rendszer","Az OlyLife a technológiákat nem különálló termékekként, hanem egy összehangolt wellnessrendszer részeiként kezeli. A THZ Tera-P90+ a kiegészítőivel együtt öt technológiát egyesít: PEMF, terahertz, vörös fény, EMS és RF."],
-  ["02 · TANÚSÍTÁS","Tesztelt, tanúsított készülékek","A gyártó szerint a készülékek szigorú teszteken mentek át, és nemzetközi szabványok szerinti tanúsítással rendelkeznek."],
-  ["03 · NEMZETKÖZI HÁTTÉR","Nemzetközi vállalat, hivatalos képviseletekkel","2022 óta működő nemzetközi wellness-technológiai vállalat, öt országban hivatalos képviseletekkel. Termékei a forgalmazók szerint több mint 80 országban elérhetők."],
+  ["02 · TANÚSÍTÁS","Tesztelt, tanúsított készülékek","Az OlyLife készülékei szigorú minőségi teszteken mennek át, és nemzetközi szabványok szerinti tanúsítással rendelkeznek."],
+  ["03 · NEMZETKÖZI HÁTTÉR","Nemzetközi vállalat, hivatalos képviseletekkel","2022 óta működő nemzetközi wellness-technológiai vállalat, öt országban hivatalos képviseletekkel. Termékei több mint 80 országban elérhetők."],
   ["04 · TECHNOLÓGIÁK","PEMF. Terahertz. Vörös fény. EMS. RF.","Több technológia, többféle felhasználásra: az otthoni relaxációtól és a testi jólléttől a szépségápolásig."]]},
  en:{title:"Why OlyLife?",items:[
   ["01 · SYSTEM","Not just a device – a complete system","OlyLife treats its technologies not as separate products but as parts of a coordinated wellness system. Together with its accessories, the THZ Tera-P90+ combines five technologies: PEMF, terahertz, red light, EMS and RF."],
-  ["02 · CERTIFICATION","Tested, certified devices","According to the manufacturer, the devices have passed stringent testing and are certified to international standards."],
-  ["03 · INTERNATIONAL BACKGROUND","An international company with official offices","An international wellness technology company operating since 2022, with official offices in five countries. According to its distributors, its products are available in more than 80 countries."],
+  ["02 · CERTIFICATION","Tested, certified devices","OlyLife devices go through stringent quality testing and are certified to international standards."],
+  ["03 · INTERNATIONAL BACKGROUND","An international company with official offices","An international wellness technology company operating since 2022, with official offices in five countries. Its products are available in more than 80 countries."],
   ["04 · TECHNOLOGIES","PEMF. Terahertz. Red light. EMS. RF.","Several technologies for different uses: from relaxation at home and physical well-being to beauty care."]]},
  de:{title:"Warum OlyLife?",items:[
   ["01 · SYSTEM","Nicht nur ein Gerät – ein ganzes System","OlyLife behandelt seine Technologien nicht als Einzelprodukte, sondern als Teile eines abgestimmten Wellness-Systems. Mit seinem Zubehör vereint das THZ Tera-P90+ fünf Technologien: PEMF, Terahertz, Rotlicht, EMS und RF."],
-  ["02 · ZERTIFIZIERUNG","Geprüfte, zertifizierte Geräte","Laut Hersteller wurden die Geräte strengen Tests unterzogen und nach internationalen Normen zertifiziert."],
-  ["03 · INTERNATIONALER HINTERGRUND","Ein internationales Unternehmen mit offiziellen Niederlassungen","Ein seit 2022 tätiges internationales Wellness-Technologieunternehmen mit offiziellen Niederlassungen in fünf Ländern. Laut Vertriebspartnern sind die Produkte in mehr als 80 Ländern erhältlich."],
+  ["02 · ZERTIFIZIERUNG","Geprüfte, zertifizierte Geräte","OlyLife-Geräte durchlaufen strenge Qualitätstests und sind nach internationalen Normen zertifiziert."],
+  ["03 · INTERNATIONALER HINTERGRUND","Ein internationales Unternehmen mit offiziellen Niederlassungen","Ein seit 2022 tätiges internationales Wellness-Technologieunternehmen mit offiziellen Niederlassungen in fünf Ländern. Die Produkte sind in mehr als 80 Ländern erhältlich."],
   ["04 · TECHNOLOGIEN","PEMF. Terahertz. Rotlicht. EMS. RF.","Mehrere Technologien für verschiedene Anwendungen: von Entspannung zu Hause und körperlichem Wohlbefinden bis zur Schönheitspflege."]]}
 };
 const olyTech={
  hu:{title:"Technológiák az OlyLife készülékekben",found:"Megtalálható:",items:[
   ["PEMF","Pulzáló elektromágneses mező","Finom, ritmikusan ismétlődő mágneses impulzusok – kíméletes, csendes és kényelmes.","Tera-P90+, Tera-P90, Vitality Wand, Shaken Massager"],
-  ["TERAHERTZ","Terahertz-technológia","A gyártó szerint 3–3000 µm-es hullámhossztartományban működő energia, amely 4–5 cm mélyre hatol a bőr alá.","Tera-P90+, Tera-P90, Vitality Wand"],
+  ["TERAHERTZ","Terahertz-technológia","Kíméletes, láthatatlan energia a 3–3000 µm-es hullámhossz-tartományban – a modern wellnesstechnológia egyik legújabb iránya.","Tera-P90+, Tera-P90, Vitality Wand"],
   ["VÖRÖS FÉNY","Vörösfény-technológia","Látható vörös fényt használ, amelyet a szépségápolásban és a wellnessben is széles körben alkalmaznak.","Tera-P90+ (Revitaluxe), Shaken Massager"],
   ["EMS","Elektromos izomstimuláció","Enyhe elektromos impulzusok, amelyek megmozgatják az izmokat – frissítő, élénkítő érzés.","Tera-P90+ (Frost Age, Revitaluxe)"],
   ["RF","Rádiófrekvencia","Kellemes, mélyre ható melegítő energia, amely az arc- és testápolási rutin népszerű része.","Tera-P90+ (Frost Age), Shaken Massager"]]},
  en:{title:"Technologies in OlyLife devices",found:"Found in:",items:[
   ["PEMF","Pulsed electromagnetic field","Gentle, rhythmically repeating magnetic pulses – soft, quiet and comfortable.","Tera-P90+, Tera-P90, Vitality Wand, Shaken Massager"],
-  ["TERAHERTZ","Terahertz technology","According to the manufacturer, energy in the 3–3000 µm wavelength range that penetrates 4–5 cm beneath the skin.","Tera-P90+, Tera-P90, Vitality Wand"],
+  ["TERAHERTZ","Terahertz technology","Gentle, invisible energy in the 3–3000 µm wavelength range – one of the newest directions in modern wellness technology.","Tera-P90+, Tera-P90, Vitality Wand"],
   ["RED LIGHT","Red light technology","Uses visible red light, widely applied in beauty care and wellness.","Tera-P90+ (Revitaluxe), Shaken Massager"],
   ["EMS","Electrical muscle stimulation","Gentle electrical pulses that activate the muscles – a refreshing, invigorating feeling.","Tera-P90+ (Frost Age, Revitaluxe)"],
   ["RF","Radiofrequency","Pleasant, deep warming energy – a popular part of face and body care routines.","Tera-P90+ (Frost Age), Shaken Massager"]]},
  de:{title:"Technologien in OlyLife-Geräten",found:"Enthalten in:",items:[
   ["PEMF","Pulsierendes elektromagnetisches Feld","Sanfte, rhythmisch wiederkehrende magnetische Impulse – schonend, leise und angenehm.","Tera-P90+, Tera-P90, Vitality Wand, Shaken Massager"],
-  ["TERAHERTZ","Terahertz-Technologie","Laut Hersteller Energie im Wellenlängenbereich von 3–3000 µm, die 4–5 cm unter die Haut reicht.","Tera-P90+, Tera-P90, Vitality Wand"],
+  ["TERAHERTZ","Terahertz-Technologie","Sanfte, unsichtbare Energie im Wellenlängenbereich von 3–3000 µm – eine der neuesten Richtungen moderner Wellness-Technologie.","Tera-P90+, Tera-P90, Vitality Wand"],
   ["ROTLICHT","Rotlicht-Technologie","Nutzt sichtbares rotes Licht, das in Schönheitspflege und Wellness weit verbreitet ist.","Tera-P90+ (Revitaluxe), Shaken Massager"],
   ["EMS","Elektrische Muskelstimulation","Sanfte elektrische Impulse, die die Muskeln aktivieren – ein erfrischendes, belebendes Gefühl.","Tera-P90+ (Frost Age, Revitaluxe)"],
   ["RF","Radiofrequenz","Angenehme, tief wärmende Energie – ein beliebter Teil der Gesichts- und Körperpflege.","Tera-P90+ (Frost Age), Shaken Massager"]]}
@@ -137,11 +137,11 @@ export function OlyLifePage({lang="hu"}){
    <div className="olyGrid">{products.map((p)=><article className="olyCard" key={p.name}>
     <div className="olyVisual">{p.image?<img src={p.image} alt={p.name} loading="lazy" decoding="async" onError={(event)=>{event.currentTarget.hidden=true;event.currentTarget.nextElementSibling.hidden=false}}/>:null}<div className="olyVisualFallback" hidden={Boolean(p.image)} aria-hidden="true"><span>OLYLIFE</span><strong>{p.name}</strong></div></div>
     <div className="olyCardBody"><small>{p.upcoming?(p.upcoming[lang]||p.upcoming.hu):t.categories[p.category]}</small><h2>{p.name}</h2><p>{p.desc[lang]||p.desc.hu}</p><p className="olyTech">{p.tech}</p>
-    {p.upcoming&&p.video&&<figure className="olyVideo"><video controls playsInline preload="none" poster={p.video.poster} style={p.video.ratio?{aspectRatio:p.video.ratio}:undefined} aria-label={(lang==="hu"?"Videó: ":"Video: ")+p.name}><source src={p.video.src} type="video/mp4"/></video><figcaption>{p.video.caption?(p.video.caption[lang]||p.video.caption.hu):lang==="hu"?"A gyártó előzetes bemutatóvideója.":lang==="de"?"Vorab-Präsentationsvideo des Herstellers.":"Manufacturer's preview video."}</figcaption></figure>}
+    {p.upcoming&&p.video&&<figure className="olyVideo"><video controls playsInline preload="none" poster={p.video.poster} style={p.video.ratio?{aspectRatio:p.video.ratio}:undefined} aria-label={(lang==="hu"?"Videó: ":"Video: ")+p.name}><source src={p.video.src} type="video/mp4"/></video><figcaption>{p.video.caption?(p.video.caption[lang]||p.video.caption.hu):lang==="hu"?"Bemutatóvideó.":lang==="de"?"Präsentationsvideo.":"Presentation video."}</figcaption></figure>}
     {p.infographic?.[lang]&&<figure className="olyInfographic"><a href={p.infographic[lang]} target="_blank" rel="noopener noreferrer"><img src={p.infographic[lang]} alt={p.name+" – termékismertető"} loading="lazy" decoding="async"/></a><figcaption>Koppints a képre a nagyításhoz.</figcaption></figure>}
     {olyDetails[p.name]&&<details className="olyDetails"><summary>{lang==="hu"?"Részletes termékismertető":lang==="de"?"Ausführliche Produktinformationen":"Detailed product information"}</summary>
-    {(()=>{const detail=lang==="hu"?olyDetails[p.name]:olyDetailsTranslated[p.name]?.[lang]||olyDetails[p.name];const headings=lang==="de"?["Technologien und Funktionsweise","Funktionen und Ausstattung","Vom Hersteller beworbene Vorteile"]:lang==="en"?["Technologies and operation","Features and design","Benefits claimed by the manufacturer"]:["Technológiák és működés","Funkciók és kialakítás","A gyártó által kommunikált előnyök"];return <><p>{detail.intro}</p><h3>{headings[0]}</h3><p>{detail.technology}</p><h3>{headings[1]}</h3><p>{detail.features}</p><h3>{headings[2]}</h3><p>{detail.claims}</p></>;})()}
-    <a href={olyDetails[p.name].source} target="_blank" rel="noopener noreferrer">{lang==="hu"?"Hivatalos gyártói termékadatlap":lang==="de"?"Offizielle Herstellerseite":"Official manufacturer page"} ↗</a>
+    {(()=>{const detail=lang==="hu"?olyDetails[p.name]:olyDetailsTranslated[p.name]?.[lang]||olyDetails[p.name];const headings=lang==="de"?["Technologien und Funktionsweise","Funktionen und Ausstattung","Was es bietet"]:lang==="en"?["Technologies and operation","Features and design","What it offers"]:["Technológiák és működés","Funkciók és kialakítás","Amit nyújt"];return <><p>{detail.intro}</p><h3>{headings[0]}</h3><p>{detail.technology}</p><h3>{headings[1]}</h3><p>{detail.features}</p><h3>{headings[2]}</h3><p>{detail.claims}</p></>;})()}
+    <a href={olyDetails[p.name].source} target="_blank" rel="noopener noreferrer">{lang==="hu"?"Hivatalos OlyLife termékadatlap":lang==="de"?"Offizielle OlyLife-Produktseite":"Official OlyLife product page"} ↗</a>
     </details>}<span className="olyDisabled">{t.button}</span></div>
    </article>)}</div>
    <a className="olySource" href="https://www.olylifeint.com/Main/En/products.php" target="_blank" rel="noopener noreferrer">{t.source} ↗</a>
