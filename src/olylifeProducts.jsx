@@ -15,7 +15,7 @@ export const olyProductPages = {
     intro:
       "A THz Tera-P90+ egyetlen rendszerben egyesíti a PEMF-et, a terahertz-technológiát, a vörös fényt, az EMS-t és az RF-et. A lábpaneles főegység mellé a Revitaluxe masszírozó és a Frost Age arcápoló készülék is a csomag része – így a regeneráció, a jó közérzet és a bőrápolás egy helyen, otthon valósulhat meg.",
     box: ["THz Tera-P90+ főegység", "Revitaluxe masszírozó", "Frost Age arcápoló készülék", "Vezeték nélküli infravörös távirányító", "Tápegység, vezető gélek és használati útmutató"],
-    benefits: ["támogathatja a vérkeringést és a mikrokeringést", "segíthet csillapítani a hát-, derék-, nyak- és ízületi fájdalmakat (TENS)", "hozzájárulhat a gyorsabb regenerációhoz", "segíthet ellazítani a feszült, fáradt izmokat", "támogathatja a kollagéntermelést és a bőr feszességét", "segíthet csökkenteni a ráncok látványát", "támogathatja a hajhagymák működését hajhullás esetén"],
+    benefits: ["támogathatja a vérkeringést és a mikrokeringést", "segíthet csillapítani a hát-, derék-, nyak- és ízületi fájdalmakat (TENS)", "hozzájárulhat a gyorsabb regenerációhoz", "segíthet ellazítani a feszült, fáradt izmokat", "támogathatja a kollagéntermelést és a bőr feszességét", "segíthet csökkenteni a ráncok látványát", "támogathatja a hajhagymák működését hajhullás esetén", "a kisállatodnak is jót tehet"],
     hook: {
       title: "Fáradtság, lassú regenerálódás, feszült izmok?",
       text: "Sokan érzik úgy, hogy lassabban töltődnek fel, feszesek az izmaik, csökken az energiájuk, és a bőrük rugalmassága is változik. A Tera-P90+ azoknak készült, akik nem egyetlen területre keresnek megoldást, hanem egy átfogó rendszert a mindennapi regenerációhoz, a jó közérzethez és a bőrápoláshoz.",
@@ -104,7 +104,7 @@ export const olyProductPages = {
     intro:
       "A Tera-P90 két technológiát egyesítő otthoni wellnessrendszer: a PEMF és a terahertz-technológia egyetlen lábpaneles készülékben dolgozik együtt, hogy támogassa a szervezet természetes folyamatait és a sejtek működését.",
     box: ["THz Tera-P90 főegység", "Tápegység", "Használati útmutató"],
-    benefits: ["támogathatja a vérkeringést és a mikrokeringést", "jólesik, ha gyakran fázik a kezed-lábad, vagy estére elnehezül a lábad", "hozzájárulhat a gyorsabb regenerációhoz terhelés után", "segíthet ellazítani a merev, feszes izmokat", "támogathatja a szervezet öngyógyító képességét", "több energiát és jobb közérzetet adhat"],
+    benefits: ["támogathatja a vérkeringést és a mikrokeringést", "jólesik, ha gyakran fázik a kezed-lábad, vagy estére elnehezül a lábad", "hozzájárulhat a gyorsabb regenerációhoz terhelés után", "segíthet ellazítani a merev, feszes izmokat", "támogathatja a szervezet öngyógyító képességét", "több energiát és jobb közérzetet adhat", "a kisállatodnak is jót tehet"],
     hook: {
       title: "Amikor a szervezeted több törődést kér",
       text: "Fáradtság, lassabb regenerálódás, gyengébbnek érzett keringés, feszes izmok – és az érzés, hogy a szervezeted már nem működik olyan lendületesen, mint régen. A Tera-P90 otthoni technológia, amely a PEMF és a terahertz-energia együttes erejével támogatja a szervezet természetes folyamatait.",
