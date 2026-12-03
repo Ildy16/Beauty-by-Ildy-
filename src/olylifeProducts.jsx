@@ -1,5 +1,6 @@
 import React from "react";
 import { ArrowLeft, Check } from "lucide-react";
+import { olyProductText, olyUi } from "./olylifeProductsI18n.js";
 
 // Full OlyLife product pages (#olylife/<slug>). Own editorial wording,
 // wellness and cosmetic language only – no medical or therapeutic claims.
@@ -325,12 +326,15 @@ export const olyProductPages = {
   }
 };
 
-export function OlyProductPage({ slug }) {
-  const p = olyProductPages[slug];
-  if (!p) return null;
+export function OlyProductPage({ slug, lang = "hu" }) {
+  const base = olyProductPages[slug];
+  if (!base) return null;
+  const tr = lang !== "hu" ? olyProductText[lang]?.[slug] : null;
+  const p = tr ? { ...base, ...tr } : base;
+  const ui = olyUi[tr ? lang : "hu"];
   return (
     <article className="olyPdp">
-      <a className="olyPdpBack" href="#olylife"><ArrowLeft size={14} /> Vissza az OlyLife készülékekhez</a>
+      <a className="olyPdpBack" href="#olylife"><ArrowLeft size={14} /> {ui.back}</a>
       <header className="olyPdpTop">
         <div className="olyPdpImage"><img src={p.image} alt={p.name} /></div>
         <div className="olyPdpInfo">
@@ -340,7 +344,7 @@ export function OlyProductPage({ slug }) {
           {p.price && <p className="olyPdpPrice">{p.price}</p>}
           <p className="olyPdpIntro">{p.intro}</p>
           {p.availability && <p className="olyPdpNote">{p.availability}</p>}
-          {p.box && <><h2 className="olyPdpSmallTitle">A csomag tartalma</h2>
+          {p.box && <><h2 className="olyPdpSmallTitle">{ui.box}</h2>
           <ul className="olyPdpChecks">{p.box.map((x) => <li key={x}><Check size={15} />{x}</li>)}</ul></>}
         </div>
       </header>
@@ -351,7 +355,7 @@ export function OlyProductPage({ slug }) {
       </section>}
 
       {p.techs && <section className="olyPdpTechs">
-        <h2>{p.techsTitle || "Technológiák"}</h2>
+        <h2>{p.techsTitle || ui.techs}</h2>
         <div>{p.techs.map(([n, d]) => <div key={n}><strong>{n}</strong><p>{d}</p></div>)}</div>
       </section>}
 
@@ -376,24 +380,24 @@ export function OlyProductPage({ slug }) {
       </section>}
 
       {p.specs && <section className="olyPdpSpecs">
-        <h2>Műszaki adatok</h2>
+        <h2>{ui.specs}</h2>
         <table><tbody>{p.specs.map(([k, v]) => <tr key={k}><th>{k}</th><td>{v}</td></tr>)}</tbody></table>
       </section>}
 
       {p.usage && p.contra && <div className="olyPdpTwo">
         <section className="olyPdpBox">
-          <h2>{p.usageTitle || "Használat"}</h2>
+          <h2>{p.usageTitle || ui.usage}</h2>
           <ul className="olyPdpChecks">{p.usage.map((x) => <li key={x}><Check size={15} />{x}</li>)}</ul>
         </section>
         <section className="olyPdpBox olyPdpWarn">
-          <h2>{p.contraTitle || "Mikor ne használd?"}</h2>
+          <h2>{p.contraTitle || ui.contra}</h2>
           <ul>{p.contra.map((x) => <li key={x}>{x}</li>)}</ul>
-          {p.contraLocal && <><h3>{p.contraLocalTitle || "Helyi ellenjavallatok – ezeken a területeken ne használd"}</h3><ul>{p.contraLocal.map((x) => <li key={x}>{x}</li>)}</ul></>}
-          <p>{p.contraNote || "Ha bármilyen egészségügyi kérdésed van, használat előtt kérdezd meg a kezelőorvosodat."}</p>
+          {p.contraLocal && <><h3>{p.contraLocalTitle || ui.contraLocal}</h3><ul>{p.contraLocal.map((x) => <li key={x}>{x}</li>)}</ul></>}
+          <p>{p.contraNote || ui.contraNote}</p>
         </section>
       </div>}
 
-      <p className="olyPdpDisclaimer">Az OlyLife termékek wellness- és szépségápolási eszközök, nem orvostechnikai eszközök, és nem szolgálnak betegségek diagnosztizálására, kezelésére vagy megelőzésére.</p>
+      <p className="olyPdpDisclaimer">{ui.disclaimer}</p>
     </article>
   );
 }
