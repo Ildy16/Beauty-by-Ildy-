@@ -455,6 +455,7 @@ export function OlyProductPage({ slug, lang = "hu" }) {
       </div>}
 
       <p className="olyPdpDisclaimer">{ui.disclaimer}</p>
+      <p className="olyPdpPartner">{ui.partner}</p>
     </article>
   );
 }

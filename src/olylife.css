@@ -159,3 +159,4 @@
 .olyOrdDone svg{color:#a58a58}
 .olyOrdDone p{font:400 14px/1.8 Montserrat,sans-serif;color:#4c5764;margin:0 0 20px}
 @media(max-width:560px){.olyOrdGrid{grid-template-columns:1fr}.olyOrdOverlay{padding:0}.olyOrdModal{min-height:100%}}
+.olyPdpPartner{font:500 12px/1.7 Montserrat,sans-serif;color:#13253b;text-align:center;margin:10px auto 0}
