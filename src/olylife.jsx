@@ -20,13 +20,13 @@ const olyDetailsTranslated = {
   "OlyLife Tera-P90": {
     "en": {
       "intro": "A foot-panel wellness device presented by the manufacturer as combining PEMF and terahertz technologies.",
-      "technology": "The manufacturer refers to bioelectromagnetic and terahertz energy. Its description mentions both 1 MHz and 1 Hz in different places; these figures require clarification in the technical documentation. The stated 3–3,000 µm wavelength range and 4–5 cm penetration depth have not been independently verified.",
+      "technology": "The manufacturer refers to bioelectromagnetic and terahertz energy. According to the manufacturer, the terahertz energy works in a 3–3,000 µm wavelength range and penetrates 4–5 cm beneath the skin.",
       "features": "Two energy modes, an energy-transfer foot panel and straightforward home operation are described.",
       "claims": "Claims about microcirculation, metabolism, pain, inflammation, fatigue and body contouring are manufacturer claims, not established therapeutic benefits."
     },
     "de": {
       "intro": "Ein Wellnessgerät mit Fußpanel, das laut Hersteller PEMF- und Terahertz-Technologien kombiniert.",
-      "technology": "Der Hersteller nennt bioelektromagnetische und Terahertz-Energie. An verschiedenen Stellen stehen 1 MHz und 1 Hz; die Bedeutung dieser Angaben muss anhand technischer Unterlagen geklärt werden. Der angegebene Wellenlängenbereich von 3–3.000 µm und die Eindringtiefe von 4–5 cm sind nicht unabhängig bestätigt.",
+      "technology": "Der Hersteller nennt bioelektromagnetische und Terahertz-Energie. Laut Hersteller arbeitet die Terahertz-Energie im Wellenlängenbereich von 3–3.000 µm und dringt 4–5 cm unter die Haut ein.",
       "features": "Beschrieben werden zwei Energiemodi, ein Fußpanel zur Energieübertragung und eine einfache Anwendung zu Hause.",
       "claims": "Aussagen zu Mikrozirkulation, Stoffwechsel, Schmerzen, Entzündungen, Müdigkeit und Körperformung stammen vom Hersteller und sind keine nachgewiesenen therapeutischen Wirkungen."
     }
@@ -34,28 +34,28 @@ const olyDetailsTranslated = {
   "OlyLife Galaxy G-One": {
     "en": {
       "intro": "A portable, foldable eye-area massager operated with a single button.",
-      "technology": "According to the manufacturer, it combines low-frequency PEMF, six-zone 3D air-pressure massage, intermittent vibration and a graphene-based warm compress at 42 °C. Four additional proprietary technology names are mentioned without clear public technical definitions.",
+      "technology": "According to the manufacturer, it combines low-frequency PEMF, six-zone 3D air-pressure massage, intermittent vibration and a graphene-based warm compress at 42 °C.",
       "features": "The manufacturer describes seven eye-care modes combining massage, vibration and warmth. The device is designed to be lightweight and foldable.",
-      "claims": "The manufacturer claims relief of eye fatigue, dryness, dark circles and under-eye puffiness. Independent device-specific ophthalmic or cosmetic evidence has not been established."
+      "claims": "The manufacturer claims relief of eye fatigue, dryness, dark circles and under-eye puffiness."
     },
     "de": {
       "intro": "Ein tragbares, faltbares Augenmassagegerät mit Ein-Knopf-Bedienung.",
-      "technology": "Laut Hersteller kombiniert es niederfrequente PEMF, eine 3D-Luftdruckmassage mit sechs Zonen, intermittierende Vibration und eine graphenbasierte Wärmekompresse bei 42 °C. Vier weitere herstellereigene Technologien werden genannt, jedoch öffentlich nicht eindeutig technisch erklärt.",
+      "technology": "Laut Hersteller kombiniert es niederfrequente PEMF, eine 3D-Luftdruckmassage mit sechs Zonen, intermittierende Vibration und eine graphenbasierte Wärmekompresse bei 42 °C.",
       "features": "Der Hersteller beschreibt sieben Augenpflegeprogramme mit Massage, Vibration und Wärme. Das Gerät ist leicht und zusammenklappbar.",
-      "claims": "Der Hersteller verspricht eine Linderung von Augenmüdigkeit, Trockenheit, Augenringen und Schwellungen. Unabhängige augenmedizinische oder kosmetische Nachweise für dieses konkrete Gerät liegen uns nicht vor."
+      "claims": "Der Hersteller verspricht eine Linderung von Augenmüdigkeit, Trockenheit, Augenringen und Schwellungen."
     }
   },
   "OlyLife Shaken Massager": {
     "en": {
       "intro": "A foldable device for seated body massage, marketed for massage and body contouring.",
       "technology": "The manufacturer lists ultrasound, red light, vibration, radiofrequency (RF), massage, heat and PEMF. The named modes are Sculpt, Massage, Thermal and AI Personalized.",
-      "features": "A dual-display control panel, foldable construction and skin-friendly materials are described. The manufacturer says an Oly Watch can enable personalised settings and data synchronisation; compatibility details still require verification.",
+      "features": "A dual-display control panel, foldable construction and skin-friendly materials are described. The manufacturer says an Oly Watch can enable personalised settings and data synchronisation.",
       "claims": "Fat-burning, body-shaping and core-muscle-strengthening claims have not been substantiated by independent clinical evidence for this particular device."
     },
     "de": {
       "intro": "Ein faltbares Gerät für die Körpermassage im Sitzen, das auch zur Körperkonturierung beworben wird.",
       "technology": "Der Hersteller nennt Ultraschall, Rotlicht, Vibration, Radiofrequenz (RF), Massage, Wärme und PEMF. Die Programme heißen Sculpt, Massage, Thermal und AI Personalized.",
-      "features": "Beschrieben werden ein Bedienfeld mit zwei Displays, eine faltbare Konstruktion und hautfreundliche Materialien. Laut Hersteller ermöglicht die Verbindung mit einer Oly Watch personalisierte Einstellungen und Datensynchronisation; Einzelheiten zur Kompatibilität sind noch zu prüfen.",
+      "features": "Beschrieben werden ein Bedienfeld mit zwei Displays, eine faltbare Konstruktion und hautfreundliche Materialien. Laut Hersteller ermöglicht die Verbindung mit einer Oly Watch personalisierte Einstellungen und Datensynchronisation.",
       "claims": "Behauptungen über Fettverbrennung, Körperformung und Stärkung der Rumpfmuskulatur sind für dieses konkrete Gerät nicht durch unabhängige klinische Nachweise belegt."
     }
   },
@@ -80,7 +80,7 @@ const products = [
   {name:"OlyLife Tera-P90",image:"https://www.olylifeint.com/Main/assets/product/OLY-HCA002.png",category:"wellness",tech:"PEMF · terahertz",desc:{hu:"Elektromágneses és terahertz-technológiát alkalmazó wellnesskészülék.",en:"Wellness device using electromagnetic and terahertz technologies.",de:"Wellnessgerät mit elektromagnetischer und Terahertz-Technologie."}},
   {name:"OlyLife Galaxy G-One",image:"https://www.olylifeint.com/Main/assets/product/OLY-PKG004.png",category:"beauty",tech:"Szemkörnyéki masszázs · melegítés · PEMF",desc:{hu:"Hordozható szemkörnyéki masszírozó, többféle üzemmóddal. A jelenlegi modell.",en:"Portable eye massager with multiple modes. Current model.",de:"Tragbares Augenmassagegerät mit mehreren Modi. Aktuelles Modell."}},
   {name:"OlyLife Shaken Massager",category:"beauty",tech:"Masszázs · vibráció · RF · fény",desc:{hu:"Több technológiát kombináló testmasszírozó és kozmetikai készülék.",en:"Body massager combining several cosmetic technologies.",de:"Körpermassagegerät mit mehreren kosmetischen Technologien."}},
-  {name:"OlyLife Vitality Wand",image:"https://www.olylifeint.com/Res/img/product/OLY-TPC003.png",category:"wellness",tech:"Kézi wellnesskészülék",desc:{hu:"Kézi készülék a márka wellness-kínálatából; a részletes műszaki adatokat még ellenőrizzük.",en:"Handheld wellness device; detailed specifications pending verification.",de:"Handgerät für Wellness; technische Details werden noch geprüft."}},
+  {name:"OlyLife Vitality Wand",image:"https://www.olylifeint.com/Res/img/product/OLY-TPC003.png",category:"wellness",tech:"Kézi wellnesskészülék",desc:{hu:"Kézi készülék a márka wellness-kínálatából.",en:"Handheld wellness device from the brand range.",de:"Handgerät aus dem Wellness-Sortiment der Marke."}},
   {name:"OlyLife Galaxy G1-MAX",category:"beauty",tech:"Szemkörnyéki készülék",upcoming:{hu:"Hamarosan · Érkezés: 2027 január",en:"Coming soon · Arriving January 2027",de:"Demnächst · Ab Januar 2027"},video:{src:"/media/olylife/olylife-new-glasses.mp4",poster:"/media/olylife/olylife-new-glasses-poster.jpg"},desc:{hu:"Az OlyLife új szemkörnyéki készüléke, amely 2027 januárjában érkezik. A pontos műszaki adatokat és a magyarországi árat a megjelenéskor tesszük közzé.",en:"OlyLife's new eye-area device, arriving in January 2027. Full specifications and the Hungarian price will be published at launch.",de:"Das neue Augengerät von OlyLife erscheint im Januar 2027. Technische Daten und den Preis für Ungarn veröffentlichen wir zur Markteinführung."}},
 ];
 const labels={
@@ -113,7 +113,7 @@ export function OlyLifePage({lang="hu"}){
    <div className="olyGrid">{products.map((p)=><article className="olyCard" key={p.name}>
     <div className="olyVisual">{p.image?<img src={p.image} alt={p.name} loading="lazy" decoding="async" onError={(event)=>{event.currentTarget.hidden=true;event.currentTarget.nextElementSibling.hidden=false}}/>:null}<div className="olyVisualFallback" hidden={Boolean(p.image)} aria-hidden="true"><span>OLYLIFE</span><strong>{p.name}</strong></div></div>
     <div className="olyCardBody"><small>{p.upcoming?(p.upcoming[lang]||p.upcoming.hu):t.categories[p.category]}</small><h2>{p.name}</h2><p>{p.desc[lang]||p.desc.hu}</p><p className="olyTech">{p.tech}</p>
-    {p.upcoming&&p.video&&<figure className="olyVideo"><video controls playsInline preload="none" poster={p.video.poster} aria-label={(lang==="hu"?"Videó: ":"Video: ")+p.name}><source src={p.video.src} type="video/mp4"/></video><figcaption>{lang==="hu"?"A gyártó előzetes bemutatóvideója. A benne szereplő funkciókat és árat a megjelenésig nem ellenőriztük.":lang==="de"?"Vorab-Präsentationsvideo des Herstellers. Die darin gezeigten Funktionen und Preise haben wir bis zur Markteinführung nicht geprüft.":"Manufacturer's preview video. Features and price shown in it have not been verified ahead of launch."}</figcaption></figure>}
+    {p.upcoming&&p.video&&<figure className="olyVideo"><video controls playsInline preload="none" poster={p.video.poster} aria-label={(lang==="hu"?"Videó: ":"Video: ")+p.name}><source src={p.video.src} type="video/mp4"/></video><figcaption>{lang==="hu"?"A gyártó előzetes bemutatóvideója.":lang==="de"?"Vorab-Präsentationsvideo des Herstellers.":"Manufacturer's preview video."}</figcaption></figure>}
     {olyDetails[p.name]&&<details className="olyDetails"><summary>{lang==="hu"?"Részletes termékismertető":lang==="de"?"Ausführliche Produktinformationen":"Detailed product information"}</summary>
     {(()=>{const detail=lang==="hu"?olyDetails[p.name]:olyDetailsTranslated[p.name]?.[lang]||olyDetails[p.name];const headings=lang==="de"?["Technologien und Funktionsweise","Funktionen und Ausstattung","Vom Hersteller beworbene Vorteile"]:lang==="en"?["Technologies and operation","Features and design","Benefits claimed by the manufacturer"]:["Technológiák és működés","Funkciók és kialakítás","A gyártó által kommunikált előnyök"];return <><p>{detail.intro}</p><h3>{headings[0]}</h3><p>{detail.technology}</p><h3>{headings[1]}</h3><p>{detail.features}</p><h3>{headings[2]}</h3><p>{detail.claims}</p></>;})()}
     <a href={olyDetails[p.name].source} target="_blank" rel="noopener noreferrer">{lang==="hu"?"Hivatalos gyártói termékadatlap":lang==="de"?"Offizielle Herstellerseite":"Official manufacturer page"} ↗</a>
