@@ -1,6 +1,7 @@
 import React from "react";
 import "./olylife.css";
 import { olyDetails } from "./olylifeDetails.js";
+import { TopicHero } from "./topicHero.jsx";
 
 const olyDetailsTranslated = {
   "OlyLife THZ Tera-P90+": {
@@ -131,7 +132,7 @@ const brandStory = {
 export function OlyLifePage({lang="hu"}){
  const t=labels[lang]||labels.hu;
  return <main className="olyPage">
-  <header className="olyHero olyHeroWithVideo"><div className="olyHeroText"><p>{t.eyebrow}</p><h1>OLYLIFE</h1><div className="olyGoldRule"/><p className="olyLead">{t.lead}</p></div><figure className="olyHeroVideo"><video autoPlay muted loop playsInline controls preload="metadata" poster="/media/olylife/olylife-new-glasses-poster.jpg" aria-label="OlyLife videó: Galaxy G1-MAX és SW-LITE"><source src="/media/olylife/olylife-hero.mp4" type="video/mp4"/></video><figcaption>{lang==="hu"?"Hamarosan":lang==="de"?"Demnächst":"Coming soon"} · Galaxy G1-MAX · SW-LITE</figcaption></figure></header>
+  <TopicHero eyebrow={t.eyebrow} title="OLYLIFE" lead={t.lead} note={(lang==="hu"?"Hamarosan":lang==="de"?"Demnächst":"Coming soon")+" · Galaxy G1-MAX · SW-LITE"} backLabel={lang==="hu"?"Vissza a főoldalra":lang==="de"?"Zurück zur Startseite":"Back to home"} videoSrc="/media/olylife/olylife-hero.mp4" videoPoster="/media/olylife/olylife-hero-poster.jpg"/>
   <div className="olyContent"><section className="olyStory" aria-labelledby="olyStoryTitle"><p className="olyStoryKicker">OLYLIFE · BEAUTY BY ILDY</p><h2 id="olyStoryTitle">{brandStory[lang]?.title||brandStory.hu.title}</h2><p className="olyStoryTagline">{brandStory[lang]?.tagline||brandStory.hu.tagline}</p><div className="olyStorySections">{(brandStory[lang]?.sections||brandStory.hu.sections).map(([heading,...paragraphs])=><section key={heading} className="olyStorySection"><h3>{heading}</h3>{paragraphs.map((paragraph)=><p key={paragraph}>{paragraph}</p>)}</section>)}</div><section className="olyWhy" aria-labelledby="olyWhyTitle"><h2 id="olyWhyTitle">{(olyWhy[lang]||olyWhy.hu).title}</h2><div className="olyWhyGrid">{(olyWhy[lang]||olyWhy.hu).items.map(([kicker,title,text])=><article key={kicker}><small>{kicker}</small><h3>{title}</h3><p>{text}</p></article>)}</div></section><section className="olyTechBand" aria-labelledby="olyTechTitle"><h2 id="olyTechTitle">{(olyTech[lang]||olyTech.hu).title}</h2><div className="olyTechGrid">{(olyTech[lang]||olyTech.hu).items.map(([name,full,text,devices])=><article key={name}><strong>{name}</strong><h3>{full}</h3><p>{text}</p><p className="olyTechDevices"><span>{(olyTech[lang]||olyTech.hu).found}</span> {devices}</p></article>)}</div></section><p className="olyStoryClosing">{brandStory[lang]?.closing||brandStory.hu.closing}</p></section><h2 className="olyCollectionTitle">{brandStory[lang]?.collection||brandStory.hu.collection}</h2>
    <div className="olyGrid">{products.map((p)=><article className="olyCard" key={p.name}>
     <div className="olyVisual">{p.image?<img src={p.image} alt={p.name} loading="lazy" decoding="async" onError={(event)=>{event.currentTarget.hidden=true;event.currentTarget.nextElementSibling.hidden=false}}/>:null}<div className="olyVisualFallback" hidden={Boolean(p.image)} aria-hidden="true"><span>OLYLIFE</span><strong>{p.name}</strong></div></div>
