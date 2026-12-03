@@ -426,9 +426,9 @@ const ARTICLES = {
 };
 
 const COPY={
- hu:{back:"Vissza a főoldalra",eyebrow:"BEAUTY BY ILDY · MAGAZIN",title:"Friss beauty radar",lead:"Új technológiák, friss kutatások és valóban érdekes piaci mozgások — nem sajtóközleményként, hanem értelmezve.",source:"FORRÁS",all:"MIND",cats:["LONGEVITY","BEAUTY TECH","MENOPAUZA 40+/50+","NEW SCIENCE","TREND RADAR"]},
- en:{back:"Back to home",eyebrow:"BEAUTY BY ILDY · MAGAZINE",title:"Fresh beauty radar",lead:"New technology, fresh research and market shifts worth watching — interpreted rather than repeated.",source:"SOURCE",all:"ALL",cats:["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"]},
- de:{back:"Zurück zur Startseite",eyebrow:"BEAUTY BY ILDY · MAGAZIN",title:"Fresh Beauty Radar",lead:"Neue Technologien, aktuelle Forschung und relevante Marktbewegungen — eingeordnet statt nur wiederholt.",source:"QUELLE",all:"ALLE",cats:["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"]}
+ hu:{back:"Vissza a főoldalra",eyebrow:"BEAUTY BY ILDY · MAGAZIN",title:"Friss beauty radar",lead:"Új technológiák, friss kutatások és valóban érdekes piaci mozgások.",source:"FORRÁS",all:"MIND",cats:["LONGEVITY","BEAUTY TECH","MENOPAUZA 40+/50+","NEW SCIENCE","TREND RADAR"]},
+ en:{back:"Back to home",eyebrow:"BEAUTY BY ILDY · MAGAZINE",title:"Fresh beauty radar",lead:"New technology, fresh research and market shifts worth watching.",source:"SOURCE",all:"ALL",cats:["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"]},
+ de:{back:"Zurück zur Startseite",eyebrow:"BEAUTY BY ILDY · MAGAZIN",title:"Fresh Beauty Radar",lead:"Neue Technologien, aktuelle Forschung und relevante Marktbewegungen.",source:"QUELLE",all:"ALLE",cats:["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"]}
 };
 
 const CATEGORY_BY_INDEX=[
