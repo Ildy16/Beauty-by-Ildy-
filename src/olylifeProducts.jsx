@@ -1,6 +1,7 @@
 import React from "react";
 import { ArrowLeft, Check } from "lucide-react";
 import { olyProductText, olyUi } from "./olylifeProductsI18n.js";
+import { OlyOrder } from "./olylifeOrder.jsx";
 
 // Full OlyLife product pages (#olylife/<slug>). Own editorial wording,
 // wellness and cosmetic language only – no medical or therapeutic claims.
@@ -394,6 +395,7 @@ export function OlyProductPage({ slug, lang = "hu" }) {
           {p.price && <p className="olyPdpPrice">{p.price}</p>}
           <p className="olyPdpIntro">{p.intro}</p>
           {p.availability && <p className="olyPdpNote">{p.availability}</p>}
+          <OlyOrder slug={slug} name={p.name} price={p.price} lang={tr ? lang : "hu"} />
           {p.box && <><h2 className="olyPdpSmallTitle">{ui.box}</h2>
           <ul className="olyPdpChecks">{p.box.map((x) => <li key={x}><Check size={15} />{x}</li>)}</ul></>}
         </div>
