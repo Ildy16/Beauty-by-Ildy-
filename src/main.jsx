@@ -21,6 +21,7 @@ import { OlyLifePage } from "./olylife.jsx";
 import { DoterraPage } from "./doterra.jsx";
 import { Promotions } from "./promotions.jsx";
 import { MagazinePage } from "./magazine.jsx";
+import { KbeautyOffer } from "./kbeautyOffer.jsx";
 import { SolutionsVisualNav } from "./solutionsVisualNav.jsx";
 import "./styles.css";
 
@@ -43,7 +44,6 @@ const copy = {
     eyebrow: "BEAUTY • TECHNOLOGY • WELLNESS",
     title: "A szépség új dimenziója",
     sub: "Bőrápolás, innovatív technológia és wellness – kívül-belül.",
-    kbeautyOffer: { label: "KOREAI BŐRÁPOLÁS · 5% KEDVEZMÉNY", before: "Rendelj a ", shop: "The Box and Beauty", url: "https://theboxandbeauty.hu/", after: " oldalán, és fizetés előtt írd be a kódot:", code: "Beautyby5" },
     cta: "Fedezd fel a válogatást",
     finderCta: "PRÓBÁLD KI A BEAUTY ÚTVONALAT",
     solutionsTitle: "Megoldások",
@@ -597,16 +597,7 @@ function App() {
             <p className="eyebrow">{t.eyebrow}</p>
             <h1><span className="heroTitleDesktop">{t.title}</span><span className="heroTitleMobile">{t.title.split(" / ").map((part,i)=><span key={i}>{part}</span>)}</span></h1>
             <p className="lead">{t.sub}</p>
-            {t.kbeautyOffer && (
-              <p className="heroOffer">
-                <small>{t.kbeautyOffer.label}</small>
-                <span>
-                  {t.kbeautyOffer.before}
-                  <a href={t.kbeautyOffer.url} target="_blank" rel="noopener noreferrer nofollow sponsored">{t.kbeautyOffer.shop}</a>
-                  {t.kbeautyOffer.after} <strong>{t.kbeautyOffer.code}</strong>
-                </span>
-              </p>
-            )}
+            <KbeautyOffer lang={lang} />
             <nav className="heroTopicNav" aria-label="Fő témák">
               {t.nav.map(([label,target]) => (
                 <a key={target} href={`#${target}`}>{label}</a>
