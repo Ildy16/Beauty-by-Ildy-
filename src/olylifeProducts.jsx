@@ -10,8 +10,8 @@ export const olyProductPages = {
     image: "https://www.olylifeint.com/Res/img/product/OLY-HCA002A.png",
     price: "1 650 USD",
     eyebrow: "OLYLIFE · OTTHONI WELLNESSRENDSZER",
-    techsTitle: "Öt technológia egy rendszerben",
-    subtitle: "Öt technológia. Egyetlen, összehangolt rendszer.",
+    techsTitle: "A rendszer öt technológiája",
+    subtitle: "Öt technológia összhangban – egyetlen készülékcsaládban.",
     intro:
       "A THz Tera-P90+ egyetlen rendszerben egyesíti a PEMF-et, a terahertz-technológiát, a vörös fényt, az EMS-t és az RF-et. A lábpaneles főegység mellé a Revitaluxe masszírozó és a Frost Age arcápoló készülék is a csomag része – így a regeneráció, a jó közérzet és a bőrápolás egy helyen, otthon valósulhat meg.",
     box: ["THz Tera-P90+ főegység", "Revitaluxe masszírozó", "Frost Age arcápoló készülék", "Vezeték nélküli infravörös távirányító", "Tápegység, vezető gélek és használati útmutató"],
@@ -40,8 +40,8 @@ export const olyProductPages = {
         title: "2. Frost Age arcápoló: RF + EMS",
         lead: "Amikor a külső megjelenés is számít",
         text: "A Frost Age 1 MHz-es rádiófrekvenciát (RF) és elektromos izomstimulációt (EMS) ötvöz. Az RF a bőr mélyebb rétegében, az irhában fejti ki hatását, és támogatja a kollagéntermelést, így a bőr feszesebbnek látszik. Az EMS megmozgatja az arcizmokat, segít kiemelni az arc kontúrjait és csökkenteni a ráncok látványát.",
-        listTitle: "Ideális választás, ha szeretnéd:",
-        list: ["feszesebb, rugalmasabb bőrt", "üdébb, szebb bőrképet", "kiemelni az arc és a test kontúrjait", "a ráncok kevésbé látványos megjelenését", "technológiával kiegészíteni a szépségápolási rutinodat"],
+        listTitle: "Neked való, ha szeretnél:",
+        list: ["feszesebb, rugalmasabb bőrt", "üdébb, szebb bőrképet", "kiemelni az arc és a test kontúrjait", "kevésbé látható ráncokat", "technológiával kiegészíteni a szépségápolási rutinodat"],
         note: "Javasolt használat: RF 10 perc, majd EMS 10 perc, váltakozva, hetente több alkalommal.",
       },
       {
@@ -71,7 +71,7 @@ export const olyProductPages = {
       },
     ],
     custom: {
-      title: "Személyre szabható használat",
+      title: "A saját igényeidre hangolva",
       list: ["20 intenzitási fokozat – a saját komfortérzetedhez igazítható", "Továbbfejlesztett lábpanel, akár 47-es cipőméretig", "Vezeték nélküli infravörös távirányító", "Biztosítékos védelem a biztonságos működésért", "Két fogantyú a Frost Age és a Revitaluxe használatához"],
     },
     specs: [
@@ -99,15 +99,15 @@ export const olyProductPages = {
     image: "https://www.olylifeint.com/Main/assets/product/OLY-HCA002.png",
     price: "1 100 USD",
     eyebrow: "OLYLIFE · OTTHONI WELLNESSRENDSZER",
-    subtitle: "Két technológia. Egy összehangolt rendszer. Otthoni használatra.",
+    subtitle: "PEMF és terahertz – kényelmesen, a saját otthonodban.",
     intro:
       "A Tera-P90 két technológiát egyesítő otthoni wellnessrendszer: a PEMF és a terahertz-technológia egyetlen lábpaneles készülékben dolgozik együtt, hogy támogassa a szervezet természetes folyamatait és a sejtek működését.",
     box: ["THz Tera-P90 főegység", "Tápegység", "Használati útmutató"],
     hook: {
-      title: "Úgy érzed, a testednek több támogatás kellene?",
+      title: "Amikor a szervezeted több törődést kér",
       text: "Fáradtság, lassabb regenerálódás, gyengébbnek érzett keringés, feszes izmok – és az érzés, hogy a szervezeted már nem működik olyan lendületesen, mint régen. A Tera-P90 otthoni technológia, amely a PEMF és a terahertz-energia együttes erejével támogatja a szervezet természetes folyamatait.",
     },
-    techsTitle: "Két technológia. Egy cél: a szervezet támogatása",
+    techsTitle: "Így dolgozik a két technológia",
     techs: [
       ["PEMF", "1 MHz-es pulzáló bioelektromágneses energia, amely a sejtek közötti kommunikációt és a sejtek energiafolyamatait támogatja – a regenerációért, a vitalitásért és a jobb közérzetért."],
       ["Terahertz", "A 3–3000 µm-es tartományba eső energia, amelyet „az élet fényeként” is emlegetnek. A molekuláris folyamatokkal kölcsönhatásba lépve támogatja a mikrokeringést és a szövetek működését."],
@@ -115,13 +115,13 @@ export const olyProductPages = {
     modules: [
       {
         title: "Kinek ajánljuk?",
-        lead: "Különösen érdekes lehet számodra, ha gyakran érzed úgy, hogy:",
+        lead: "Neked szól, ha ezek közül több is ismerős:",
         text: "",
-        list: ["hidegek a kezeid, lábaid", "nehéznek érzed a lábadat", "lassan regenerálódsz terhelés után", "feszesek vagy merevek az izmaid", "kevésbé érzed magad energikusnak", "többet szeretnél tenni a szervezeted természetes regenerációjáért", "fáradt vagy leterhelt vagy", "napközben sokat ülsz vagy állsz", "sportolsz, és gyorsabb regenerációt szeretnél"],
+        list: ["gyakran fázik a kezed és a lábad", "estére elnehezül a lábad", "terhelés után nehezebben töltődsz fel", "merevnek, feszesnek érzed az izmaidat", "hiányzik a napi lendületed", "tudatosan támogatnád a szervezeted regenerációját", "sokszor kimerültnek érzed magad", "a napod nagy részét ülve vagy állva töltöd", "sportolsz, és fontos számodra a gyors regeneráció"],
       },
       {
-        title: "Technológia, amely a szervezet működését támogatja",
-        lead: "Nem kell megvárnod, hogy a tested teljesen kimerüljön",
+        title: "Rendszeres törődés a mindennapokban",
+        lead: "Ne csak akkor figyelj magadra, amikor már elfáradtál",
         text: "A rendszeres használat célja, hogy aktívan támogassa a szervezet öngyógyító képességét, a regenerációt és a vitalitást. A Tera-P90 kényelmes, mindennapos otthoni használatra készült: leülsz, a lábadat a kezelőfelületre helyezed, és pihensz.",
         listTitle: "A THz Tera-P90 egység",
         list: ["PEMF-technológia", "Terahertz-technológia", "304-es rozsdamentes acél kezelőfelület", "20 intenzitási fokozat", "30 perces kezelési idő", "31,31 × 14,1 cm-es lábplatform"],
@@ -150,13 +150,13 @@ export const olyProductPages = {
     image: "/media/olylife/olylife-shaken-massager.jpg",
     price: "1 100 USD",
     eyebrow: "OLYLIFE · TESTFORMÁLÁS ÉS MASSZÁZS",
-    subtitle: "7 technológia. Egy készülék. Közvetlenül a derékon.",
+    subtitle: "Hét technológia, amely a derekadra simul.",
     intro: "A Shaken Massager intelligens, derékra rögzíthető készülék, amely hét technológiát egyesít, elsősorban a has és a derék célzott kezelésére. Ülés, pihenés vagy könnyű mozgás közben is viselheted, így könnyen beilleszthető a mindennapjaidba.",
     hook: {
       title: "Felcsatolod, és közben élheted a napod",
       text: "Ultrahang, vibráció, hőterápia, masszázs, rádiófrekvencia, vörös fény és PEMF – mindez egy derékra illeszkedő eszközben. Felcsatolod, kiválasztod az üzemmódot, és közben akár olvashatsz, dolgozhatsz vagy pihenhetsz.",
     },
-    techsTitle: "7 technológia egyetlen készülékben",
+    techsTitle: "Mit rejt a Shaken?",
     techs: [
       ["Ultrahang", "Legalább 40 000 Hz-es ultrahang, amely célzottan a bőr alatti rétegekre hat – a testformáló és zsírcsökkentő funkció része."],
       ["Vibráció", "Mechanikus stimuláció a derék és a has területén, a három üzemmód része."],
@@ -168,8 +168,8 @@ export const olyProductPages = {
     ],
     modules: [
       {
-        title: "Három különböző üzemmód",
-        lead: "Válaszd ki, mire van éppen szükséged",
+        title: "Válassz üzemmódot",
+        lead: "Három beállítás, három különböző élmény",
         text: "",
         subs: [
           { title: "Testformáló mód", text: "Mind a hét technológia együtt dolgozik a derék és a has területén: PEMF, hőterápia, ultrahang, masszázs, vibráció, RF és vörös fény." },
@@ -178,7 +178,7 @@ export const olyProductPages = {
         ],
       },
       {
-        title: "Intelligens vezérlés okosórával",
+        title: "Irányítás a csuklódról",
         lead: "Mozgás közben is kézben tartod",
         text: "A készülék beépített Bluetooth-kapcsolattal működik, és okosórával is vezérelhető. A dokumentáció szerint az okosóra beépített érzékelőkkel a pulzust, a véroxigénszintet és az alvásminőséget is követi.",
         listTitle: "Az okosórával:",
@@ -186,19 +186,19 @@ export const olyProductPages = {
         note: "Az Oly Watch okosóra később érkezik a kínálatba.",
       },
       {
-        title: "Kényelmes, derékra illeszkedő kialakítás",
+        title: "Úgy illeszkedik, mintha rád szabták volna",
         lead: "Mozgás, hajolás és fordulás közben is a helyén marad",
         text: "A 70° és 120° között mozgatható csatlakozó követi a derék mozgását. 60–140 cm-es derékbőséghez és 40–130 kg-os testsúlyhoz ajánlott.",
-        listTitle: "Prémium anyaghasználat – puha szilikon és 304-es rozsdamentes acél",
+        listTitle: "Minőségi anyagok: puha szilikon és 304-es rozsdamentes acél",
         list: ["jó hővezetés", "kopásálló", "korrózióálló", "könnyen tisztítható (alkoholos törlőkendővel)"],
       },
       {
-        title: "Mire használható?",
+        title: "Hol és hogyan segít?",
         lead: "Célzott törődés a derék és a has területén",
         text: "",
-        list: ["a derék és a has területére", "test-wellness", "masszázs és ellazulás", "melegítő rutin", "testformáló rutin", "az aktív életmód és a fitnesz kiegészítése", "otthoni wellness"],
+        list: ["a derék és a has ápolása", "a test kényeztetése", "masszázs, ellazulás", "melegítő kezelés", "alakformáló rutin", "kiegészítés az aktív életmódhoz és az edzéshez", "wellness a saját otthonodban"],
         list2Title: "Neked szól, ha:",
-        list2: ["sokat ülsz", "a wellnessrutinod részeként célzottan foglalkoznál a derekaddal és a hasaddal", "szereted a masszázst és a hőterápiát", "aktív életet élsz", "technológiával egészítenéd ki a testformálást", "olyan készüléket szeretnél, amelyet használat közben viselhetsz", "szülés után formálnád az alakod, de kevés az időd"],
+        list2: ["a napod nagy része ülésből áll", "célzottan törődnél a derekaddal és a hasaddal", "imádod a masszázst és a meleg érzését", "mozgalmas, aktív életet élsz", "a testformálást modern technológiával támogatnád", "használat közben sem szeretnél egy helyben ülni", "a szülés után visszanyernéd az alakod, de kevés a szabadidőd"],
       },
     ],
     specs: [
@@ -228,13 +228,13 @@ export const olyProductPages = {
     image: "https://www.olylifeint.com/Res/img/product/OLY-TPC003.png",
     price: "660 USD",
     eyebrow: "OLYLIFE · REGENERÁCIÓ ÉS ELLAZULÁS",
-    subtitle: "4 technológia. Egy készülék.",
+    subtitle: "Négy technológia egyetlen elegáns pálcában.",
     intro: "A Vitality Wand egyetlen wellnesskészülékben egyesíti a terahertz-hullámokat, az ultra-hosszú hullámú PEMF-technológiát, a hőenergiát és a légmasszázst. A meleg, az irányított légáram és a frekvenciaalapú technológiák együtt támogatják a mindennapi regenerációt, az ellazulást és a komfortérzetet.",
     hook: {
-      title: "Fáradt, feszült vagy túlterhelt a tested?",
-      text: "Sokat ülsz vagy állsz, fizikailag megterhelő a munkád, sportolsz – vagy egyszerűen elfáradt a tested egy hosszú nap után. Adj neki időt a regenerálódásra! A Vitality Wand egymagában kiváltja a külön melegítő-, masszázs- és frekvenciás készülékeket.",
+      title: "Egy hosszú nap után a tested is pihenést kér",
+      text: "Sokat ülsz vagy állsz, fizikailag megterhelő a munkád, sportolsz – vagy egyszerűen elfáradt a tested egy hosszú nap után. Ilyenkor jólesik egy kis feltöltődés. A Vitality Wand egymagában több készüléket helyettesít: melegít, masszíroz, és frekvenciás technológiával is dolgozik.",
     },
-    techsTitle: "4 technológia – 1 regenerációs rutin",
+    techsTitle: "Négy technológia egy regeneráló pillanatért",
     techs: [
       ["Terahertz", "Az elektromágneses spektrum különleges tartománya, „az élet fénye”. Célzottan a kiválasztott testrészre irányítható, és a szervezet természetes folyamatait, a mikrokeringést támogató rutin része lehet."],
       ["PEMF", "Ultra-hosszú hullámú, alacsony frekvenciájú váltakozó mágneses mező, amely a terahertzzel és a hővel együtt dolgozik."],
@@ -243,19 +243,19 @@ export const olyProductPages = {
     ],
     modules: [
       {
-        title: "Milyen problémára keresel megoldást?",
-        lead: "A Vitality Wand sokféle helyzetben segít",
+        title: "Melyik helyzet ismerős?",
+        lead: "A Vitality Wand sokféle élethelyzetben a segítségedre lehet",
         text: "",
         subs: [
-          { title: "Estére nehéznek érzed a tested", text: "Ha sokat ülsz vagy állsz, egy esti regenerációs rutin sokat segíthet." },
-          { title: "Sportolsz", text: "A hő, a légmasszázs és a technológia az edzés utáni regenerációt egészíti ki." },
-          { title: "Feszesek az izmaid", text: "A szabályozott meleg és az egyenletes légáram célzottan, a kiválasztott területen ad komfortot." },
-          { title: "Kikapcsolódnál", text: "Nem kell órákat rászánnod – egy hosszú nap után könnyen beilleszthető az otthoni rutinodba." },
-          { title: "Modernebbet keresel a hagyományos masszázsnál", text: "Ez nem egyszerű masszírozó: négy technológiát egyesít egyetlen készülékben." },
+          { title: "Estére elnehezül a tested", text: "Ha sokat ülsz vagy állsz, egy esti regenerációs rutin sokat segíthet." },
+          { title: "Rendszeresen edzel", text: "A hő, a légmasszázs és a technológia az edzés utáni regenerációt egészíti ki." },
+          { title: "Merevnek érzed az izmaidat", text: "A szabályozott meleg és az egyenletes légáram célzottan, a kiválasztott területen ad komfortot." },
+          { title: "Végre kikapcsolnál", text: "Nem kell órákat rászánnod – egy hosszú nap után könnyen beilleszthető az otthoni rutinodba." },
+          { title: "A klasszikus masszázsnál többre vágysz", text: "Ez nem egyszerű masszírozó: négy technológiát egyesít egyetlen készülékben." },
         ],
       },
       {
-        title: "Nem kell közben a kezedben tartanod",
+        title: "Kéz nélkül is használhatod",
         lead: "Intelligens állvány, automatikus forgással",
         text: "Az intelligens állványnak köszönhetően kéz nélkül is használhatod, így közben pihenhetsz, olvashatsz vagy egyszerűen ellazulhatsz. Az állvány automatikus forgó funkcióval is rendelkezik, a saját igényeidre szabva.",
         listTitle: "Jellemzők",
@@ -265,8 +265,8 @@ export const olyProductPages = {
         title: "Kinek ajánljuk?",
         lead: "Neked szól, ha:",
         text: "",
-        list: ["sokat ülsz vagy állsz", "fizikailag megterhelő a munkád", "rendszeresen sportolsz", "edzés után ellazulnál", "gyakran feszesek az izmaid", "több időt szánnál a regenerációra", "rendszeres otthoni wellnessrutint szeretnél", "egyetlen, többfunkciós készüléket keresel", "helyileg támogatnád egy testrészed öngyógyító képességét", "kisállatodnak is hatékony segítség lehet"],
-        note: "Ne várd meg, amíg teljesen kimerülsz: a regeneráció nem csak akkor fontos, ha már baj van. Tedd a mindennapi rutinod részévé!",
+        list: ["a napodat főleg ülve vagy állva töltöd", "fizikailag megterhelő munkát végzel", "rendszeresen mozogsz, edzel", "edzés után szívesen lazítanál", "gyakran feszülnek az izmaid", "több figyelmet szánnál a regenerációra", "otthoni wellnessrutint építenél", "egyetlen készülékben keresed a legtöbb funkciót", "egy adott testrészed öngyógyító képességét támogatnád", "a kisállatod is élvezheti a jótékony hatását"],
+        note: "A regeneráció nem csak akkor fontos, amikor már baj van – építsd be a hétköznapjaidba.",
       },
     ],
     specs: [
@@ -291,14 +291,14 @@ export const olyProductPages = {
     name: "OlyLife SW-LITE",
     image: "/media/olylife/olylife-sw-lite.jpg",
     eyebrow: "OLYLIFE · HIDROGÉNES VÍZ",
-    subtitle: "A H Bar következő generációja.",
+    subtitle: "A H Bar megújult utódja.",
     intro: "Az SW-LITE modern vízrendszer, amely hidrogénben gazdag vizet állít elő. Továbbfejlesztett vízszűréssel és nagyobb kapacitással a hidrogénes víz a mindennapi folyadékbevitel természetes része lehet.",
     availability: "Várhatóan 2027. március 1-jétől rendelhető.",
     hook: {
       title: "Hidrogénben gazdag víz, minden nap",
       text: "Az SW-LITE a H Bar továbbfejlesztett változata: nagyobb kapacitással és új kialakítással még könnyebben beilleszthető a hidrogénes víz a mindennapjaidba – otthon vagy az irodában.",
     },
-    techsTitle: "Fő funkciók",
+    techsTitle: "Amit tud",
     techs: [
       ["Hidrogénes víz", "Hidrogénnel dúsított vizet állít elő."],
       ["Vízszűrés", "Beépített szűrőrendszer a tisztább vízért."],
@@ -308,11 +308,11 @@ export const olyProductPages = {
     ],
     modules: [
       {
-        title: "Mire jó az SW-LITE? Mit támogat?",
-        lead: "Tudatos vízfogyasztás a mindennapokban",
+        title: "Miben segít az SW-LITE?",
+        lead: "Vele könnyebb, hogy:",
         text: "",
-        list: ["a napi folyadékbevitelt", "a megfelelő hidratáltságot", "az energikusabb mindennapokat", "hidrogénben gazdag víz előállítását", "a tudatosabb vízfogyasztást", "a rendszeres ivási szokások kialakítását", "a tisztább, szűrt víz fogyasztását", "a megfelelő folyadékbevitelt aktív életmód és sport mellett", "a regenerációs és pihenési rutint", "az egészségtudatos életmódot"],
-        note: "Kiemelten: hidrogénben gazdag víz · szűrt víz · napi hidratálás · tudatos vízfogyasztás · az aktív életmód támogatása",
+        list: ["naponta elegendő folyadékot igyál", "jól hidratált maradj", "lendületesebbek legyenek a napjaid", "hidrogénben gazdag víz legyen mindig kéznél", "tudatosabban igyál vizet", "kialakuljon a rendszeres ivás szokása", "tisztább, szűrt vizet fogyassz", "sport és aktív életmód mellett is elég folyadékhoz juss", "a pihenés és a regeneráció is támogatást kapjon", "az egészségtudatos életmódod része legyen"],
+        note: "Röviden: hidrogénben gazdag, szűrt víz a mindennapi hidratáláshoz és az aktív életmódhoz.",
       },
     ],
     specs: [

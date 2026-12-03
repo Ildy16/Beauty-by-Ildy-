@@ -30,11 +30,11 @@ export const olyProductText = {
   en: {
     "tera-p90-plus": {
       eyebrow: "OLYLIFE · HOME WELLNESS SYSTEM",
-      subtitle: "Five technologies. One coordinated system.",
+      subtitle: "Five technologies in harmony – in one device family.",
       intro: "The THz Tera-P90+ combines PEMF, terahertz technology, red light, EMS and RF in a single system. Alongside the foot-panel main unit, the Revitaluxe massager and the Frost Age facial device are part of the package – so regeneration, well-being and skincare come together in one place, at home.",
       box: ["THz Tera-P90+ main unit", "Revitaluxe massager", "Frost Age facial device", "Wireless infrared remote control", "Power supply, conductive gels and user manual"],
       hook: { title: "Tiredness, slow recovery, tense muscles?", text: "Many people feel that they recharge more slowly, their muscles are tight, their energy is lower and their skin is losing elasticity. The Tera-P90+ is made for those who are not looking for a solution for just one area, but for a complete system for everyday regeneration, well-being and skincare." },
-      techsTitle: "Five technologies in one system",
+      techsTitle: "The five technologies of the system",
       techs: [
         ["PEMF", "A pulsed electromagnetic field that supports cell function and cellular energy processes."],
         ["Terahertz", "Often called “the light of life”, a technology that supports microcirculation and tissue function."],
@@ -44,7 +44,7 @@ export const olyProductText = {
       ],
       modules: [
         { title: "1. Main unit: PEMF + terahertz", lead: "Inner support for everyday vitality", text: "The main unit combines the power of PEMF and terahertz technology. PEMF supports cell function and energy processes, while terahertz supports microcirculation and tissue function. You use it comfortably while seated: place your feet on the stainless steel surface and let the device do the rest.", listTitle: "What does it support?", list: ["everyday vitality and energy", "regeneration and recharging", "microcirculation", "the body's natural functions", "general well-being"], list2Title: "Features", list2: ["PEMF and terahertz technology in one device", "Heat-based operation", "304 stainless steel treatment surface", "20 adjustable intensity levels", "Wireless infrared remote control"] },
-        { title: "2. Frost Age facial device: RF + EMS", lead: "When appearance matters too", text: "Frost Age combines 1 MHz radiofrequency (RF) and electrical muscle stimulation (EMS). RF works in the deeper layer of the skin, the dermis, and supports collagen production so the skin looks firmer. EMS activates the facial muscles, helps define the facial contours and reduces the visibility of wrinkles.", listTitle: "The ideal choice if you want:", list: ["firmer, more elastic skin", "a fresher, more beautiful complexion", "to define the contours of your face and body", "wrinkles to look less visible", "to add technology to your beauty routine"], note: "Suggested use: RF 10 minutes, then EMS 10 minutes, alternating, several times a week." },
+        { title: "2. Frost Age facial device: RF + EMS", lead: "When appearance matters too", text: "Frost Age combines 1 MHz radiofrequency (RF) and electrical muscle stimulation (EMS). RF works in the deeper layer of the skin, the dermis, and supports collagen production so the skin looks firmer. EMS activates the facial muscles, helps define the facial contours and reduces the visibility of wrinkles.", listTitle: "Made for you if you want:", list: ["firmer, more elastic skin", "a fresher, more beautiful complexion", "to define the contours of your face and body", "wrinkles to look less visible", "to add technology to your beauty routine"], note: "Suggested use: RF 10 minutes, then EMS 10 minutes, alternating, several times a week." },
         { title: "3. Revitaluxe massager: EMS, TENS, red light", lead: "For body relaxation and recovery", text: "Revitaluxe combines pulsed, static and rotating magnetic fields with EMS, TENS and red light functions, plus mechanical massage. It is suitable for pampering the neck, shoulders, back, lower back and legs.", listTitle: "Features", list: ["7.8 Hz PEMF", "650 nm red light", "EMS – electrical muscle stimulation", "TENS – transcutaneous electrical nerve stimulation", "Magnetic massage (3000 Gs)", "Mechanical massage (6000 rpm)"],
           subs: [
             { title: "EMS – electrical muscle stimulation", text: "Low-intensity electrical impulses that make the muscles contract – as if they were training.", list: ["rehabilitation", "preventing muscle loss", "improving sports performance", "faster recovery after training"] },
@@ -53,7 +53,7 @@ export const olyProductText = {
           ],
           note: "In short: TENS is for pain relief, EMS is for stimulating and strengthening the muscles." },
       ],
-      custom: { title: "Personalised use", list: ["20 intensity levels – adjustable to your own comfort", "Improved foot panel, up to shoe size 47 (EU)", "Wireless infrared remote control", "Fuse protection for safe operation", "Two handles for using the Frost Age and the Revitaluxe"] },
+      custom: { title: "Tuned to your needs", list: ["20 intensity levels – adjustable to your own comfort", "Improved foot panel, up to shoe size 47 (EU)", "Wireless infrared remote control", "Fuse protection for safe operation", "Two handles for using the Frost Age and the Revitaluxe"] },
       specs: [
         ["Brand", "OlyLife"], ["Model", "THz Tera-P90+"], ["Type", "Multi-technology frequency system"], ["Technologies", "PEMF · terahertz · red light · EMS · RF"], ["Intensity", "20 levels"],
         ["Treatment surface", "304 stainless steel, 31.31 × 14.1 cm"], ["Foot size", "Up to size 47 (EU)"], ["Control", "Wireless infrared remote or manual control"],
@@ -66,18 +66,18 @@ export const olyProductText = {
     },
     "tera-p90": {
       eyebrow: "OLYLIFE · HOME WELLNESS SYSTEM",
-      subtitle: "Two technologies. One coordinated system. For home use.",
+      subtitle: "PEMF and terahertz – in the comfort of your own home.",
       intro: "The Tera-P90 is a home wellness system that combines two technologies: PEMF and terahertz technology work together in a single foot-panel device to support the body's natural processes and cell function.",
       box: ["THz Tera-P90 main unit", "Power supply", "User manual"],
-      hook: { title: "Do you feel your body needs more support?", text: "Tiredness, slower recovery, a feeling of weaker circulation, tight muscles – and the sense that your body no longer runs as smoothly as it used to. The Tera-P90 is a home technology that supports the body's natural processes with the combined power of PEMF and terahertz energy." },
-      techsTitle: "Two technologies. One goal: supporting the body",
+      hook: { title: "When your body asks for more care", text: "Tiredness, slower recovery, a feeling of weaker circulation, tight muscles – and the sense that your body no longer runs as smoothly as it used to. The Tera-P90 is a home technology that supports the body's natural processes with the combined power of PEMF and terahertz energy." },
+      techsTitle: "How the two technologies work",
       techs: [
         ["PEMF", "1 MHz pulsed bioelectromagnetic energy that supports communication between cells and cellular energy processes – for regeneration, vitality and better well-being."],
         ["Terahertz", "Energy in the 3–3000 µm range, often called “the light of life”. By interacting with molecular processes it supports microcirculation and tissue function."],
       ],
       modules: [
-        { title: "Who is it for?", lead: "It may be especially interesting for you if you often feel that:", text: "", list: ["your hands and feet are cold", "your legs feel heavy", "you recover slowly after exertion", "your muscles are tight or stiff", "you feel less energetic", "you would like to do more for your body's natural regeneration", "you are tired or overloaded", "you sit or stand a lot during the day", "you do sport and want faster recovery"] },
-        { title: "Technology that supports how your body works", lead: "You don't have to wait until your body is completely exhausted", text: "Regular use aims to actively support the body's self-healing ability, regeneration and vitality. The Tera-P90 is designed for comfortable everyday use at home: sit down, place your feet on the treatment surface and relax.", listTitle: "The THz Tera-P90 unit", list: ["PEMF technology", "Terahertz technology", "304 stainless steel treatment surface", "20 intensity levels", "30-minute session", "31.31 × 14.1 cm foot platform"] },
+        { title: "Who is it for?", lead: "It's for you if several of these sound familiar:", text: "", list: ["your hands and feet often feel cold", "your legs feel heavy by the evening", "it takes you longer to recharge after exertion", "your muscles feel stiff and tight", "you miss your everyday energy", "you want to consciously support your body's regeneration", "you often feel exhausted", "you spend most of your day sitting or standing", "you do sport and quick recovery matters to you"] },
+        { title: "Regular care in everyday life", lead: "Don't only look after yourself once you are already worn out", text: "Regular use aims to actively support the body's self-healing ability, regeneration and vitality. The Tera-P90 is designed for comfortable everyday use at home: sit down, place your feet on the treatment surface and relax.", listTitle: "The THz Tera-P90 unit", list: ["PEMF technology", "Terahertz technology", "304 stainless steel treatment surface", "20 intensity levels", "30-minute session", "31.31 × 14.1 cm foot platform"] },
       ],
       specs: [
         ["Brand", "OlyLife"], ["Model", "THz Tera-P90"], ["Type", "Two-technology frequency system"], ["Technologies", "PEMF · terahertz"], ["Body and facial attachments", "None (these are part of the Tera-P90+ package)"],
@@ -90,10 +90,10 @@ export const olyProductText = {
     },
     "shaken-massager": {
       eyebrow: "OLYLIFE · BODY SHAPING AND MASSAGE",
-      subtitle: "7 technologies. One device. Right on your waist.",
+      subtitle: "Seven technologies that hug your waist.",
       intro: "The Shaken Massager is a smart, waist-worn device that combines seven technologies, mainly for targeted care of the abdomen and waist. You can wear it while sitting, resting or moving lightly, so it fits easily into your day.",
       hook: { title: "Strap it on and get on with your day", text: "Ultrasound, vibration, heat therapy, massage, radiofrequency, red light and PEMF – all in one device that fits around your waist. Strap it on, choose a mode, and read, work or relax in the meantime." },
-      techsTitle: "7 technologies in a single device",
+      techsTitle: "What's inside the Shaken?",
       techs: [
         ["Ultrasound", "Ultrasound of at least 40,000 Hz that targets the layers beneath the skin – part of the body-shaping and fat-reduction function."],
         ["Vibration", "Mechanical stimulation of the waist and abdomen, part of all three modes."],
@@ -104,14 +104,14 @@ export const olyProductText = {
         ["PEMF", "7.8 Hz ultra-low-frequency PEMF – active in all three modes."],
       ],
       modules: [
-        { title: "Three different modes", lead: "Choose what you need right now", text: "", subs: [
+        { title: "Choose your mode", lead: "Three settings, three different experiences", text: "", subs: [
           { title: "Body-shaping mode", text: "All seven technologies work together on the waist and abdomen: PEMF, heat therapy, ultrasound, massage, vibration, RF and red light." },
           { title: "Massage mode", text: "PEMF, massage, vibration, heat therapy and RF – for more comfortable, regenerative use." },
           { title: "Heat therapy mode", text: "PEMF and heat therapy – the simplest, comfort-focused mode for keeping the waist warm." },
         ] },
-        { title: "Smart control with a smartwatch", lead: "Stay in control even on the move", text: "The device has built-in Bluetooth and can also be controlled with a smartwatch. According to the documentation, the smartwatch's built-in sensors also track heart rate, blood oxygen level and sleep quality.", listTitle: "With the smartwatch you can:", list: ["switch modes", "adjust the intensity", "access the functions during use", "control the device while moving"], note: "The Oly Watch smartwatch will be added to the range later." },
-        { title: "Comfortable design that fits your waist", lead: "Stays in place while you move, bend and turn", text: "The connector moves between 70° and 120° and follows the movement of your waist. Recommended for waist sizes of 60–140 cm and body weights of 40–130 kg.", listTitle: "Premium materials – soft silicone and 304 stainless steel", list: ["good heat conduction", "wear-resistant", "corrosion-resistant", "easy to clean (with an alcohol wipe)"] },
-        { title: "What can it be used for?", lead: "Targeted care for the waist and abdomen", text: "", list: ["the waist and abdomen", "body wellness", "massage and relaxation", "a warming routine", "a body-shaping routine", "complementing an active lifestyle and fitness", "home wellness"], list2Title: "It's for you if:", list2: ["you sit a lot", "you want to care for your waist and abdomen as part of your wellness routine", "you love massage and heat therapy", "you live an active life", "you want to add technology to your body shaping", "you want a device you can wear while using it", "you want to get back in shape after pregnancy but have little time"] },
+        { title: "Control from your wrist", lead: "Stay in control even on the move", text: "The device has built-in Bluetooth and can also be controlled with a smartwatch. According to the documentation, the smartwatch's built-in sensors also track heart rate, blood oxygen level and sleep quality.", listTitle: "With the smartwatch you can:", list: ["switch modes", "adjust the intensity", "access the functions during use", "control the device while moving"], note: "The Oly Watch smartwatch will be added to the range later." },
+        { title: "Fits as if it were made for you", lead: "Stays in place while you move, bend and turn", text: "The connector moves between 70° and 120° and follows the movement of your waist. Recommended for waist sizes of 60–140 cm and body weights of 40–130 kg.", listTitle: "Quality materials: soft silicone and 304 stainless steel", list: ["good heat conduction", "wear-resistant", "corrosion-resistant", "easy to clean (with an alcohol wipe)"] },
+        { title: "Where and how does it help?", lead: "Targeted care for the waist and abdomen", text: "", list: ["caring for the waist and abdomen", "pampering your body", "massage, relaxation", "a warming treatment", "a body-shaping routine", "a complement to an active lifestyle and training", "wellness in your own home"], list2Title: "It's for you if:", list2: ["most of your day is spent sitting", "you want targeted care for your waist and abdomen", "you love massage and the feeling of warmth", "you lead a busy, active life", "you want to support body shaping with modern technology", "you don't want to stay in one place while using it", "you want to regain your figure after pregnancy but have little free time"] },
       ],
       specs: [
         ["Brand", "OlyLife"], ["Model", "Shaken Massager"], ["Type", "Waist-worn wellness and massage device"], ["Technologies", "7: ultrasound, vibration, heat therapy, massage, RF, red light, PEMF"],
@@ -125,10 +125,10 @@ export const olyProductText = {
     },
     "vitality-wand": {
       eyebrow: "OLYLIFE · RECOVERY AND RELAXATION",
-      subtitle: "4 technologies. One device.",
+      subtitle: "Four technologies in one elegant wand.",
       intro: "The Vitality Wand combines terahertz waves, ultra-long-wave PEMF technology, heat energy and air massage in a single wellness device. Warmth, directed airflow and frequency-based technologies work together to support everyday regeneration, relaxation and comfort.",
-      hook: { title: "Is your body tired, tense or overloaded?", text: "You sit or stand a lot, your job is physically demanding, you do sport – or your body is simply tired after a long day. Give it time to recover! On its own, the Vitality Wand replaces separate heating, massage and frequency devices." },
-      techsTitle: "4 technologies – 1 recovery routine",
+      hook: { title: "After a long day, your body needs rest too", text: "You sit or stand a lot, your job is physically demanding, you do sport – or your body is simply tired after a long day. That is when a little recharge feels good. On its own, the Vitality Wand replaces several devices: it warms, massages and works with frequency technology too." },
+      techsTitle: "Four technologies for a moment of recovery",
       techs: [
         ["Terahertz", "A special range of the electromagnetic spectrum, “the light of life”. It can be directed at a chosen part of the body and can be part of a routine that supports the body's natural processes and microcirculation."],
         ["PEMF", "An ultra-long-wave, low-frequency alternating magnetic field that works together with terahertz and heat."],
@@ -136,15 +136,15 @@ export const olyProductText = {
         ["Air massage", "Directed airflow with even, continuous pressure that feels like a massage. Adjustable in three levels."],
       ],
       modules: [
-        { title: "What are you looking for a solution to?", lead: "The Vitality Wand helps in many situations", text: "", subs: [
-          { title: "Your body feels heavy by the evening", text: "If you sit or stand a lot, an evening recovery routine can help a lot." },
-          { title: "You do sport", text: "Heat, air massage and technology complement your post-workout recovery." },
-          { title: "Your muscles are tight", text: "Controlled warmth and even airflow bring comfort, targeted at the chosen area." },
-          { title: "You want to switch off", text: "You don't need to spend hours on it – after a long day it fits easily into your home routine." },
-          { title: "You want something more modern than a traditional massage", text: "This is not a simple massager: it combines four technologies in one device." },
+        { title: "Which situation sounds familiar?", lead: "The Vitality Wand can help in many everyday situations", text: "", subs: [
+          { title: "Your body feels heavy by evening", text: "If you sit or stand a lot, an evening recovery routine can help a lot." },
+          { title: "You train regularly", text: "Heat, air massage and technology complement your post-workout recovery." },
+          { title: "Your muscles feel stiff", text: "Controlled warmth and even airflow bring comfort, targeted at the chosen area." },
+          { title: "You finally want to switch off", text: "You don't need to spend hours on it – after a long day it fits easily into your home routine." },
+          { title: "You want more than a classic massage", text: "This is not a simple massager: it combines four technologies in one device." },
         ] },
-        { title: "No need to hold it in your hand", lead: "Smart stand with automatic rotation", text: "Thanks to the smart stand you can use it hands-free, so you can rest, read or simply relax in the meantime. The stand also has an automatic rotating function, tailored to your needs.", listTitle: "Features", list: ["3 heat levels: 60 / 70 / 80 °C", "3 air levels, to suit your needs", "45-minute automatic shut-off", "Automatic cooling after use", "Automatic cleaning at the end of use", "Smart stand with automatic rotation"] },
-        { title: "Who is it for?", lead: "It's for you if:", text: "", list: ["you sit or stand a lot", "your job is physically demanding", "you do sport regularly", "you want to relax after training", "your muscles are often tight", "you want to spend more time on recovery", "you want a regular wellness routine at home", "you are looking for a single multi-function device", "you want to support the self-healing ability of one part of your body locally", "it can also be an effective help for your pet"], note: "Don't wait until you are completely exhausted: recovery matters not only when something is already wrong. Make it part of your daily routine!" },
+        { title: "Use it hands-free", lead: "Smart stand with automatic rotation", text: "Thanks to the smart stand you can use it hands-free, so you can rest, read or simply relax in the meantime. The stand also has an automatic rotating function, tailored to your needs.", listTitle: "Features", list: ["3 heat levels: 60 / 70 / 80 °C", "3 air levels, to suit your needs", "45-minute automatic shut-off", "Automatic cooling after use", "Automatic cleaning at the end of use", "Smart stand with automatic rotation"] },
+        { title: "Who is it for?", lead: "It's for you if:", text: "", list: ["you spend your day mostly sitting or standing", "you do physically demanding work", "you exercise and train regularly", "you like to unwind after training", "your muscles often feel tense", "you want to pay more attention to recovery", "you want to build a wellness routine at home", "you want most functions in a single device", "you want to support the self-healing ability of a particular part of your body", "your pet can enjoy its benefits too"], note: "Recovery matters not only when something is already wrong – build it into your everyday life." },
       ],
       specs: [
         ["Brand", "OlyLife"], ["Product", "Vitality Wand"], ["Technologies", "Terahertz · PEMF · heat energy · air massage"], ["Heat levels", "60 / 70 / 80 °C"], ["Air levels", "3"],
@@ -157,11 +157,11 @@ export const olyProductText = {
     },
     "sw-lite": {
       eyebrow: "OLYLIFE · HYDROGEN WATER",
-      subtitle: "The next generation of the H Bar.",
+      subtitle: "The renewed successor of the H Bar.",
       intro: "The SW-LITE is a modern water system that produces hydrogen-rich water. With improved water filtration and a larger capacity, hydrogen water can become a natural part of your daily fluid intake.",
       availability: "Expected to be available to order from 1 March 2027.",
       hook: { title: "Hydrogen-rich water, every day", text: "The SW-LITE is the improved version of the H Bar: with a larger capacity and a new design, it makes it even easier to bring hydrogen water into your everyday life – at home or in the office." },
-      techsTitle: "Main functions",
+      techsTitle: "What it can do",
       techs: [
         ["Hydrogen water", "Produces hydrogen-enriched water."],
         ["Water filtration", "Built-in filter system for cleaner water."],
@@ -170,7 +170,7 @@ export const olyProductText = {
         ["Modern design", "Compact, premium look."],
       ],
       modules: [
-        { title: "What is the SW-LITE good for? What does it support?", lead: "Conscious water drinking in everyday life", text: "", list: ["your daily fluid intake", "staying well hydrated", "more energetic days", "producing hydrogen-rich water", "more conscious water drinking", "building regular drinking habits", "drinking cleaner, filtered water", "adequate fluid intake alongside an active lifestyle and sport", "your recovery and rest routine", "a health-conscious lifestyle"], note: "Highlights: hydrogen-rich water · filtered water · daily hydration · conscious water drinking · support for an active lifestyle" },
+        { title: "How does the SW-LITE help?", lead: "It makes it easier to:", text: "", list: ["drink enough fluids every day", "stay well hydrated", "have more energetic days", "always have hydrogen-rich water at hand", "drink water more consciously", "build a regular drinking habit", "drink cleaner, filtered water", "get enough fluids alongside sport and an active lifestyle", "support rest and recovery", "make it part of a health-conscious lifestyle"], note: "In short: hydrogen-rich, filtered water for everyday hydration and an active lifestyle." },
       ],
       specs: [
         ["Brand", "OlyLife"], ["Model", "SW-LITE"], ["Technology", "Hydrogen gas generation technology · water filter system"], ["Predecessor", "H Bar – with a larger capacity and a new design"], ["Use", "Home and office"], ["Availability", "Expected from 1 March 2027"],
@@ -180,11 +180,11 @@ export const olyProductText = {
   de: {
     "tera-p90-plus": {
       eyebrow: "OLYLIFE · WELLNESS-SYSTEM FÜR ZUHAUSE",
-      subtitle: "Fünf Technologien. Ein abgestimmtes System.",
+      subtitle: "Fünf Technologien im Einklang – in einer Gerätefamilie.",
       intro: "Das THz Tera-P90+ vereint PEMF, Terahertz-Technologie, Rotlicht, EMS und RF in einem einzigen System. Neben dem Hauptgerät mit Fußplatte gehören auch der Revitaluxe-Massager und das Frost-Age-Gesichtsgerät zum Paket – so verbinden sich Regeneration, Wohlbefinden und Hautpflege an einem Ort, bei dir zu Hause.",
       box: ["THz Tera-P90+ Hauptgerät", "Revitaluxe-Massager", "Frost-Age-Gesichtsgerät", "Kabellose Infrarot-Fernbedienung", "Netzteil, Kontaktgele und Bedienungsanleitung"],
       hook: { title: "Müdigkeit, langsame Erholung, verspannte Muskeln?", text: "Viele Menschen spüren, dass sie langsamer neue Kraft tanken, ihre Muskeln verspannt sind, ihre Energie nachlässt und ihre Haut an Spannkraft verliert. Das Tera-P90+ ist für alle gemacht, die keine Lösung für nur einen Bereich suchen, sondern ein umfassendes System für tägliche Regeneration, Wohlbefinden und Hautpflege." },
-      techsTitle: "Fünf Technologien in einem System",
+      techsTitle: "Die fünf Technologien des Systems",
       techs: [
         ["PEMF", "Ein pulsierendes elektromagnetisches Feld, das die Zellfunktion und die Energieprozesse der Zellen unterstützt."],
         ["Terahertz", "Oft als „Licht des Lebens“ bezeichnete Technologie, die die Mikrozirkulation und die Funktion des Gewebes unterstützt."],
@@ -194,7 +194,7 @@ export const olyProductText = {
       ],
       modules: [
         { title: "1. Hauptgerät: PEMF + Terahertz", lead: "Innere Unterstützung für die tägliche Vitalität", text: "Das Hauptgerät vereint die Kraft von PEMF und Terahertz-Technologie. PEMF unterstützt die Zellfunktion und die Energieprozesse, Terahertz die Mikrozirkulation und die Funktion des Gewebes. Du nutzt es bequem im Sitzen: Stell deine Füße auf die Edelstahlfläche – den Rest übernimmt das Gerät.", listTitle: "Wobei unterstützt es?", list: ["tägliche Vitalität und Energie", "Regeneration und neue Kraft", "Mikrozirkulation", "die natürlichen Funktionen des Körpers", "allgemeines Wohlbefinden"], list2Title: "Merkmale", list2: ["PEMF- und Terahertz-Technologie in einem Gerät", "Wärmebasierte Funktionsweise", "Anwendungsfläche aus Edelstahl 304", "20 einstellbare Intensitätsstufen", "Kabellose Infrarot-Fernbedienung"] },
-        { title: "2. Frost-Age-Gesichtsgerät: RF + EMS", lead: "Wenn auch das Aussehen zählt", text: "Frost Age kombiniert 1-MHz-Radiofrequenz (RF) und elektrische Muskelstimulation (EMS). RF wirkt in der tieferen Hautschicht, der Lederhaut, und unterstützt die Kollagenbildung, sodass die Haut straffer aussieht. EMS aktiviert die Gesichtsmuskeln, hilft die Gesichtskonturen zu betonen und lässt Falten weniger sichtbar erscheinen.", listTitle: "Die ideale Wahl, wenn du dir wünschst:", list: ["straffere, elastischere Haut", "ein frischeres, schöneres Hautbild", "betonte Konturen von Gesicht und Körper", "weniger sichtbare Falten", "deine Beauty-Routine mit Technologie zu ergänzen"], note: "Empfohlene Anwendung: RF 10 Minuten, dann EMS 10 Minuten, im Wechsel, mehrmals pro Woche." },
+        { title: "2. Frost-Age-Gesichtsgerät: RF + EMS", lead: "Wenn auch das Aussehen zählt", text: "Frost Age kombiniert 1-MHz-Radiofrequenz (RF) und elektrische Muskelstimulation (EMS). RF wirkt in der tieferen Hautschicht, der Lederhaut, und unterstützt die Kollagenbildung, sodass die Haut straffer aussieht. EMS aktiviert die Gesichtsmuskeln, hilft die Gesichtskonturen zu betonen und lässt Falten weniger sichtbar erscheinen.", listTitle: "Wie gemacht für dich, wenn du dir wünschst:", list: ["straffere, elastischere Haut", "ein frischeres, schöneres Hautbild", "betonte Konturen von Gesicht und Körper", "weniger sichtbare Falten", "deine Beauty-Routine mit Technologie zu ergänzen"], note: "Empfohlene Anwendung: RF 10 Minuten, dann EMS 10 Minuten, im Wechsel, mehrmals pro Woche." },
         { title: "3. Revitaluxe-Massager: EMS, TENS, Rotlicht", lead: "Für Entspannung und Regeneration des Körpers", text: "Revitaluxe kombiniert pulsierende, statische und rotierende Magnetfelder mit EMS-, TENS- und Rotlichtfunktion sowie mechanischer Massage. Er eignet sich für Nacken, Schultern, Rücken, unteren Rücken und Beine.", listTitle: "Merkmale", list: ["7,8-Hz-PEMF", "Rotlicht mit 650 nm", "EMS – elektrische Muskelstimulation", "TENS – transkutane elektrische Nervenstimulation", "Magnetmassage (3000 Gs)", "Mechanische Massage (6000 U/min)"],
           subs: [
             { title: "EMS – elektrische Muskelstimulation", text: "Elektrische Impulse mit geringer Intensität, die die Muskeln zum Zusammenziehen bringen – als würden sie trainieren.", list: ["Rehabilitation", "Vorbeugung von Muskelabbau", "Verbesserung der sportlichen Leistung", "schnellere Erholung nach dem Training"] },
@@ -203,7 +203,7 @@ export const olyProductText = {
           ],
           note: "Der Unterschied kurz erklärt: TENS dient der Schmerzlinderung, EMS der Stimulation und Stärkung der Muskeln." },
       ],
-      custom: { title: "Individuell einstellbar", list: ["20 Intensitätsstufen – passend zu deinem Wohlgefühl", "Verbesserte Fußplatte, bis Schuhgröße 47", "Kabellose Infrarot-Fernbedienung", "Sicherungsschutz für einen sicheren Betrieb", "Zwei Handgriffe für Frost Age und Revitaluxe"] },
+      custom: { title: "Auf deine Bedürfnisse abgestimmt", list: ["20 Intensitätsstufen – passend zu deinem Wohlgefühl", "Verbesserte Fußplatte, bis Schuhgröße 47", "Kabellose Infrarot-Fernbedienung", "Sicherungsschutz für einen sicheren Betrieb", "Zwei Handgriffe für Frost Age und Revitaluxe"] },
       specs: [
         ["Marke", "OlyLife"], ["Modell", "THz Tera-P90+"], ["Typ", "Frequenzsystem mit mehreren Technologien"], ["Technologien", "PEMF · Terahertz · Rotlicht · EMS · RF"], ["Intensität", "20 Stufen"],
         ["Anwendungsfläche", "Edelstahl 304, 31,31 × 14,1 cm"], ["Fußgröße", "Bis Größe 47"], ["Steuerung", "Kabellose Infrarot-Fernbedienung oder manuelle Steuerung"],
@@ -216,18 +216,18 @@ export const olyProductText = {
     },
     "tera-p90": {
       eyebrow: "OLYLIFE · WELLNESS-SYSTEM FÜR ZUHAUSE",
-      subtitle: "Zwei Technologien. Ein abgestimmtes System. Für zu Hause.",
+      subtitle: "PEMF und Terahertz – bequem in den eigenen vier Wänden.",
       intro: "Das Tera-P90 ist ein Wellness-System für zu Hause, das zwei Technologien vereint: PEMF und Terahertz arbeiten in einem einzigen Gerät mit Fußplatte zusammen, um die natürlichen Prozesse des Körpers und die Zellfunktion zu unterstützen.",
       box: ["THz Tera-P90 Hauptgerät", "Netzteil", "Bedienungsanleitung"],
-      hook: { title: "Hast du das Gefühl, dein Körper braucht mehr Unterstützung?", text: "Müdigkeit, langsamere Erholung, das Gefühl einer schwächeren Durchblutung, verspannte Muskeln – und der Eindruck, dass dein Körper nicht mehr so schwungvoll funktioniert wie früher. Das Tera-P90 ist eine Technologie für zu Hause, die mit der vereinten Kraft von PEMF und Terahertz-Energie die natürlichen Prozesse des Körpers unterstützt." },
-      techsTitle: "Zwei Technologien. Ein Ziel: den Körper unterstützen",
+      hook: { title: "Wenn dein Körper mehr Zuwendung braucht", text: "Müdigkeit, langsamere Erholung, das Gefühl einer schwächeren Durchblutung, verspannte Muskeln – und der Eindruck, dass dein Körper nicht mehr so schwungvoll funktioniert wie früher. Das Tera-P90 ist eine Technologie für zu Hause, die mit der vereinten Kraft von PEMF und Terahertz-Energie die natürlichen Prozesse des Körpers unterstützt." },
+      techsTitle: "So arbeiten die beiden Technologien",
       techs: [
         ["PEMF", "Pulsierende bioelektromagnetische Energie mit 1 MHz, die die Kommunikation zwischen den Zellen und ihre Energieprozesse unterstützt – für Regeneration, Vitalität und mehr Wohlbefinden."],
         ["Terahertz", "Energie im Bereich von 3–3000 µm, oft als „Licht des Lebens“ bezeichnet. Im Zusammenspiel mit molekularen Prozessen unterstützt sie die Mikrozirkulation und die Funktion des Gewebes."],
       ],
       modules: [
-        { title: "Für wen ist es gedacht?", lead: "Besonders interessant kann es für dich sein, wenn du oft das Gefühl hast, dass:", text: "", list: ["deine Hände und Füße kalt sind", "sich deine Beine schwer anfühlen", "du dich nach Belastung langsam erholst", "deine Muskeln verspannt oder steif sind", "du dich weniger energiegeladen fühlst", "du mehr für die natürliche Regeneration deines Körpers tun möchtest", "du müde oder überlastet bist", "du tagsüber viel sitzt oder stehst", "du Sport treibst und dich schneller erholen möchtest"] },
-        { title: "Technologie, die die Funktionen deines Körpers unterstützt", lead: "Du musst nicht warten, bis dein Körper völlig erschöpft ist", text: "Ziel der regelmäßigen Anwendung ist es, die Selbstheilungskraft des Körpers, die Regeneration und die Vitalität aktiv zu unterstützen. Das Tera-P90 ist für die bequeme tägliche Anwendung zu Hause gemacht: hinsetzen, Füße auf die Anwendungsfläche stellen und entspannen.", listTitle: "Das THz Tera-P90 Gerät", list: ["PEMF-Technologie", "Terahertz-Technologie", "Anwendungsfläche aus Edelstahl 304", "20 Intensitätsstufen", "30 Minuten Anwendungsdauer", "Fußplatte 31,31 × 14,1 cm"] },
+        { title: "Für wen ist es gedacht?", lead: "Das Richtige für dich, wenn dir einiges davon bekannt vorkommt:", text: "", list: ["deine Hände und Füße frieren oft", "am Abend fühlen sich deine Beine schwer an", "nach Belastung brauchst du länger, um neue Kraft zu tanken", "deine Muskeln fühlen sich steif und fest an", "dir fehlt der tägliche Schwung", "du möchtest die Regeneration deines Körpers bewusst unterstützen", "du fühlst dich oft erschöpft", "du verbringst den Großteil des Tages im Sitzen oder Stehen", "du treibst Sport und eine schnelle Erholung ist dir wichtig"] },
+        { title: "Regelmäßige Fürsorge im Alltag", lead: "Achte nicht erst dann auf dich, wenn du schon erschöpft bist", text: "Ziel der regelmäßigen Anwendung ist es, die Selbstheilungskraft des Körpers, die Regeneration und die Vitalität aktiv zu unterstützen. Das Tera-P90 ist für die bequeme tägliche Anwendung zu Hause gemacht: hinsetzen, Füße auf die Anwendungsfläche stellen und entspannen.", listTitle: "Das THz Tera-P90 Gerät", list: ["PEMF-Technologie", "Terahertz-Technologie", "Anwendungsfläche aus Edelstahl 304", "20 Intensitätsstufen", "30 Minuten Anwendungsdauer", "Fußplatte 31,31 × 14,1 cm"] },
       ],
       specs: [
         ["Marke", "OlyLife"], ["Modell", "THz Tera-P90"], ["Typ", "Frequenzsystem mit zwei Technologien"], ["Technologien", "PEMF · Terahertz"], ["Körper- und Gesichtsaufsätze", "Keine (diese gehören zum Tera-P90+ Paket)"],
@@ -240,10 +240,10 @@ export const olyProductText = {
     },
     "shaken-massager": {
       eyebrow: "OLYLIFE · BODYSHAPING UND MASSAGE",
-      subtitle: "7 Technologien. Ein Gerät. Direkt an der Taille.",
+      subtitle: "Sieben Technologien, die sich an deine Taille schmiegen.",
       intro: "Der Shaken Massager ist ein intelligentes Gerät, das an der Taille getragen wird und sieben Technologien vereint – vor allem für die gezielte Pflege von Bauch und Taille. Du kannst ihn im Sitzen, beim Ausruhen oder bei leichter Bewegung tragen, so passt er leicht in deinen Alltag.",
       hook: { title: "Anlegen und den Tag genießen", text: "Ultraschall, Vibration, Wärmetherapie, Massage, Radiofrequenz, Rotlicht und PEMF – alles in einem Gerät, das sich an die Taille anpasst. Anlegen, Modus wählen, und währenddessen lesen, arbeiten oder entspannen." },
-      techsTitle: "7 Technologien in einem einzigen Gerät",
+      techsTitle: "Was steckt im Shaken?",
       techs: [
         ["Ultraschall", "Ultraschall mit mindestens 40.000 Hz, der gezielt auf die Schichten unter der Haut wirkt – Teil der Bodyshaping- und Fettreduktionsfunktion."],
         ["Vibration", "Mechanische Stimulation im Bereich von Taille und Bauch, Teil aller drei Modi."],
@@ -254,14 +254,14 @@ export const olyProductText = {
         ["PEMF", "Ultra-niederfrequentes PEMF mit 7,8 Hz – aktiv in allen drei Modi."],
       ],
       modules: [
-        { title: "Drei verschiedene Modi", lead: "Wähle, was du gerade brauchst", text: "", subs: [
+        { title: "Wähle deinen Modus", lead: "Drei Einstellungen, drei verschiedene Erlebnisse", text: "", subs: [
           { title: "Bodyshaping-Modus", text: "Alle sieben Technologien arbeiten zusammen an Taille und Bauch: PEMF, Wärmetherapie, Ultraschall, Massage, Vibration, RF und Rotlicht." },
           { title: "Massage-Modus", text: "PEMF, Massage, Vibration, Wärmetherapie und RF – für eine angenehmere, regenerierende Anwendung." },
           { title: "Wärmetherapie-Modus", text: "PEMF und Wärmetherapie – der einfachste, auf Wohlgefühl ausgerichtete Modus, um die Taille warm zu halten." },
         ] },
-        { title: "Intelligente Steuerung per Smartwatch", lead: "Auch in Bewegung alles im Griff", text: "Das Gerät verfügt über eine integrierte Bluetooth-Verbindung und lässt sich auch per Smartwatch steuern. Laut Dokumentation erfasst die Smartwatch mit eingebauten Sensoren auch Puls, Blutsauerstoff und Schlafqualität.", listTitle: "Mit der Smartwatch kannst du:", list: ["den Modus wechseln", "die Intensität einstellen", "während der Anwendung auf die Funktionen zugreifen", "das Gerät auch in Bewegung steuern"], note: "Die Oly-Watch-Smartwatch kommt später ins Sortiment." },
-        { title: "Bequemes Design, das sich der Taille anpasst", lead: "Bleibt beim Bewegen, Bücken und Drehen an seinem Platz", text: "Der zwischen 70° und 120° bewegliche Anschluss folgt den Bewegungen der Taille. Empfohlen für einen Taillenumfang von 60–140 cm und ein Körpergewicht von 40–130 kg.", listTitle: "Hochwertige Materialien – weiches Silikon und Edelstahl 304", list: ["gute Wärmeleitung", "verschleißfest", "korrosionsbeständig", "leicht zu reinigen (mit einem Alkoholtuch)"] },
-        { title: "Wofür eignet er sich?", lead: "Gezielte Pflege für Taille und Bauch", text: "", list: ["für Taille und Bauch", "Körper-Wellness", "Massage und Entspannung", "eine wärmende Routine", "eine Bodyshaping-Routine", "als Ergänzung zu aktivem Lebensstil und Fitness", "Wellness zu Hause"], list2Title: "Das Richtige für dich, wenn:", list2: ["du viel sitzt", "du dich im Rahmen deiner Wellness-Routine gezielt um Taille und Bauch kümmern möchtest", "du Massage und Wärmetherapie liebst", "du ein aktives Leben führst", "du dein Bodyshaping mit Technologie ergänzen möchtest", "du ein Gerät möchtest, das du während der Anwendung tragen kannst", "du nach der Schwangerschaft deine Figur formen möchtest, aber wenig Zeit hast"] },
+        { title: "Steuerung vom Handgelenk aus", lead: "Auch in Bewegung alles im Griff", text: "Das Gerät verfügt über eine integrierte Bluetooth-Verbindung und lässt sich auch per Smartwatch steuern. Laut Dokumentation erfasst die Smartwatch mit eingebauten Sensoren auch Puls, Blutsauerstoff und Schlafqualität.", listTitle: "Mit der Smartwatch kannst du:", list: ["den Modus wechseln", "die Intensität einstellen", "während der Anwendung auf die Funktionen zugreifen", "das Gerät auch in Bewegung steuern"], note: "Die Oly-Watch-Smartwatch kommt später ins Sortiment." },
+        { title: "Sitzt wie für dich gemacht", lead: "Bleibt beim Bewegen, Bücken und Drehen an seinem Platz", text: "Der zwischen 70° und 120° bewegliche Anschluss folgt den Bewegungen der Taille. Empfohlen für einen Taillenumfang von 60–140 cm und ein Körpergewicht von 40–130 kg.", listTitle: "Qualitätsmaterialien: weiches Silikon und Edelstahl 304", list: ["gute Wärmeleitung", "verschleißfest", "korrosionsbeständig", "leicht zu reinigen (mit einem Alkoholtuch)"] },
+        { title: "Wo und wie hilft er?", lead: "Gezielte Pflege für Taille und Bauch", text: "", list: ["Pflege von Taille und Bauch", "Verwöhnung für den Körper", "Massage, Entspannung", "eine wärmende Anwendung", "eine figurformende Routine", "Ergänzung zu aktivem Lebensstil und Training", "Wellness in den eigenen vier Wänden"], list2Title: "Das Richtige für dich, wenn:", list2: ["dein Tag größtenteils aus Sitzen besteht", "du dich gezielt um Taille und Bauch kümmern möchtest", "du Massage und das Gefühl von Wärme liebst", "du ein bewegtes, aktives Leben führst", "du die Figurformung mit moderner Technologie unterstützen möchtest", "du während der Anwendung nicht an einem Ort sitzen möchtest", "du nach der Schwangerschaft deine Figur zurückgewinnen möchtest, aber wenig Freizeit hast"] },
       ],
       specs: [
         ["Marke", "OlyLife"], ["Modell", "Shaken Massager"], ["Typ", "An der Taille getragenes Wellness- und Massagegerät"], ["Technologien", "7: Ultraschall, Vibration, Wärmetherapie, Massage, RF, Rotlicht, PEMF"],
@@ -275,10 +275,10 @@ export const olyProductText = {
     },
     "vitality-wand": {
       eyebrow: "OLYLIFE · REGENERATION UND ENTSPANNUNG",
-      subtitle: "4 Technologien. Ein Gerät.",
+      subtitle: "Vier Technologien in einem eleganten Stab.",
       intro: "Der Vitality Wand vereint Terahertz-Wellen, ultralangwellige PEMF-Technologie, Wärmeenergie und Luftmassage in einem einzigen Wellness-Gerät. Wärme, gerichteter Luftstrom und frequenzbasierte Technologien unterstützen gemeinsam die tägliche Regeneration, Entspannung und das Wohlgefühl.",
-      hook: { title: "Ist dein Körper müde, verspannt oder überlastet?", text: "Du sitzt oder stehst viel, deine Arbeit ist körperlich anstrengend, du treibst Sport – oder dein Körper ist einfach müde nach einem langen Tag. Gib ihm Zeit zur Regeneration! Der Vitality Wand ersetzt allein separate Wärme-, Massage- und Frequenzgeräte." },
-      techsTitle: "4 Technologien – 1 Regenerationsroutine",
+      hook: { title: "Nach einem langen Tag braucht auch dein Körper Ruhe", text: "Du sitzt oder stehst viel, deine Arbeit ist körperlich anstrengend, du treibst Sport – oder dein Körper ist einfach müde nach einem langen Tag. Genau dann tut ein wenig neue Energie gut. Der Vitality Wand ersetzt allein mehrere Geräte: Er wärmt, massiert und arbeitet zusätzlich mit Frequenztechnologie." },
+      techsTitle: "Vier Technologien für einen Moment der Erholung",
       techs: [
         ["Terahertz", "Ein besonderer Bereich des elektromagnetischen Spektrums, das „Licht des Lebens“. Gezielt auf eine gewählte Körperstelle anwendbar und Teil einer Routine, die die natürlichen Prozesse des Körpers und die Mikrozirkulation unterstützt."],
         ["PEMF", "Ein ultralangwelliges, niederfrequentes magnetisches Wechselfeld, das mit Terahertz und Wärme zusammenarbeitet."],
@@ -286,15 +286,15 @@ export const olyProductText = {
         ["Luftmassage", "Gerichteter Luftstrom mit gleichmäßigem, kontinuierlichem Druck, der sich wie eine Massage anfühlt. In drei Stufen einstellbar."],
       ],
       modules: [
-        { title: "Wofür suchst du eine Lösung?", lead: "Der Vitality Wand hilft in vielen Situationen", text: "", subs: [
-          { title: "Am Abend fühlt sich dein Körper schwer an", text: "Wenn du viel sitzt oder stehst, kann eine abendliche Regenerationsroutine viel bewirken." },
-          { title: "Du treibst Sport", text: "Wärme, Luftmassage und Technologie ergänzen deine Erholung nach dem Training." },
-          { title: "Deine Muskeln sind verspannt", text: "Geregelte Wärme und gleichmäßiger Luftstrom sorgen gezielt an der gewählten Stelle für Wohlgefühl." },
-          { title: "Du möchtest abschalten", text: "Du musst keine Stunden investieren – nach einem langen Tag passt es leicht in deine Routine zu Hause." },
-          { title: "Du suchst etwas Moderneres als eine klassische Massage", text: "Das ist kein einfaches Massagegerät: Es vereint vier Technologien in einem Gerät." },
+        { title: "Welche Situation kennst du?", lead: "Der Vitality Wand kann dir in vielen Alltagssituationen helfen", text: "", subs: [
+          { title: "Abends fühlt sich dein Körper schwer an", text: "Wenn du viel sitzt oder stehst, kann eine abendliche Regenerationsroutine viel bewirken." },
+          { title: "Du trainierst regelmäßig", text: "Wärme, Luftmassage und Technologie ergänzen deine Erholung nach dem Training." },
+          { title: "Deine Muskeln fühlen sich steif an", text: "Geregelte Wärme und gleichmäßiger Luftstrom sorgen gezielt an der gewählten Stelle für Wohlgefühl." },
+          { title: "Du möchtest endlich abschalten", text: "Du musst keine Stunden investieren – nach einem langen Tag passt es leicht in deine Routine zu Hause." },
+          { title: "Du wünschst dir mehr als eine klassische Massage", text: "Das ist kein einfaches Massagegerät: Es vereint vier Technologien in einem Gerät." },
         ] },
-        { title: "Du musst ihn nicht in der Hand halten", lead: "Intelligenter Ständer mit automatischer Drehung", text: "Dank des intelligenten Ständers kannst du ihn freihändig nutzen und währenddessen ausruhen, lesen oder einfach entspannen. Der Ständer hat außerdem eine automatische Drehfunktion, ganz nach deinen Bedürfnissen.", listTitle: "Merkmale", list: ["3 Wärmestufen: 60 / 70 / 80 °C", "3 Luftstufen, nach deinen Bedürfnissen", "Automatische Abschaltung nach 45 Minuten", "Automatische Kühlung nach der Anwendung", "Automatische Reinigung am Ende der Anwendung", "Intelligenter Ständer mit automatischer Drehung"] },
-        { title: "Für wen ist er gedacht?", lead: "Das Richtige für dich, wenn:", text: "", list: ["du viel sitzt oder stehst", "deine Arbeit körperlich anstrengend ist", "du regelmäßig Sport treibst", "du nach dem Training entspannen möchtest", "deine Muskeln oft verspannt sind", "du dir mehr Zeit für Regeneration nehmen möchtest", "du eine regelmäßige Wellness-Routine zu Hause möchtest", "du ein einziges Multifunktionsgerät suchst", "du die Selbstheilungskraft einer Körperstelle lokal unterstützen möchtest", "er kann auch für dein Haustier eine wirksame Hilfe sein"], note: "Warte nicht, bis du völlig erschöpft bist: Regeneration ist nicht erst wichtig, wenn schon etwas nicht stimmt. Mach sie zu einem Teil deiner täglichen Routine!" },
+        { title: "Auch freihändig nutzbar", lead: "Intelligenter Ständer mit automatischer Drehung", text: "Dank des intelligenten Ständers kannst du ihn freihändig nutzen und währenddessen ausruhen, lesen oder einfach entspannen. Der Ständer hat außerdem eine automatische Drehfunktion, ganz nach deinen Bedürfnissen.", listTitle: "Merkmale", list: ["3 Wärmestufen: 60 / 70 / 80 °C", "3 Luftstufen, nach deinen Bedürfnissen", "Automatische Abschaltung nach 45 Minuten", "Automatische Kühlung nach der Anwendung", "Automatische Reinigung am Ende der Anwendung", "Intelligenter Ständer mit automatischer Drehung"] },
+        { title: "Für wen ist er gedacht?", lead: "Das Richtige für dich, wenn:", text: "", list: ["du deinen Tag überwiegend im Sitzen oder Stehen verbringst", "du körperlich anstrengende Arbeit leistest", "du dich regelmäßig bewegst und trainierst", "du nach dem Training gern entspannst", "deine Muskeln sich oft verspannen", "du der Regeneration mehr Aufmerksamkeit schenken möchtest", "du eine Wellness-Routine zu Hause aufbauen möchtest", "du möglichst viele Funktionen in einem Gerät suchst", "du die Selbstheilungskraft einer bestimmten Körperstelle unterstützen möchtest", "auch dein Haustier seine wohltuende Wirkung genießen kann"], note: "Regeneration ist nicht erst wichtig, wenn schon etwas nicht stimmt – bau sie in deinen Alltag ein." },
       ],
       specs: [
         ["Marke", "OlyLife"], ["Produkt", "Vitality Wand"], ["Technologien", "Terahertz · PEMF · Wärmeenergie · Luftmassage"], ["Wärmestufen", "60 / 70 / 80 °C"], ["Luftstufen", "3"],
@@ -307,11 +307,11 @@ export const olyProductText = {
     },
     "sw-lite": {
       eyebrow: "OLYLIFE · WASSERSTOFFWASSER",
-      subtitle: "Die nächste Generation der H Bar.",
+      subtitle: "Der erneuerte Nachfolger der H Bar.",
       intro: "Der SW-LITE ist ein modernes Wassersystem, das wasserstoffreiches Wasser herstellt. Mit verbesserter Wasserfilterung und größerer Kapazität kann Wasserstoffwasser zu einem natürlichen Teil deiner täglichen Flüssigkeitszufuhr werden.",
       availability: "Voraussichtlich ab 1. März 2027 bestellbar.",
       hook: { title: "Wasserstoffreiches Wasser, jeden Tag", text: "Der SW-LITE ist die verbesserte Version der H Bar: Mit größerer Kapazität und neuem Design lässt sich Wasserstoffwasser noch leichter in deinen Alltag integrieren – zu Hause oder im Büro." },
-      techsTitle: "Hauptfunktionen",
+      techsTitle: "Was er kann",
       techs: [
         ["Wasserstoffwasser", "Stellt mit Wasserstoff angereichertes Wasser her."],
         ["Wasserfilterung", "Integriertes Filtersystem für saubereres Wasser."],
@@ -320,7 +320,7 @@ export const olyProductText = {
         ["Modernes Design", "Kompakt, hochwertiger Look."],
       ],
       modules: [
-        { title: "Wofür ist der SW-LITE gut? Was unterstützt er?", lead: "Bewusstes Wassertrinken im Alltag", text: "", list: ["deine tägliche Flüssigkeitszufuhr", "eine gute Hydration", "energiegeladenere Tage", "die Herstellung von wasserstoffreichem Wasser", "bewussteres Wassertrinken", "regelmäßige Trinkgewohnheiten", "das Trinken von saubererem, gefiltertem Wasser", "ausreichende Flüssigkeitszufuhr bei aktivem Lebensstil und Sport", "deine Regenerations- und Ruheroutine", "einen gesundheitsbewussten Lebensstil"], note: "Im Fokus: wasserstoffreiches Wasser · gefiltertes Wasser · tägliche Hydration · bewusstes Wassertrinken · Unterstützung eines aktiven Lebensstils" },
+        { title: "Wobei hilft der SW-LITE?", lead: "Mit ihm fällt es leichter:", text: "", list: ["täglich ausreichend zu trinken", "gut hydriert zu bleiben", "schwungvollere Tage zu haben", "wasserstoffreiches Wasser immer griffbereit zu haben", "bewusster Wasser zu trinken", "eine regelmäßige Trinkgewohnheit aufzubauen", "saubereres, gefiltertes Wasser zu trinken", "auch bei Sport und aktivem Lebensstil genug Flüssigkeit aufzunehmen", "Ruhe und Regeneration zu unterstützen", "es zu einem Teil eines gesundheitsbewussten Lebensstils zu machen"], note: "Kurz gesagt: wasserstoffreiches, gefiltertes Wasser für die tägliche Hydration und einen aktiven Lebensstil." },
       ],
       specs: [
         ["Marke", "OlyLife"], ["Modell", "SW-LITE"], ["Technologie", "Technologie zur Wasserstoffgas-Erzeugung · Wasserfiltersystem"], ["Vorgänger", "H Bar – mit größerer Kapazität und neuem Design"], ["Verwendung", "Zuhause und Büro"], ["Verfügbarkeit", "Voraussichtlich ab 1. März 2027"],
