@@ -9,63 +9,88 @@ export const olyProductPages = {
     image: "https://www.olylifeint.com/Res/img/product/OLY-HCA002A.png",
     price: "1 650 USD",
     eyebrow: "OLYLIFE · OTTHONI WELLNESSRENDSZER",
-    subtitle: "Öt technológia. Egyetlen rendszer.",
+    subtitle: "Öt technológia. Egyetlen, összehangolt rendszer.",
     intro:
-      "A THz Tera-P90+ az OlyLife legteljesebb otthoni rendszere: a lábpaneles főegység mellé a Frost Age arcápoló és a Revitaluxe masszírozó is a csomag része. Egyetlen készülékcsaládban kapod meg a feltöltődést, a célzott masszázst és az arcápolási rutint.",
-    box: ["THz Tera-P90+ főegység", "Revitaluxe masszírozó", "Frost Age arcápoló készülék", "Vezeték nélküli infravörös távirányító", "Tápegység és használati útmutató"],
+      "A THz Tera-P90+ egyetlen rendszerben egyesíti a PEMF-et, a terahertz-technológiát, a vörös fényt, az EMS-t és az RF-et. A lábpaneles főegység mellé a Revitaluxe masszírozó és a Frost Age arcápoló készülék is a csomag része – így a regeneráció, a jó közérzet és a bőrápolás egy helyen, otthon valósulhat meg.",
+    box: ["THz Tera-P90+ főegység", "Revitaluxe masszírozó", "Frost Age arcápoló készülék", "Vezeték nélküli infravörös távirányító", "Tápegység, vezető gélek és használati útmutató"],
     hook: {
-      title: "Hosszú nap, fáradt láb, feszes izmok?",
-      text: "Ha este úgy érzed, hogy a tested és a bőröd is megérdemelne egy kis törődést, a Tera-P90+ ebben segít. Nem kell külön készüléket választanod minden célra: egy rendszerben kapod a pihentető lábpanelt, a kényeztető masszázst és a látványos arcápolást.",
+      title: "Fáradtság, lassú regenerálódás, feszült izmok?",
+      text: "Sokan érzik úgy, hogy lassabban töltődnek fel, feszesek az izmaik, csökken az energiájuk, és a bőrük rugalmassága is változik. A Tera-P90+ azoknak készült, akik nem egyetlen területre keresnek megoldást, hanem egy átfogó rendszert a mindennapi regenerációhoz, a jó közérzethez és a bőrápoláshoz.",
     },
     techs: [
-      ["PEMF", "Pulzáló elektromágneses mező – finom, ritmikus impulzusok."],
-      ["Terahertz", "Láthatatlan, kíméletes energia a modern wellness világából."],
-      ["Vörös fény", "650 nm-es vörös fény a test- és fejbőrápoláshoz."],
-      ["EMS", "Enyhe elektromos impulzusok, amelyek megmozgatják az izmokat."],
-      ["RF", "1 MHz-es rádiófrekvencia a feszesebb hatású bőrápoláshoz."],
+      ["PEMF", "Pulzáló elektromágneses mező, amely a sejtek működését és energiafolyamatait támogatja."],
+      ["Terahertz", "Az „élet fényeként” is emlegetett technológia, amely a mikrokeringést és a szövetek működését támogatja."],
+      ["Vörös fény", "650 nm-es látható vörös fény (fotobiomoduláció) a bőr, a fejbőr és a sejtek energiatermelésének támogatására."],
+      ["EMS", "Elektromos izomstimuláció: enyhe impulzusok, amelyek összehúzódásra késztetik az izmokat."],
+      ["RF", "1 MHz-es rádiófrekvencia, amely a bőr mélyebb rétegében fejti ki hatását a feszesebb bőrért."],
     ],
     modules: [
       {
         title: "1. Főegység: PEMF + terahertz",
-        lead: "Lábpaneles alapkészülék a mindennapi feltöltődéshez",
-        text: "A főegység a pulzáló elektromágneses mezőt (PEMF) és a terahertz-technológiát egyesíti. Kényelmesen, ülve használod: a lábadat a rozsdamentes acél kezelőfelületre helyezed, a többit a készülék végzi. Kellemes, átható melegség és nyugodt pihenés a nap végén.",
-        listTitle: "Mit tud?",
-        list: ["PEMF- és terahertz-technológia egy készülékben", "Kellemes, hőalapú működés", "304-es rozsdamentes acél kezelőfelület", "20 fokozatban állítható intenzitás", "Vezeték nélküli infravörös távirányító"],
+        lead: "Belső támogatás a mindennapi vitalitásért",
+        text: "A főegység a PEMF és a terahertz-technológia erejét egyesíti. A PEMF a sejtek működését és energiafolyamatait támogatja, a terahertz pedig a mikrokeringést és a szövetek működését. Kényelmesen, ülve használod: a lábadat a rozsdamentes acél kezelőfelületre helyezed, a többit a készülék végzi.",
+        listTitle: "Miben támogat?",
+        list: ["mindennapi vitalitás és energia", "regeneráció és feltöltődés", "mikrokeringés", "a szervezet természetes működése", "általános jó közérzet"],
+        list2Title: "Jellemzők",
+        list2: ["PEMF- és terahertz-technológia egy készülékben", "Hőalapú működés", "304-es rozsdamentes acél kezelőfelület", "20 fokozatban állítható intenzitás", "Vezeték nélküli infravörös távirányító"],
       },
       {
         title: "2. Frost Age arcápoló: RF + EMS",
         lead: "Amikor a külső megjelenés is számít",
-        text: "A Frost Age 1 MHz-es rádiófrekvenciát (RF) és elektromos izomstimulációt (EMS) ötvöz. Az RF kellemes melegséggel dolgozik a bőrön, az EMS pedig finoman megmozgatja az arcizmokat. A két mód külön-külön vagy egymás után is használható, 3 intenzitási fokozattal.",
+        text: "A Frost Age 1 MHz-es rádiófrekvenciát (RF) és elektromos izomstimulációt (EMS) ötvöz. Az RF a bőr mélyebb rétegében, az irhában fejti ki hatását, és támogatja a kollagéntermelést, így a bőr feszesebbnek látszik. Az EMS megmozgatja az arcizmokat, segít kiemelni az arc kontúrjait és csökkenteni a ráncok látványát.",
         listTitle: "Ideális választás, ha szeretnéd:",
-        list: ["feszesebbnek és üdébbnek látni a bőrödet", "kiemelni az arc kontúrjait", "a finom vonalak kevésbé látványos megjelenését", "technológiával kiegészíteni a szépségápolási rutinodat"],
-        note: "Javasolt használat: RF 10 perc, EMS 10 perc, hetente több alkalommal.",
+        list: ["feszesebb, rugalmasabb bőrt", "üdébb, szebb bőrképet", "kiemelni az arc és a test kontúrjait", "a ráncok kevésbé látványos megjelenését", "technológiával kiegészíteni a szépségápolási rutinodat"],
+        note: "Javasolt használat: RF 10 perc, majd EMS 10 perc, váltakozva, hetente több alkalommal.",
       },
       {
         title: "3. Revitaluxe masszírozó: EMS, TENS, vörös fény",
-        lead: "Ha a testednek lazításra van szüksége",
-        text: "A Revitaluxe háromfejes kézi masszírozó: 7,8 Hz-es PEMF-et, 650 nm-es vörös fényt, EMS és TENS funkciót, mágneses és forgó mechanikus masszázst kombinál. A nyak, a váll, a hát, a derék és a láb kényeztetésére egyaránt alkalmas.",
-        listTitle: "Amit nyújt:",
-        list: ["ellazítja a feszült, fáradt izmokat", "kellemes, mélyre ható masszázsélmény", "melegség és komfortérzet a kezelt területen", "vörös fény a test- és fejbőrápolási rutinhoz"],
+        lead: "A test ellazításáért és regenerációjáért",
+        text: "A Revitaluxe pulzáló, statikus és forgó mágneses mezőt kombinál EMS, TENS és vörös fény funkcióval, valamint mechanikus masszázzsal. A nyak, a váll, a hát, a derék és a láb kényeztetésére egyaránt alkalmas.",
+        listTitle: "Jellemzők",
+        list: ["7,8 Hz-es PEMF", "650 nm-es vörös fény", "EMS – elektromos izomstimuláció", "TENS – transzkután elektromos idegstimuláció", "Mágneses masszázs (3000 Gs)", "Mechanikus masszázs (6000 fordulat/perc)"],
+        subs: [
+          {
+            title: "EMS – elektromos izomstimuláció",
+            text: "Alacsony intenzitású elektromos impulzusok, amelyek összehúzódásra késztetik az izmokat – mintha edzenének.",
+            list: ["rehabilitáció", "az izomsorvadás megelőzése", "sportteljesítmény javítása", "gyorsabb regeneráció edzés után"],
+          },
+          {
+            title: "TENS – fájdalomcsillapítás gyógyszer nélkül",
+            text: "A TENS a bőrön keresztül, enyhe elektromos impulzusokkal hat az idegekre. Gyógyszermentes, nem invazív módszer a fájdalom csillapítására.",
+            list: ["krónikus fájdalmak: hát- és derékfájás, ízületi gyulladás, nyakfájás", "akut fájdalmak: műtét utáni felépülés, szülési fájdalom"],
+          },
+          {
+            title: "Vörös fény – fotobiomoduláció",
+            text: "A 650 nm-es látható vörös fény a sejtek energiatermelését (a mitokondriumok működését) támogatja.",
+            list: ["bőrmegújulás: kollagén, szebb bőrtextúra, kevésbé látható finom vonalak", "a hajhagymák stimulálása hajhullás esetén", "a helyi vérkeringés támogatása", "a sebgyógyulás támogatása", "sejtszintű energiatermelés"],
+          },
+        ],
+        note: "A különbség röviden: a TENS a fájdalomcsillapítást szolgálja, az EMS az izmok stimulálását és erősítését.",
       },
     ],
     custom: {
       title: "Személyre szabható használat",
-      list: ["20 intenzitási fokozat – a saját komfortérzetedhez igazítható", "Továbbfejlesztett lábpanel, akár 47-es cipőméretig", "Infravörös távirányító a kényelmes vezérléshez", "Biztosítékos védelem a biztonságos működésért", "Külön fogantyúk a Frost Age és a Revitaluxe használatához"],
+      list: ["20 intenzitási fokozat – a saját komfortérzetedhez igazítható", "Továbbfejlesztett lábpanel, akár 47-es cipőméretig", "Vezeték nélküli infravörös távirányító", "Biztosítékos védelem a biztonságos működésért", "Két fogantyú a Frost Age és a Revitaluxe használatához"],
     },
     specs: [
+      ["Márka", "OlyLife"],
       ["Modell", "THz Tera-P90+"],
+      ["Típus", "Több technológiát egyesítő frekvenciás rendszer"],
       ["Technológiák", "PEMF · terahertz · vörös fény · EMS · RF"],
       ["Intenzitás", "20 fokozat"],
       ["Kezelőfelület", "304-es rozsdamentes acél, 31,31 × 14,1 cm"],
       ["Lábméret", "47-es méretig"],
-      ["Vezérlés", "Infravörös távirányító vagy kézi vezérlés"],
-      ["Revitaluxe", "7,8 Hz PEMF · 650 nm vörös fény · 3000 Gs mágneses masszázs · 6000 fordulat/perc"],
+      ["Vezérlés", "Vezeték nélküli infravörös távirányító vagy kézi vezérlés"],
+      ["Revitaluxe", "650 nm vörös fény · 7,8 Hz PEMF · 3000 Gs mágneses energia · 6000 fordulat/perc"],
       ["Frost Age", "1 MHz RF · EMS · 3 fokozat"],
-      ["Vezető gél", "Youthful Glow Gel vagy OptiRelax Gel, 100 g (külön kapható)"],
+      ["Vezető gél", "Youthful Glow Gel / OptiRelax Gel, 100 g (külön kapható)"],
+      ["Biztonság", "Biztosítékos védelem"],
+      ["Élettartam", "50 000 használatra tesztelve (napi 2 használattal kb. 68 év)"],
       ["Szín", "Fehér / zöld"],
     ],
-    usage: ["Egy kezelés legfeljebb 20 perc.", "Naponta legfeljebb 2 alkalom, a kezelések között legalább 4 óra szünettel.", "A talpad teljes felülettel érjen a kezelőfelületre, a lábad legyen kényelmesen, kis terpeszben.", "Tiszta, száraz bőrfelületen használd."],
-    contra: ["Szívritmus-szabályozó (pacemaker), beültetett defibrillátor vagy más beültetett elektronikus eszköz", "6 hónapon belüli implantátum-beültetés, fémimplantátum, protézis vagy stent", "Terhesség vagy annak gyanúja", "Epilepszia", "Akut fertőző vagy lázas állapot", "Daganatos betegség", "Mélyvénás trombózis", "Sérült, gyulladt vagy leégett bőr a kezelt területen", "14 éves kor alatt"],
+    usage: ["Egy kezelés legfeljebb 20 perc.", "Naponta legfeljebb 2 alkalom, a kezelések között legalább 4 óra szünettel.", "A talpad teljes felülettel érjen a kezelőfelületre, a lábad legyen kényelmesen, kis terpeszben.", "Tiszta, száraz bőrfelületen használd.", "A mindennapi otthoni rutin része lehet."],
+    contra: ["Beültetett elektronikus eszköz: szívritmus-szabályozó (pacemaker), beültetett defibrillátor", "Terhesség korai szakasza; terhesség alatt a has és a derék területén tilos (szülési fájdalomnál csak szakember felügyeletével)", "Súlyos szívritmuszavar vagy angina – a mellkason nem használható", "Epilepszia – a nyakon és a fejen nem használható", "Akut fertőzés vagy láz", "Daganatos betegség – a daganaton és annak közelében nem használható", "Mélyvénás trombózis – az érintett végtagon nem használható"],
+    contraLocal: ["Sérült bőr: nyílt seb, friss műtéti heg, kiütés, leégés", "Érzéketlen bőrterület (pl. súlyos neuropátia) – égési sérülés észrevétlenül is kialakulhat", "A nyak elülső oldala (nyaki verőér, carotis-szinusz) – hirtelen vérnyomásesést okozhat", "Szem és száj – fejen és arcon csak erre kialakított mikroáramú készülék használható, hagyományos TENS nem"],
   },
 };
 
@@ -106,6 +131,10 @@ export function OlyProductPage({ slug }) {
           <p>{m.text}</p>
           <h3>{m.listTitle}</h3>
           <ul className="olyPdpChecks">{m.list.map((x) => <li key={x}><Check size={15} />{x}</li>)}</ul>
+          {m.list2 && <><h3>{m.list2Title}</h3><ul className="olyPdpChecks">{m.list2.map((x) => <li key={x}><Check size={15} />{x}</li>)}</ul></>}
+          {m.subs && <div className="olyPdpSubs">{m.subs.map((sb) => (
+            <div key={sb.title}><h4>{sb.title}</h4><p>{sb.text}</p><ul className="olyPdpChecks">{sb.list.map((x) => <li key={x}><Check size={15} />{x}</li>)}</ul></div>
+          ))}</div>}
           {m.note && <p className="olyPdpNote">{m.note}</p>}
         </section>
       ))}
@@ -128,6 +157,7 @@ export function OlyProductPage({ slug }) {
         <section className="olyPdpBox olyPdpWarn">
           <h2>Mikor ne használd?</h2>
           <ul>{p.contra.map((x) => <li key={x}>{x}</li>)}</ul>
+          {p.contraLocal && <><h3>Helyi ellenjavallatok – ezeken a területeken ne használd</h3><ul>{p.contraLocal.map((x) => <li key={x}>{x}</li>)}</ul></>}
           <p>Ha bármilyen egészségügyi kérdésed van, használat előtt kérdezd meg a kezelőorvosodat.</p>
         </section>
       </div>
