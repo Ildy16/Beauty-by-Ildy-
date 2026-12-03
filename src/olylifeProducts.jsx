@@ -329,7 +329,51 @@ export const olyProductPages = {
       ["Felhasználás", "Otthon és iroda"],
       ["Elérhetőség", "Várhatóan 2027. március 1-jétől"],
     ],
-  }
+  },
+  "galaxy-g1-max": {
+    name: "OlyLife Galaxy G1-MAX",
+    image: "/media/olylife/olylife-galaxy-g1-max.jpg",
+    price: "500 USD",
+    eyebrow: "OLYLIFE · SZEMKÖRNYÉK ÉS RELAXÁCIÓ",
+    subtitle: "A Galaxy G-One új generációs utódja.",
+    intro: "A Galaxy G1-MAX személyre szabható szemkörnyékápoló és relaxációs készülék. Egyetlen eszközben ötvözi a melegítést és a hűtést, a légpárnás és a vibrációs masszázst, a fehér zajt, a 7,8 Hz-es PEMF-et (pulzáló elektromágneses tér) és az EEG-érzékelést (az agy elektromos aktivitásának mérését).",
+    availability: "Várhatóan 2027. január 1-jétől rendelhető.",
+    benefits: ["segíthet ellazítani a fáradt, megterhelt szemet", "hozzájárulhat a szemkörnyék felfrissüléséhez", "elősegítheti a nyugodtabb elalvást", "támogathatja a frissebb, energikusabb ébredést", "segíthet oldani a feszültséget és a stresszt", "elmélyítheti a meditáció és a pihenés élményét"],
+    hook: {
+      title: "Új generáció, több lehetőség",
+      text: "A G1-MAX megtartja mindazt, amit a G-One használói szerettek – a szemkörnyéki légpárnás masszázst, a vibrációt és a kellemes melegítést –, és intelligens funkciókkal, bővebb programkínálattal egészíti ki, változatlan áron.",
+    },
+    techsTitle: "Amit tud",
+    techs: [
+      ["EEG-visszajelzés", "Valós időben mutatja az agyi aktivitás változásait."],
+      ["Személyre szabás", "Az Otralive alkalmazás mesterséges intelligenciával ad javaslatokat, a beállítások pedig egyénileg módosíthatók."],
+      ["Állítható PEMF", "7,8 Hz-es PEMF, egyénileg beállítható frekvenciával."],
+      ["Meleg és hideg terápia", "Váltakozó melegítés és hűtés a szem környékén."],
+      ["Masszázs és vibráció", "Ritmikus légpárnás masszázs és finom vibráció a szem körül."],
+      ["Fehér zaj", "Egyenletes, nyugtató háttérhang az ellazuláshoz."],
+    ],
+    modules: [
+      {
+        title: "Programok a nap minden szakaszára",
+        lead: "Már nemcsak a szem pihentetésére",
+        text: "A G1-MAX külön programokat kínál az esti lecsendesedéshez, a reggeli ébredéshez és a meditációhoz, így a napi rutinod több pontján is helyet kaphat.",
+        subs: [
+          { title: "Alvás", text: "Esti, elalvás előtti rutinhoz." },
+          { title: "Ébredés", text: "Lefekvés előtt vagy a reggeli rutin részeként." },
+          { title: "Meditáció", text: "Az ellazulás és a lecsendesedés támogatására." },
+        ],
+      },
+    ],
+    specs: [
+      ["Márka", "OlyLife"],
+      ["Modell", "Galaxy G1-MAX"],
+      ["Elődje", "Galaxy G-One"],
+      ["Technológia", "Melegítés és hűtés · légpárnás és vibrációs masszázs · fehér zaj · 7,8 Hz PEMF · EEG-érzékelés"],
+      ["Alkalmazás", "Otralive"],
+      ["Garancia", "2 év"],
+      ["Elérhetőség", "Várhatóan 2027. január 1-jétől"],
+    ],
+  },
 };
 
 export function OlyProductPage({ slug, lang = "hu" }) {

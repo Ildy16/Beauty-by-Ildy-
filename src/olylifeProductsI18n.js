@@ -182,6 +182,33 @@ export const olyProductText = {
         ["Brand", "OlyLife"], ["Model", "SW-LITE"], ["Technology", "Hydrogen gas generation technology · water filter system"], ["Predecessor", "H Bar – with a larger capacity and a new design"], ["Use", "Home and office"], ["Availability", "Expected from 1 March 2027"],
       ],
     },
+    "galaxy-g1-max": {
+      eyebrow: "OLYLIFE · EYE AREA & RELAXATION",
+      subtitle: "The new-generation successor of the Galaxy G-One.",
+      intro: "The Galaxy G1-MAX is a personalisable eye-care and relaxation device. In a single device it combines warming and cooling, air-cushion and vibration massage, white noise, 7.8 Hz PEMF (pulsed electromagnetic field) and EEG sensing (measuring the brain's electrical activity).",
+      availability: "Expected to be available to order from 1 January 2027.",
+      benefits: ["can help relax tired, strained eyes", "may contribute to a refreshed eye area", "may help you fall asleep more calmly", "may support a fresher, more energetic start to the day", "can help ease tension and stress", "may deepen meditation and rest"],
+      hook: { title: "A new generation, more possibilities", text: "The G1-MAX keeps everything G-One users loved – the air-cushion eye massage, the vibration and the pleasant warmth – and adds intelligent functions and a wider choice of programs, at an unchanged price." },
+      techsTitle: "What it can do",
+      techs: [
+        ["EEG feedback", "Shows changes in brain activity in real time."],
+        ["Personalisation", "The Otralive app gives AI-based recommendations, and settings can be adjusted individually."],
+        ["Adjustable PEMF", "7.8 Hz PEMF with an individually adjustable frequency."],
+        ["Warm and cold therapy", "Alternating warming and cooling around the eyes."],
+        ["Massage and vibration", "Rhythmic air-cushion massage and gentle vibration around the eyes."],
+        ["White noise", "A steady, soothing background sound for relaxation."],
+      ],
+      modules: [
+        { title: "Programs for every part of the day", lead: "No longer just for resting the eyes", text: "The G1-MAX offers separate programs for winding down in the evening, waking up in the morning and meditation, so it can fit into several moments of your daily routine.", subs: [
+          { title: "Sleep", text: "For your evening routine before falling asleep." },
+          { title: "Wake-up", text: "Before bed or as part of your morning routine." },
+          { title: "Meditation", text: "To support relaxation and calming down." },
+        ] },
+      ],
+      specs: [
+        ["Brand", "OlyLife"], ["Model", "Galaxy G1-MAX"], ["Predecessor", "Galaxy G-One"], ["Technology", "Warming and cooling · air-cushion and vibration massage · white noise · 7.8 Hz PEMF · EEG sensing"], ["App", "Otralive"], ["Warranty", "2 years"], ["Availability", "Expected from 1 January 2027"],
+      ],
+    },
   },
   de: {
     "tera-p90-plus": {
@@ -336,6 +363,33 @@ export const olyProductText = {
       ],
       specs: [
         ["Marke", "OlyLife"], ["Modell", "SW-LITE"], ["Technologie", "Technologie zur Wasserstoffgas-Erzeugung · Wasserfiltersystem"], ["Vorgänger", "H Bar – mit größerer Kapazität und neuem Design"], ["Verwendung", "Zuhause und Büro"], ["Verfügbarkeit", "Voraussichtlich ab 1. März 2027"],
+      ],
+    },
+    "galaxy-g1-max": {
+      eyebrow: "OLYLIFE · AUGENPARTIE & ENTSPANNUNG",
+      subtitle: "Der Nachfolger der Galaxy G-One in neuer Generation.",
+      intro: "Die Galaxy G1-MAX ist ein individuell anpassbares Gerät für Augenpflege und Entspannung. Sie vereint in einem Gerät Wärme und Kühlung, Luftkissen- und Vibrationsmassage, weißes Rauschen, 7,8-Hz-PEMF (pulsierendes elektromagnetisches Feld) und EEG-Sensorik (Messung der elektrischen Hirnaktivität).",
+      availability: "Voraussichtlich ab 1. Januar 2027 bestellbar.",
+      benefits: ["kann helfen, müde, beanspruchte Augen zu entspannen", "kann zu einer erfrischten Augenpartie beitragen", "kann ein ruhigeres Einschlafen fördern", "kann ein frischeres, energiegeladeneres Aufwachen unterstützen", "kann helfen, Anspannung und Stress zu lösen", "kann Meditation und Erholung vertiefen"],
+      hook: { title: "Neue Generation, mehr Möglichkeiten", text: "Die G1-MAX behält alles, was G-One-Nutzer geschätzt haben – die Luftkissenmassage rund um die Augen, die Vibration und die angenehme Wärme – und ergänzt es um intelligente Funktionen und ein größeres Programmangebot, zum unveränderten Preis." },
+      techsTitle: "Was sie kann",
+      techs: [
+        ["EEG-Feedback", "Zeigt Veränderungen der Hirnaktivität in Echtzeit."],
+        ["Personalisierung", "Die Otralive-App gibt KI-gestützte Empfehlungen, und die Einstellungen lassen sich individuell anpassen."],
+        ["Einstellbares PEMF", "7,8-Hz-PEMF mit individuell einstellbarer Frequenz."],
+        ["Wärme- und Kältetherapie", "Abwechselnde Wärme und Kühlung rund um die Augen."],
+        ["Massage und Vibration", "Rhythmische Luftkissenmassage und sanfte Vibration rund um die Augen."],
+        ["Weißes Rauschen", "Ein gleichmäßiges, beruhigendes Hintergrundgeräusch zur Entspannung."],
+      ],
+      modules: [
+        { title: "Programme für jede Tageszeit", lead: "Nicht mehr nur zur Entspannung der Augen", text: "Die G1-MAX bietet eigene Programme für das Abschalten am Abend, das Aufwachen am Morgen und die Meditation – so findet sie an mehreren Stellen deines Tages ihren Platz.", subs: [
+          { title: "Schlaf", text: "Für die abendliche Routine vor dem Einschlafen." },
+          { title: "Aufwachen", text: "Vor dem Schlafengehen oder als Teil der Morgenroutine." },
+          { title: "Meditation", text: "Zur Unterstützung von Entspannung und innerer Ruhe." },
+        ] },
+      ],
+      specs: [
+        ["Marke", "OlyLife"], ["Modell", "Galaxy G1-MAX"], ["Vorgänger", "Galaxy G-One"], ["Technologie", "Wärme und Kühlung · Luftkissen- und Vibrationsmassage · weißes Rauschen · 7,8 Hz PEMF · EEG-Sensorik"], ["App", "Otralive"], ["Garantie", "2 Jahre"], ["Verfügbarkeit", "Voraussichtlich ab 1. Januar 2027"],
       ],
     },
   },
