@@ -56,3 +56,13 @@
 .olyPage .olyTechBand{margin:48px -8px 0;padding:40px 28px 34px;background:linear-gradient(135deg,#0c2036,#19354b);color:#fff}.olyPage .olyTechBand>h2{text-align:center;margin:0 0 26px;color:#fff}.olyPage .olyTechGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px}.olyPage .olyTechGrid article{border-top:1px solid rgba(213,185,133,.7);padding-top:14px;min-width:0}.olyPage .olyTechGrid strong{display:block;color:#d5b985;font:600 15px/1.2 Montserrat,sans-serif;letter-spacing:.14em;margin-bottom:6px}.olyPage .olyTechGrid h3{margin:0 0 8px;color:#fff}.olyPage .olyTechGrid p{margin:0;color:rgba(255,255,255,.82)}.olyPage .olyTechGrid p.olyTechDevices{margin-top:10px;color:#d5b985}.olyPage .olyTechDevices span{color:rgba(255,255,255,.62)}
 @media(max-width:1100px){.olyPage .olyTechGrid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}}
 @media(max-width:650px){.olyPage .olyTechBand{margin:36px 0 0;padding:30px 18px 26px}.olyPage .olyTechGrid{grid-template-columns:1fr}}
+
+/* OlyLife hero with the Galaxy G1-MAX video: text left, portrait video right;
+   stacked (text, then video) on phones. */
+.olyPage .olyHeroWithVideo{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(32px,5vw,80px);max-width:none;padding-left:max(24px,calc((100% - 1160px)/2));padding-right:max(24px,calc((100% - 1160px)/2));padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px)}
+.olyPage .olyHeroText{text-align:center}
+.olyPage .olyHeroVideo{margin:0;width:clamp(220px,22vw,300px)}
+.olyPage .olyHeroVideo video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#07131f;border:1px solid #c7a96c66;box-shadow:0 18px 50px #0006}
+.olyPage .olyHeroVideo figcaption{margin-top:12px;font:500 10px Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#d5b985;text-align:center}
+@media(max-width:760px){.olyPage .olyHeroWithVideo{grid-template-columns:1fr;justify-items:center;padding:56px 18px 52px}.olyPage .olyHeroVideo{width:min(240px,70vw)}}
+.olyPage .olyHeroText>p:first-child{font:500 10px Montserrat,sans-serif;letter-spacing:.26em;color:#d5b985}
