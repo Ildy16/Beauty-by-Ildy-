@@ -433,7 +433,7 @@ const FEATURED = {
     title: "PEMF és terahertz: az otthoni wellness új generációja az OlyLife készülékeiben",
     dek: "A pulzáló elektromágneses mező (PEMF) az egyik legizgalmasabb technológia, amely ma az otthoni wellnessben megjelenik. Az OlyLife erre építve olyan készülékcsaládot hozott létre, amely több modern technológiát egyesít egyetlen kényelmes, otthon is használható rendszerben.",
     body: [
-      "Mi az a PEMF? A PEMF (Pulsed Electromagnetic Field) finom, pulzáló elektromágneses mezővel dolgozik. A technológia évtizedek óta foglalkoztatja a kutatókat és a professzionális wellness szakembereit. Az igazi újdonság az, hogy ma már kompakt, egyszerűen kezelhető és elegáns otthoni készülékekben is elérhető.",
+      "Mi az a PEMF? A PEMF (Pulsed Electromagnetic Field – magyarul: pulzáló elektromágneses mező) finom, pulzáló elektromágneses mezővel dolgozik. A technológia évtizedek óta foglalkoztatja a kutatókat és a professzionális wellness szakembereit. Az igazi újdonság az, hogy ma már kompakt, egyszerűen kezelhető és elegáns otthoni készülékekben is elérhető.",
       "Az OlyLife megközelítése: a THZ Tera-P90 és a THZ Tera-P90+ a PEMF-et terahertz-technológiával kombinálja. A lábpaneles kialakításnak köszönhetően a használat rendkívül egyszerű: kényelmesen ülve, a napi pihenés részeként illeszthető be a rutinba. A P90+ 20 fokozatú erősségállítással mindenki a saját komfortérzetéhez igazíthatja az élményt.",
       "Több technológia egy rendszerben: a Tera-P90+ két kiegészítője tovább bővíti a lehetőségeket. A Frost Age Beauty Device rádiófrekvenciás (RF) és elektromos izomstimulációs (EMS) funkciókat ötvöz a bőrápolási rituálékhoz. A Revitaluxe masszírozó pulzáló, statikus és forgó mágneses mezővel, EMS/TENS funkciókkal és vörös fénnyel dolgozik, a masszázs mellett a fejbőr ápolását is szolgálva.",
       "Miért izgalmas mindez? Mert a csúcstechnológia ma már nemcsak a szakmai szalonok kiváltsága. Az OlyLife készülékei a modern technológiát elegáns, egyszerűen használható formában hozzák el otthonra, hogy a pihenés, a feltöltődés és a tudatos szépségápolás a mindennapok természetes része lehessen."
@@ -475,6 +475,8 @@ const COPY={
  de:{back:"Zurück zur Startseite",eyebrow:"BEAUTY BY ILDY · MAGAZIN",title:"Fresh Beauty Radar",lead:"Neue Technologien, aktuelle Forschung und relevante Marktbewegungen.",source:"QUELLE",all:"ALLE",cats:["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"]}
 };
 
+const MAG_CATS=["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"];
+
 const CATEGORY_BY_INDEX=[
   "MENOPAUSE 40+/50+", // 2026 ESG consensus
   "MENOPAUSE 40+/50+", // global vasomotor symptoms meta-analysis
@@ -501,7 +503,7 @@ export function MagazinePage({lang="hu"}){
     <nav className="magFilters" aria-label="Magazine categories">
       <button className={active==="ALL"?"active":""} onClick={()=>setActive("ALL")}>{t.all}</button>
       {t.cats.map((label,i)=>{
-        const cat=["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"][i];
+        const cat=MAG_CATS[i];
         return <button key={cat} className={active===cat?"active":""} onClick={()=>setActive(cat)}>{label}</button>
       })}
     </nav>
@@ -514,7 +516,7 @@ export function MagazinePage({lang="hu"}){
         <a className="magSource" href={f.href}>{f.cta} →</a>
       </article>;})()}
       {filtered.map((a,i)=><article className="magArticle" key={a.title} id={`mag-${i+1}`}>
-        <div className="magArticleHead"><span>{a._cat} · {a.tag}</span><span>{String(i+1).padStart(2,"0")}</span></div>
+        <div className="magArticleHead"><span>{(()=>{const label=t.cats[MAG_CATS.indexOf(a._cat)]||a._cat;return a.tag.startsWith(label)?a.tag:`${label} · ${a.tag}`;})()}</span><span>{String(i+1).padStart(2,"0")}</span></div>
         <h2>{a.title}</h2>
         <p className="magDek">{a.dek}</p>
         <div className="magArticleText">{a.body.map((p,idx)=><p key={idx}>{p}</p>)}</div>
