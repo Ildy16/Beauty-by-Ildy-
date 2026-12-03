@@ -89,8 +89,8 @@ export const olyProductPages = {
       ["Szín", "Fehér / zöld"],
     ],
     usage: ["Egy kezelés legfeljebb 20 perc.", "Naponta legfeljebb 2 alkalom, a kezelések között legalább 4 óra szünettel.", "A talpad teljes felülettel érjen a kezelőfelületre, a lábad legyen kényelmesen, kis terpeszben.", "Tiszta, száraz bőrfelületen használd.", "A mindennapi otthoni rutin része lehet."],
-    contra: ["Beültetett elektronikus eszköz: szívritmus-szabályozó (pacemaker), beültetett defibrillátor", "Terhesség korai szakasza; terhesség alatt a has és a derék területén tilos (szülési fájdalomnál csak szakember felügyeletével)", "Súlyos szívritmuszavar vagy angina – a mellkason nem használható", "Epilepszia – a nyakon és a fejen nem használható", "Akut fertőzés vagy láz", "Daganatos betegség – a daganaton és annak közelében nem használható", "Mélyvénás trombózis – az érintett végtagon nem használható"],
-    contraLocal: ["Sérült bőr: nyílt seb, friss műtéti heg, kiütés, leégés", "Érzéketlen bőrterület (pl. súlyos neuropátia) – égési sérülés észrevétlenül is kialakulhat", "A nyak elülső oldala (nyaki verőér, carotis-szinusz) – hirtelen vérnyomásesést okozhat", "Szem és száj – fejen és arcon csak erre kialakított mikroáramú készülék használható, hagyományos TENS nem"],
+    contra: ["Beültetett elektronikus eszköz: szívritmus-szabályozó (pacemaker), beültetett defibrillátor.", "Terhesség alatt.", "Súlyos szívritmuszavar vagy angina.", "Epilepszia - nyakon és fejen nem használható.", "Akut fertőzés vagy láz.", "Daganatos betegség – a daganaton és annak közelében nem használható", "Mélyvénás trombózis – az érintett végtagon nem használható"],
+    contraLocal: ["Sérült bőr: nyílt seb, friss műtéti heg, kiütés, leégés.", "Érzéketlen bőrterület (pl. súlyos neuropátia) – égési sérülés észrevétlenül is kialakulhat.", "A nyak elülső oldala (nyaki verőér, carotis-szinusz) – hirtelen vérnyomásesést okozhat.", "Szem és száj – fejen és arcon csak erre kialakított mikroáramú készülék használható, hagyományos TENS nem."],
   },
 };
 
