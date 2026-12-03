@@ -88,8 +88,8 @@
 .olyPdpHook p{font:400 14px/1.85 Montserrat,sans-serif;color:#dce3eb!important;margin:0;max-width:760px}
 .olyPdp section>h2{font:400 clamp(26px,3vw,34px)/1.15 'Cormorant Garamond',serif;margin:0 0 10px}
 .olyPdpTechs{margin-bottom:48px}
-.olyPdpTechs>div{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:18px}
-.olyPdpTechs>div>div{background:#fffdf9;border:1px solid #e9e0d1;padding:18px 16px}
+.olyPdpTechs>div{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
+.olyPdpTechs>div>div{flex:1 1 180px;background:#fffdf9;border:1px solid #e9e0d1;padding:18px 16px}
 .olyPdpTechs strong{display:block;font:500 11px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a58a58;margin-bottom:8px}
 .olyPdpTechs p{font:400 13px/1.6 Montserrat,sans-serif;color:#4c5764;margin:0}
 .olyPdpModule{border-top:1px solid #e3d7c2;padding:34px 0 10px}
@@ -115,5 +115,5 @@
 @media(max-width:900px){.olyPdpSubs{grid-template-columns:1fr}}
 .olyPdpWarn p{font-size:12.5px!important}
 .olyPdpDisclaimer{font:400 12px/1.7 Montserrat,sans-serif;color:#6b7480;text-align:center;max-width:760px;margin:30px auto 0}
-@media(max-width:900px){.olyPdpTechs>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){.olyPdpTop,.olyPdpTwo{grid-template-columns:1fr}.olyPdpTechs>div{grid-template-columns:1fr}.olyPdpSpecs th{width:40%}}
+@media(max-width:900px){.olyPdpTechs>div>div{flex-basis:40%}}
+@media(max-width:700px){.olyPdpTop,.olyPdpTwo{grid-template-columns:1fr}.olyPdpTechs>div>div{flex-basis:100%}.olyPdpSpecs th{width:40%}}
