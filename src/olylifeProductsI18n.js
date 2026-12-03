@@ -7,19 +7,19 @@ const contraDe = ["Implantiertes elektronisches Gerät: Herzschrittmacher, impla
 
 export const olyUi = {
   hu: {
-    back: "Vissza az OlyLife készülékekhez", box: "A csomag tartalma", techs: "Technológiák", specs: "Műszaki adatok", usage: "Használat",
+    back: "Vissza az OlyLife készülékekhez", benefits: "Miben segíthet?", box: "A csomag tartalma", techs: "Technológiák", specs: "Műszaki adatok", usage: "Használat",
     contra: "Mikor ne használd?", contraLocal: "Helyi ellenjavallatok – ezeken a területeken ne használd",
     contraNote: "Ha bármilyen egészségügyi kérdésed van, használat előtt kérdezd meg a kezelőorvosodat.",
     disclaimer: "Az OlyLife termékek wellness- és szépségápolási eszközök, nem orvostechnikai eszközök, és nem szolgálnak betegségek diagnosztizálására, kezelésére vagy megelőzésére.",
   },
   en: {
-    back: "Back to OlyLife devices", box: "What's in the box", techs: "Technologies", specs: "Technical details", usage: "How to use",
+    back: "Back to OlyLife devices", benefits: "How can it help?", box: "What's in the box", techs: "Technologies", specs: "Technical details", usage: "How to use",
     contra: "When not to use it", contraLocal: "Local contraindications – do not use on these areas",
     contraNote: "If you have any health questions, ask your doctor before use.",
     disclaimer: "OlyLife products are wellness and beauty devices, not medical devices, and are not intended to diagnose, treat or prevent any disease.",
   },
   de: {
-    back: "Zurück zu den OlyLife-Geräten", box: "Lieferumfang", techs: "Technologien", specs: "Technische Daten", usage: "Anwendung",
+    back: "Zurück zu den OlyLife-Geräten", benefits: "Wobei kann es helfen?", box: "Lieferumfang", techs: "Technologien", specs: "Technische Daten", usage: "Anwendung",
     contra: "Wann nicht anwenden?", contraLocal: "Lokale Gegenanzeigen – an diesen Stellen nicht anwenden",
     contraNote: "Wenn du gesundheitliche Fragen hast, sprich vor der Anwendung mit deinem Arzt.",
     disclaimer: "OlyLife-Produkte sind Wellness- und Beauty-Geräte, keine Medizinprodukte, und dienen nicht der Diagnose, Behandlung oder Vorbeugung von Krankheiten.",
@@ -33,6 +33,7 @@ export const olyProductText = {
       subtitle: "Five technologies in harmony – in one device family.",
       intro: "The THz Tera-P90+ combines PEMF, terahertz technology, red light, EMS and RF in a single system. Alongside the foot-panel main unit, the Revitaluxe massager and the Frost Age facial device are part of the package – so regeneration, well-being and skincare come together in one place, at home.",
       box: ["THz Tera-P90+ main unit", "Revitaluxe massager", "Frost Age facial device", "Wireless infrared remote control", "Power supply, conductive gels and user manual"],
+      benefits: ["may support blood circulation and microcirculation", "can help relieve back, lower back, neck and joint pain (TENS)", "may contribute to faster recovery", "can help relax tense, tired muscles", "may support collagen production and skin firmness", "can help reduce the appearance of wrinkles", "may support hair follicles in case of hair loss"],
       hook: { title: "Tiredness, slow recovery, tense muscles?", text: "Many people feel that they recharge more slowly, their muscles are tight, their energy is lower and their skin is losing elasticity. The Tera-P90+ is made for those who are not looking for a solution for just one area, but for a complete system for everyday regeneration, well-being and skincare." },
       techsTitle: "The five technologies of the system",
       techs: [
@@ -69,6 +70,7 @@ export const olyProductText = {
       subtitle: "PEMF and terahertz – in the comfort of your own home.",
       intro: "The Tera-P90 is a home wellness system that combines two technologies: PEMF and terahertz technology work together in a single foot-panel device to support the body's natural processes and cell function.",
       box: ["THz Tera-P90 main unit", "Power supply", "User manual"],
+      benefits: ["may support blood circulation and microcirculation", "feels good if your hands and feet are often cold or your legs feel heavy by evening", "may contribute to faster recovery after exertion", "can help relax stiff, tight muscles", "may support the body's self-healing ability", "can give you more energy and better well-being"],
       hook: { title: "When your body asks for more care", text: "Tiredness, slower recovery, a feeling of weaker circulation, tight muscles – and the sense that your body no longer runs as smoothly as it used to. The Tera-P90 is a home technology that supports the body's natural processes with the combined power of PEMF and terahertz energy." },
       techsTitle: "How the two technologies work",
       techs: [
@@ -92,6 +94,7 @@ export const olyProductText = {
       eyebrow: "OLYLIFE · BODY SHAPING AND MASSAGE",
       subtitle: "Seven technologies that hug your waist.",
       intro: "The Shaken Massager is a smart, waist-worn device that combines seven technologies, mainly for targeted care of the abdomen and waist. You can wear it while sitting, resting or moving lightly, so it fits easily into your day.",
+      benefits: ["may help fat burning around the abdomen and waist", "may support body contouring for a firmer waist and abdomen", "may contribute to strengthening the core muscles", "can help with getting back in shape after pregnancy", "may support skin firmness", "can relax the waist muscles and gives pleasant warmth"],
       hook: { title: "Strap it on and get on with your day", text: "Ultrasound, vibration, heat therapy, massage, radiofrequency, red light and PEMF – all in one device that fits around your waist. Strap it on, choose a mode, and read, work or relax in the meantime." },
       techsTitle: "What's inside the Shaken?",
       techs: [
@@ -127,6 +130,7 @@ export const olyProductText = {
       eyebrow: "OLYLIFE · RECOVERY AND RELAXATION",
       subtitle: "Four technologies in one elegant wand.",
       intro: "The Vitality Wand combines terahertz waves, ultra-long-wave PEMF technology, heat energy and air massage in a single wellness device. Warmth, directed airflow and frequency-based technologies work together to support everyday regeneration, relaxation and comfort.",
+      benefits: ["can help relax tense muscles", "may support local blood circulation and microcirculation", "may contribute to faster recovery after training or a long day", "may support the self-healing ability of a particular part of the body", "gives pleasant warmth and comfort", "can do your pet good too"],
       hook: { title: "After a long day, your body needs rest too", text: "You sit or stand a lot, your job is physically demanding, you do sport – or your body is simply tired after a long day. That is when a little recharge feels good. On its own, the Vitality Wand replaces several devices: it warms, massages and works with frequency technology too." },
       techsTitle: "Four technologies for a moment of recovery",
       techs: [
@@ -160,6 +164,7 @@ export const olyProductText = {
       subtitle: "The renewed successor of the H Bar.",
       intro: "The SW-LITE is a modern water system that produces hydrogen-rich water. With improved water filtration and a larger capacity, hydrogen water can become a natural part of your daily fluid intake.",
       availability: "Expected to be available to order from 1 March 2027.",
+      benefits: ["can help you stay well hydrated", "may support more energetic days", "may contribute to recovery and rest", "provides cleaner, filtered water for every day"],
       hook: { title: "Hydrogen-rich water, every day", text: "The SW-LITE is the improved version of the H Bar: with a larger capacity and a new design, it makes it even easier to bring hydrogen water into your everyday life – at home or in the office." },
       techsTitle: "What it can do",
       techs: [
@@ -183,6 +188,7 @@ export const olyProductText = {
       subtitle: "Fünf Technologien im Einklang – in einer Gerätefamilie.",
       intro: "Das THz Tera-P90+ vereint PEMF, Terahertz-Technologie, Rotlicht, EMS und RF in einem einzigen System. Neben dem Hauptgerät mit Fußplatte gehören auch der Revitaluxe-Massager und das Frost-Age-Gesichtsgerät zum Paket – so verbinden sich Regeneration, Wohlbefinden und Hautpflege an einem Ort, bei dir zu Hause.",
       box: ["THz Tera-P90+ Hauptgerät", "Revitaluxe-Massager", "Frost-Age-Gesichtsgerät", "Kabellose Infrarot-Fernbedienung", "Netzteil, Kontaktgele und Bedienungsanleitung"],
+      benefits: ["kann die Durchblutung und die Mikrozirkulation unterstützen", "kann helfen, Rücken-, Kreuz-, Nacken- und Gelenkschmerzen zu lindern (TENS)", "kann zu einer schnelleren Regeneration beitragen", "kann helfen, verspannte, müde Muskeln zu lockern", "kann die Kollagenbildung und die Straffheit der Haut unterstützen", "kann helfen, Falten weniger sichtbar zu machen", "kann die Haarwurzeln bei Haarausfall unterstützen"],
       hook: { title: "Müdigkeit, langsame Erholung, verspannte Muskeln?", text: "Viele Menschen spüren, dass sie langsamer neue Kraft tanken, ihre Muskeln verspannt sind, ihre Energie nachlässt und ihre Haut an Spannkraft verliert. Das Tera-P90+ ist für alle gemacht, die keine Lösung für nur einen Bereich suchen, sondern ein umfassendes System für tägliche Regeneration, Wohlbefinden und Hautpflege." },
       techsTitle: "Die fünf Technologien des Systems",
       techs: [
@@ -219,6 +225,7 @@ export const olyProductText = {
       subtitle: "PEMF und Terahertz – bequem in den eigenen vier Wänden.",
       intro: "Das Tera-P90 ist ein Wellness-System für zu Hause, das zwei Technologien vereint: PEMF und Terahertz arbeiten in einem einzigen Gerät mit Fußplatte zusammen, um die natürlichen Prozesse des Körpers und die Zellfunktion zu unterstützen.",
       box: ["THz Tera-P90 Hauptgerät", "Netzteil", "Bedienungsanleitung"],
+      benefits: ["kann die Durchblutung und die Mikrozirkulation unterstützen", "tut gut, wenn deine Hände und Füße oft kalt sind oder sich deine Beine abends schwer anfühlen", "kann nach Belastung zu einer schnelleren Regeneration beitragen", "kann helfen, steife, feste Muskeln zu lockern", "kann die Selbstheilungskraft des Körpers unterstützen", "kann dir mehr Energie und ein besseres Wohlbefinden schenken"],
       hook: { title: "Wenn dein Körper mehr Zuwendung braucht", text: "Müdigkeit, langsamere Erholung, das Gefühl einer schwächeren Durchblutung, verspannte Muskeln – und der Eindruck, dass dein Körper nicht mehr so schwungvoll funktioniert wie früher. Das Tera-P90 ist eine Technologie für zu Hause, die mit der vereinten Kraft von PEMF und Terahertz-Energie die natürlichen Prozesse des Körpers unterstützt." },
       techsTitle: "So arbeiten die beiden Technologien",
       techs: [
@@ -242,6 +249,7 @@ export const olyProductText = {
       eyebrow: "OLYLIFE · BODYSHAPING UND MASSAGE",
       subtitle: "Sieben Technologien, die sich an deine Taille schmiegen.",
       intro: "Der Shaken Massager ist ein intelligentes Gerät, das an der Taille getragen wird und sieben Technologien vereint – vor allem für die gezielte Pflege von Bauch und Taille. Du kannst ihn im Sitzen, beim Ausruhen oder bei leichter Bewegung tragen, so passt er leicht in deinen Alltag.",
+      benefits: ["kann die Fettverbrennung an Bauch und Taille fördern", "kann die Körperkonturierung für eine straffere Taillen- und Bauchlinie unterstützen", "kann zur Stärkung der Rumpfmuskulatur beitragen", "kann bei der Figurformung nach der Schwangerschaft helfen", "kann die Straffheit der Haut unterstützen", "kann die Taillenmuskeln entspannen und spendet angenehme Wärme"],
       hook: { title: "Anlegen und den Tag genießen", text: "Ultraschall, Vibration, Wärmetherapie, Massage, Radiofrequenz, Rotlicht und PEMF – alles in einem Gerät, das sich an die Taille anpasst. Anlegen, Modus wählen, und währenddessen lesen, arbeiten oder entspannen." },
       techsTitle: "Was steckt im Shaken?",
       techs: [
@@ -277,6 +285,7 @@ export const olyProductText = {
       eyebrow: "OLYLIFE · REGENERATION UND ENTSPANNUNG",
       subtitle: "Vier Technologien in einem eleganten Stab.",
       intro: "Der Vitality Wand vereint Terahertz-Wellen, ultralangwellige PEMF-Technologie, Wärmeenergie und Luftmassage in einem einzigen Wellness-Gerät. Wärme, gerichteter Luftstrom und frequenzbasierte Technologien unterstützen gemeinsam die tägliche Regeneration, Entspannung und das Wohlgefühl.",
+      benefits: ["kann helfen, verspannte Muskeln zu lockern", "kann die lokale Durchblutung und die Mikrozirkulation unterstützen", "kann nach dem Training oder einem langen Tag zu einer schnelleren Regeneration beitragen", "kann die Selbstheilungskraft einer bestimmten Körperstelle unterstützen", "spendet angenehme Wärme und Wohlgefühl", "kann auch deinem Haustier guttun"],
       hook: { title: "Nach einem langen Tag braucht auch dein Körper Ruhe", text: "Du sitzt oder stehst viel, deine Arbeit ist körperlich anstrengend, du treibst Sport – oder dein Körper ist einfach müde nach einem langen Tag. Genau dann tut ein wenig neue Energie gut. Der Vitality Wand ersetzt allein mehrere Geräte: Er wärmt, massiert und arbeitet zusätzlich mit Frequenztechnologie." },
       techsTitle: "Vier Technologien für einen Moment der Erholung",
       techs: [
@@ -310,6 +319,7 @@ export const olyProductText = {
       subtitle: "Der erneuerte Nachfolger der H Bar.",
       intro: "Der SW-LITE ist ein modernes Wassersystem, das wasserstoffreiches Wasser herstellt. Mit verbesserter Wasserfilterung und größerer Kapazität kann Wasserstoffwasser zu einem natürlichen Teil deiner täglichen Flüssigkeitszufuhr werden.",
       availability: "Voraussichtlich ab 1. März 2027 bestellbar.",
+      benefits: ["kann helfen, gut hydriert zu bleiben", "kann schwungvollere Tage unterstützen", "kann zu Regeneration und Erholung beitragen", "liefert saubereres, gefiltertes Wasser für jeden Tag"],
       hook: { title: "Wasserstoffreiches Wasser, jeden Tag", text: "Der SW-LITE ist die verbesserte Version der H Bar: Mit größerer Kapazität und neuem Design lässt sich Wasserstoffwasser noch leichter in deinen Alltag integrieren – zu Hause oder im Büro." },
       techsTitle: "Was er kann",
       techs: [

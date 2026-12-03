@@ -15,6 +15,7 @@ export const olyProductPages = {
     intro:
       "A THz Tera-P90+ egyetlen rendszerben egyesíti a PEMF-et, a terahertz-technológiát, a vörös fényt, az EMS-t és az RF-et. A lábpaneles főegység mellé a Revitaluxe masszírozó és a Frost Age arcápoló készülék is a csomag része – így a regeneráció, a jó közérzet és a bőrápolás egy helyen, otthon valósulhat meg.",
     box: ["THz Tera-P90+ főegység", "Revitaluxe masszírozó", "Frost Age arcápoló készülék", "Vezeték nélküli infravörös távirányító", "Tápegység, vezető gélek és használati útmutató"],
+    benefits: ["támogathatja a vérkeringést és a mikrokeringést", "segíthet csillapítani a hát-, derék-, nyak- és ízületi fájdalmakat (TENS)", "hozzájárulhat a gyorsabb regenerációhoz", "segíthet ellazítani a feszült, fáradt izmokat", "támogathatja a kollagéntermelést és a bőr feszességét", "segíthet csökkenteni a ráncok látványát", "támogathatja a hajhagymák működését hajhullás esetén"],
     hook: {
       title: "Fáradtság, lassú regenerálódás, feszült izmok?",
       text: "Sokan érzik úgy, hogy lassabban töltődnek fel, feszesek az izmaik, csökken az energiájuk, és a bőrük rugalmassága is változik. A Tera-P90+ azoknak készült, akik nem egyetlen területre keresnek megoldást, hanem egy átfogó rendszert a mindennapi regenerációhoz, a jó közérzethez és a bőrápoláshoz.",
@@ -103,6 +104,7 @@ export const olyProductPages = {
     intro:
       "A Tera-P90 két technológiát egyesítő otthoni wellnessrendszer: a PEMF és a terahertz-technológia egyetlen lábpaneles készülékben dolgozik együtt, hogy támogassa a szervezet természetes folyamatait és a sejtek működését.",
     box: ["THz Tera-P90 főegység", "Tápegység", "Használati útmutató"],
+    benefits: ["támogathatja a vérkeringést és a mikrokeringést", "jólesik, ha gyakran fázik a kezed-lábad, vagy estére elnehezül a lábad", "hozzájárulhat a gyorsabb regenerációhoz terhelés után", "segíthet ellazítani a merev, feszes izmokat", "támogathatja a szervezet öngyógyító képességét", "több energiát és jobb közérzetet adhat"],
     hook: {
       title: "Amikor a szervezeted több törődést kér",
       text: "Fáradtság, lassabb regenerálódás, gyengébbnek érzett keringés, feszes izmok – és az érzés, hogy a szervezeted már nem működik olyan lendületesen, mint régen. A Tera-P90 otthoni technológia, amely a PEMF és a terahertz-energia együttes erejével támogatja a szervezet természetes folyamatait.",
@@ -152,6 +154,7 @@ export const olyProductPages = {
     eyebrow: "OLYLIFE · TESTFORMÁLÁS ÉS MASSZÁZS",
     subtitle: "Hét technológia, amely a derekadra simul.",
     intro: "A Shaken Massager intelligens, derékra rögzíthető készülék, amely hét technológiát egyesít, elsősorban a has és a derék célzott kezelésére. Ülés, pihenés vagy könnyű mozgás közben is viselheted, így könnyen beilleszthető a mindennapjaidba.",
+    benefits: ["elősegítheti a zsírégetést a has és a derék területén", "támogathatja a testkontúrozást, a feszesebb derék- és hasvonalat", "hozzájárulhat a törzsizmok erősítéséhez", "segítséget nyújthat a szülés utáni alakformálásban", "támogathatja a bőr feszességét", "ellazíthatja a derék izmait, kellemes melegséget ad"],
     hook: {
       title: "Felcsatolod, és közben élheted a napod",
       text: "Ultrahang, vibráció, hőterápia, masszázs, rádiófrekvencia, vörös fény és PEMF – mindez egy derékra illeszkedő eszközben. Felcsatolod, kiválasztod az üzemmódot, és közben akár olvashatsz, dolgozhatsz vagy pihenhetsz.",
@@ -230,6 +233,7 @@ export const olyProductPages = {
     eyebrow: "OLYLIFE · REGENERÁCIÓ ÉS ELLAZULÁS",
     subtitle: "Négy technológia egyetlen elegáns pálcában.",
     intro: "A Vitality Wand egyetlen wellnesskészülékben egyesíti a terahertz-hullámokat, az ultra-hosszú hullámú PEMF-technológiát, a hőenergiát és a légmasszázst. A meleg, az irányított légáram és a frekvenciaalapú technológiák együtt támogatják a mindennapi regenerációt, az ellazulást és a komfortérzetet.",
+    benefits: ["segíthet ellazítani a feszült izmokat", "támogathatja a helyi vérkeringést és a mikrokeringést", "hozzájárulhat a gyorsabb regenerációhoz edzés vagy egy hosszú nap után", "támogathatja egy adott testrész öngyógyító képességét", "kellemes melegséget és komfortérzetet ad", "a kisállatodnak is jót tehet"],
     hook: {
       title: "Egy hosszú nap után a tested is pihenést kér",
       text: "Sokat ülsz vagy állsz, fizikailag megterhelő a munkád, sportolsz – vagy egyszerűen elfáradt a tested egy hosszú nap után. Ilyenkor jólesik egy kis feltöltődés. A Vitality Wand egymagában több készüléket helyettesít: melegít, masszíroz, és frekvenciás technológiával is dolgozik.",
@@ -294,6 +298,7 @@ export const olyProductPages = {
     subtitle: "A H Bar megújult utódja.",
     intro: "Az SW-LITE modern vízrendszer, amely hidrogénben gazdag vizet állít elő. Továbbfejlesztett vízszűréssel és nagyobb kapacitással a hidrogénes víz a mindennapi folyadékbevitel természetes része lehet.",
     availability: "Várhatóan 2027. március 1-jétől rendelhető.",
+    benefits: ["segíthet a megfelelő hidratáltság fenntartásában", "lendületesebb napokat támogathat", "hozzájárulhat a regenerációhoz és a pihenéshez", "tisztább, szűrt vizet ad a mindennapokra"],
     hook: {
       title: "Hidrogénben gazdag víz, minden nap",
       text: "Az SW-LITE a H Bar továbbfejlesztett változata: nagyobb kapacitással és új kialakítással még könnyebben beilleszthető a hidrogénes víz a mindennapjaidba – otthon vagy az irodában.",
@@ -352,6 +357,11 @@ export function OlyProductPage({ slug, lang = "hu" }) {
       {p.hook && <section className="olyPdpHook">
         <h2>{p.hook.title}</h2>
         <p>{p.hook.text}</p>
+      </section>}
+
+      {p.benefits && <section className="olyPdpBenefits">
+        <h2>{ui.benefits}</h2>
+        <ul className="olyPdpChecks">{p.benefits.map((x) => <li key={x}><Check size={15} />{x}</li>)}</ul>
       </section>}
 
       {p.techs && <section className="olyPdpTechs">
