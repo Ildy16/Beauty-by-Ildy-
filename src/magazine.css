@@ -36,3 +36,5 @@
     font-size:7px;
   }
 }
+/* Pinned feature article: gold top rule marks it as the lead story. */
+.magArticle.isFeatured{border-top:3px solid var(--bbi-gold)}
