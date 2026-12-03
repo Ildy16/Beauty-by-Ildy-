@@ -1,6 +1,8 @@
 import React, { useState } from "react";
-import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import "./magazine.css";
+import {TopicHero} from "./topicHero.jsx";
+import {subpageMedia} from "./subpage-media.js";
 
 const ARTICLES = {
   hu: [
@@ -423,11 +425,57 @@ const ARTICLES = {
   ]
 };
 
-const COPY={
- hu:{back:"Vissza a főoldalra",eyebrow:"BEAUTY BY ILDY · MAGAZIN",title:"Friss beauty radar",lead:"Új technológiák, friss kutatások és valóban érdekes piaci mozgások — nem sajtóközleményként, hanem értelmezve.",source:"FORRÁS",all:"MIND",cats:["LONGEVITY","BEAUTY TECH","MENOPAUZA 40+/50+","NEW SCIENCE","TREND RADAR"]},
- en:{back:"Back to home",eyebrow:"BEAUTY BY ILDY · MAGAZINE",title:"Fresh beauty radar",lead:"New technology, fresh research and market shifts worth watching — interpreted rather than repeated.",source:"SOURCE",all:"ALL",cats:["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"]},
- de:{back:"Zurück zur Startseite",eyebrow:"BEAUTY BY ILDY · MAGAZIN",title:"Fresh Beauty Radar",lead:"Neue Technologien, aktuelle Forschung und relevante Marktbewegungen — eingeordnet statt nur wiederholt.",source:"QUELLE",all:"ALLE",cats:["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"]}
+// Pinned feature: always first on the Magazine page, whatever the filter.
+// New articles go into ARTICLES and appear below it.
+const FEATURED = {
+  hu: {
+    tag: "OLYLIFE · KIEMELT TÉMA",
+    title: "PEMF és terahertz: az otthoni wellness új generációja az OlyLife készülékeiben",
+    dek: "A pulzáló elektromágneses mező (PEMF) az egyik legizgalmasabb technológia, amely ma az otthoni wellnessben megjelenik. Az OlyLife erre építve olyan készülékcsaládot hozott létre, amely több modern technológiát egyesít egyetlen kényelmes, otthon is használható rendszerben.",
+    body: [
+      "Mi az a PEMF? A PEMF (Pulsed Electromagnetic Field – magyarul: pulzáló elektromágneses mező) finom, pulzáló elektromágneses mezővel dolgozik. A technológia évtizedek óta foglalkoztatja a kutatókat és a professzionális wellness szakembereit. Az igazi újdonság az, hogy ma már kompakt, egyszerűen kezelhető és elegáns otthoni készülékekben is elérhető.",
+      "Az OlyLife megközelítése: a THZ Tera-P90 és a THZ Tera-P90+ a PEMF-et terahertz-technológiával kombinálja. A lábpaneles kialakításnak köszönhetően a használat rendkívül egyszerű: kényelmesen ülve, a napi pihenés részeként illeszthető be a rutinba. A P90+ 20 fokozatú erősségállítással mindenki a saját komfortérzetéhez igazíthatja az élményt.",
+      "Több technológia egy rendszerben: a Tera-P90+ két kiegészítője tovább bővíti a lehetőségeket. A Frost Age Beauty Device rádiófrekvenciás (RF) és elektromos izomstimulációs (EMS) funkciókat ötvöz a bőrápolási rituálékhoz. A Revitaluxe masszírozó pulzáló, statikus és forgó mágneses mezővel, EMS/TENS funkciókkal és vörös fénnyel dolgozik, a masszázs mellett a fejbőr ápolását is szolgálva.",
+      "Miért izgalmas mindez? Mert a csúcstechnológia ma már nemcsak a szakmai szalonok kiváltsága. Az OlyLife készülékei a modern technológiát elegáns, egyszerűen használható formában hozzák el otthonra, hogy a pihenés, a feltöltődés és a tudatos szépségápolás a mindennapok természetes része lehessen."
+    ],
+    cta: "AZ OLYLIFE KÉSZÜLÉKEI",
+    href: "#olylife"
+  },
+  en: {
+    tag: "OLYLIFE · FEATURE",
+    title: "PEMF and terahertz: the new generation of home wellness in OlyLife devices",
+    dek: "Pulsed electromagnetic field (PEMF) technology is one of the most exciting innovations reaching home wellness today. Building on it, OlyLife has created a device family that brings several modern technologies together in one comfortable system for use at home.",
+    body: [
+      "What is PEMF? PEMF (Pulsed Electromagnetic Field) works with a gentle, pulsing electromagnetic field. Researchers and professional wellness specialists have been interested in the technology for decades. What is truly new is that it is now available in compact, easy-to-use and elegant home devices.",
+      "The OlyLife approach: the THZ Tera-P90 and THZ Tera-P90+ combine PEMF with terahertz technology. Thanks to the foot-panel design, use is remarkably simple: comfortably seated, as part of a daily moment of rest. With 20 intensity levels, the P90+ lets everyone tailor the experience to their own comfort.",
+      "Several technologies in one system: two accessories extend the Tera-P90+ even further. The Frost Age Beauty Device combines radio frequency (RF) and electrical muscle stimulation (EMS) for skincare rituals. The Revitaluxe massager works with pulsed, static and rotating magnetic fields, EMS/TENS functions and red light, for massage and scalp care.",
+      "Why is this exciting? Because advanced technology is no longer reserved for professional salons. OlyLife devices bring it home in an elegant, easy-to-use form, so that rest, recharging and mindful beauty care can become a natural part of everyday life."
+    ],
+    cta: "OLYLIFE DEVICES",
+    href: "#olylife"
+  },
+  de: {
+    tag: "OLYLIFE · IM FOKUS",
+    title: "PEMF und Terahertz: die neue Generation des Home-Wellness in OlyLife-Geräten",
+    dek: "Die pulsierende elektromagnetische Feldtechnologie (PEMF) gehört zu den spannendsten Innovationen im Home-Wellness. Darauf aufbauend hat OlyLife eine Gerätefamilie entwickelt, die mehrere moderne Technologien in einem komfortablen System für zu Hause vereint.",
+    body: [
+      "Was ist PEMF? PEMF (Pulsed Electromagnetic Field) arbeitet mit einem sanften, pulsierenden elektromagnetischen Feld. Forschende und professionelle Wellness-Fachleute beschäftigen sich seit Jahrzehnten mit dieser Technologie. Neu ist, dass sie heute in kompakten, einfach bedienbaren und eleganten Geräten für zu Hause verfügbar ist.",
+      "Der OlyLife-Ansatz: THZ Tera-P90 und THZ Tera-P90+ kombinieren PEMF mit Terahertz-Technologie. Dank der Fußplatte ist die Anwendung denkbar einfach: bequem im Sitzen, als Teil einer täglichen Ruhepause. Mit 20 Intensitätsstufen lässt sich das Erlebnis beim P90+ ganz an das eigene Wohlgefühl anpassen.",
+      "Mehrere Technologien in einem System: Zwei Zusatzgeräte erweitern den Tera-P90+. Das Frost Age Beauty Device verbindet Radiofrequenz (RF) und elektrische Muskelstimulation (EMS) für Pflegerituale. Der Revitaluxe-Massager arbeitet mit pulsierenden, statischen und rotierenden Magnetfeldern, EMS/TENS-Funktionen und Rotlicht, für Massage und Kopfhautpflege.",
+      "Warum ist das spannend? Weil Spitzentechnologie nicht mehr nur professionellen Salons vorbehalten ist. OlyLife-Geräte bringen sie in eleganter, einfach bedienbarer Form nach Hause, damit Entspannung, neue Energie und bewusste Schönheitspflege selbstverständlich zum Alltag gehören."
+    ],
+    cta: "OLYLIFE-GERÄTE",
+    href: "#olylife"
+  }
 };
+
+const COPY={
+ hu:{back:"Vissza a főoldalra",eyebrow:"BEAUTY BY ILDY · MAGAZIN",title:"Friss beauty radar",lead:"Új technológiák, friss kutatások és valóban érdekes piaci mozgások.",source:"FORRÁS",all:"MIND",cats:["LONGEVITY","BEAUTY TECH","MENOPAUZA 40+/50+","NEW SCIENCE","TREND RADAR"]},
+ en:{back:"Back to home",eyebrow:"BEAUTY BY ILDY · MAGAZINE",title:"Fresh beauty radar",lead:"New technology, fresh research and market shifts worth watching.",source:"SOURCE",all:"ALL",cats:["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"]},
+ de:{back:"Zurück zur Startseite",eyebrow:"BEAUTY BY ILDY · MAGAZIN",title:"Fresh Beauty Radar",lead:"Neue Technologien, aktuelle Forschung und relevante Marktbewegungen.",source:"QUELLE",all:"ALLE",cats:["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"]}
+};
+
+const MAG_CATS=["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"];
 
 const CATEGORY_BY_INDEX=[
   "MENOPAUSE 40+/50+", // 2026 ESG consensus
@@ -451,24 +499,24 @@ export function MagazinePage({lang="hu"}){
     .map((a,i)=>({...a,_cat:CATEGORY_BY_INDEX[i]||"TREND RADAR"}))
     .filter(a=>active==="ALL"||a._cat===active);
   return <main className="magPage">
-    <section className="magHero">
-      <div>
-        <a className="magBack" href="#top"><ArrowLeft size={14}/>{t.back}</a>
-        <p className="eyebrow">{t.eyebrow}</p>
-        <h1>{t.title}</h1>
-        <p>{t.lead}</p>
-      </div>
-    </section>
+    <TopicHero eyebrow={t.eyebrow} title={t.title} lead={t.lead} backLabel={t.back} videoSrc={subpageMedia.magazine.video} videoPoster={subpageMedia.magazine.poster}/>
     <nav className="magFilters" aria-label="Magazine categories">
       <button className={active==="ALL"?"active":""} onClick={()=>setActive("ALL")}>{t.all}</button>
       {t.cats.map((label,i)=>{
-        const cat=["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"][i];
+        const cat=MAG_CATS[i];
         return <button key={cat} className={active===cat?"active":""} onClick={()=>setActive(cat)}>{label}</button>
       })}
     </nav>
     <section className="magBody">
+      {(()=>{const f=FEATURED[lang]||FEATURED.hu;return <article className="magArticle isFeatured" id="mag-featured">
+        <div className="magArticleHead"><span>{f.tag}</span></div>
+        <h2>{f.title}</h2>
+        <p className="magDek">{f.dek}</p>
+        <div className="magArticleText">{f.body.map((p,idx)=><p key={idx}>{p}</p>)}</div>
+        <a className="magSource" href={f.href}>{f.cta} →</a>
+      </article>;})()}
       {filtered.map((a,i)=><article className="magArticle" key={a.title} id={`mag-${i+1}`}>
-        <div className="magArticleHead"><span>{a._cat} · {a.tag}</span><span>{String(i+1).padStart(2,"0")}</span></div>
+        <div className="magArticleHead"><span>{(()=>{const label=t.cats[MAG_CATS.indexOf(a._cat)]||a._cat;return a.tag.startsWith(label)?a.tag:`${label} · ${a.tag}`;})()}</span><span>{String(i+1).padStart(2,"0")}</span></div>
         <h2>{a.title}</h2>
         <p className="magDek">{a.dek}</p>
         <div className="magArticleText">{a.body.map((p,idx)=><p key={idx}>{p}</p>)}</div>
