@@ -1,6 +1,7 @@
 import React from "react";
 import { ArrowLeft, Check } from "lucide-react";
 import { olyProductText, olyUi } from "./olylifeProductsI18n.js";
+import { OlyOrder } from "./olylifeOrder.jsx";
 
 // Full OlyLife product pages (#olylife/<slug>). Own editorial wording,
 // wellness and cosmetic language only – no medical or therapeutic claims.
@@ -294,6 +295,7 @@ export const olyProductPages = {
   "sw-lite": {
     name: "OlyLife SW-LITE",
     image: "/media/olylife/olylife-sw-lite.jpg",
+    price: "600 USD",
     eyebrow: "OLYLIFE · HIDROGÉNES VÍZ",
     subtitle: "A H Bar megújult utódja.",
     intro: "Az SW-LITE modern vízrendszer, amely hidrogénben gazdag vizet állít elő. Továbbfejlesztett vízszűréssel és nagyobb kapacitással a hidrogénes víz a mindennapi folyadékbevitel természetes része lehet.",
@@ -394,6 +396,7 @@ export function OlyProductPage({ slug, lang = "hu" }) {
           {p.price && <p className="olyPdpPrice">{p.price}</p>}
           <p className="olyPdpIntro">{p.intro}</p>
           {p.availability && <p className="olyPdpNote">{p.availability}</p>}
+          <OlyOrder slug={slug} name={p.name} price={p.price} lang={tr ? lang : "hu"} />
           {p.box && <><h2 className="olyPdpSmallTitle">{ui.box}</h2>
           <ul className="olyPdpChecks">{p.box.map((x) => <li key={x}><Check size={15} />{x}</li>)}</ul></>}
         </div>
@@ -453,6 +456,7 @@ export function OlyProductPage({ slug, lang = "hu" }) {
       </div>}
 
       <p className="olyPdpDisclaimer">{ui.disclaimer}</p>
+      <p className="olyPdpPartner">{ui.partner}</p>
     </article>
   );
 }

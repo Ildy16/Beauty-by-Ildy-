@@ -7,18 +7,21 @@ const contraDe = ["Implantiertes elektronisches Gerät: Herzschrittmacher, impla
 
 export const olyUi = {
   hu: {
+    partner: "A Beauty by Ildy független OlyLife partner.",
     back: "Vissza az OlyLife készülékekhez", benefits: "Miben segíthet?", box: "A csomag tartalma", techs: "Technológiák", specs: "Műszaki adatok", usage: "Használat",
     contra: "Mikor ne használd?", contraLocal: "Helyi ellenjavallatok – ezeken a területeken ne használd",
     contraNote: "Ha bármilyen egészségügyi kérdésed van, használat előtt kérdezd meg a kezelőorvosodat.",
     disclaimer: "Az OlyLife termékek wellness- és szépségápolási eszközök, nem orvostechnikai eszközök, és nem szolgálnak betegségek diagnosztizálására, kezelésére vagy megelőzésére.",
   },
   en: {
+    partner: "Beauty by Ildy is an independent OlyLife partner.",
     back: "Back to OlyLife devices", benefits: "How can it help?", box: "What's in the box", techs: "Technologies", specs: "Technical details", usage: "How to use",
     contra: "When not to use it", contraLocal: "Local contraindications – do not use on these areas",
     contraNote: "If you have any health questions, ask your doctor before use.",
     disclaimer: "OlyLife products are wellness and beauty devices, not medical devices, and are not intended to diagnose, treat or prevent any disease.",
   },
   de: {
+    partner: "Beauty by Ildy ist ein unabhängiger OlyLife-Partner.",
     back: "Zurück zu den OlyLife-Geräten", benefits: "Wobei kann es helfen?", box: "Lieferumfang", techs: "Technologien", specs: "Technische Daten", usage: "Anwendung",
     contra: "Wann nicht anwenden?", contraLocal: "Lokale Gegenanzeigen – an diesen Stellen nicht anwenden",
     contraNote: "Wenn du gesundheitliche Fragen hast, sprich vor der Anwendung mit deinem Arzt.",
