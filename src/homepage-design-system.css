@@ -935,13 +935,13 @@
     left:auto;
     right:auto;
     box-sizing:border-box;
-    width:min(64vw,260px);
+    width:min(50vw,200px);
     min-width:0;
     height:auto;
     min-height:clamp(440px,62svh,540px);
     max-height:none;
-    margin:0 0 0 26px;
-    padding:26px 16px 20px;
+    margin:0 0 0 18px;
+    padding:24px 12px 18px;
     display:flex;
     flex-direction:column;
     justify-content:flex-start;
@@ -963,7 +963,7 @@
   :is(main#top, main#solutionsPage) .homeVideoHero .heroContent h1{
     display:block;
     margin:0 0 12px;
-    font-size:clamp(28px,8vw,34px);
+    font-size:clamp(24px,6.6vw,28px);
     line-height:1;
   }
   :is(main#top, main#solutionsPage) .homeVideoHero .lead{
