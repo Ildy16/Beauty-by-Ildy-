@@ -2,6 +2,8 @@ import React,{useEffect,useMemo,useState} from 'react';
 import {ArrowLeft,ArrowRight,Check,Info,RotateCcw,ShieldCheck,Sparkles} from 'lucide-react';
 import {products,localIngredient} from './products.jsx';
 import {goalLabels} from './finderData.js';
+import {TbbBuy,TbbFinderGoals} from './tbbShop.jsx';
+import {tbbProductUrls} from './tbb.js';
 import {recommend} from './finderEngine.js';
 import './beautyFinder.css';
 import {TopicHero} from './topicHero.jsx';
@@ -146,6 +148,7 @@ function ProductResult({item,t,lang}){
   {!!cautions.length&&<div className="finderCaution"><strong>{t.attention}</strong><span>{cautions.map(x=>t.reasons[x]).join(' · ')}</span></div>}
   <div className="finderIngredients">{item.product.ingredients.slice(0,4).map(x=><span key={x}>{localIngredient(x,lang)}</span>)}</div>
   <a className="finderLink" href={'#product-'+item.product.slug}>{t.details}<ArrowRight size={14}/></a>
+  {tbbProductUrls[item.product.slug]&&<TbbBuy lang={lang} url={tbbProductUrls[item.product.slug]} compact/>}
  </article>
 }
 
@@ -199,6 +202,7 @@ export function BeautyFinder({lang='hu'}){
     {results?.primary?.length?results.primary.map(item=><div className="finderRole" key={item.product.slug}><h2>{t.roles[item.recommendationRole]}</h2><ProductResult item={item} t={t} lang={lang}/></div>):<div className="finderEmpty"><ShieldCheck size={28}/><h2>{t.empty}</h2><p>{results?.whyNot?.length?t.emptySafety:t.emptySub}</p></div>}
     {results?.recoveryOnly&&<div className="finderRecovery"><ShieldCheck size={19}/><div><strong>{t.recoveryTitle}</strong><p>{t.recoveryText}</p></div></div>}
     {a.journey!=='wellness'&&!results?.recoveryOnly&&results?.primary?.length&&!results.primary.some(x=>x.recommendationRole==='extra')&&<div className="finderNoExtra"><Check size={18}/><div><strong>{t.noExtra}</strong><p>{t.noExtraText}</p></div></div>}
+    {(a.journey==='skin'||a.journey==='hair')&&<TbbFinderGoals lang={lang} goals={[a.primaryGoal,...(a.secondaryGoals||[])]} labels={goalLabels[lang]}/>}
     <FinderCompare results={results} t={t} lang={lang}/>
     {!!results?.alternatives?.length&&<div className="finderAlt"><h2>{t.alternatives}</h2><div className="finderAltGrid">{results.alternatives.map(item=><ProductResult key={item.product.slug} item={item} t={t} lang={lang}/>)}</div></div>}
     <WhyNot items={results?.whyNot} t={t}/>
