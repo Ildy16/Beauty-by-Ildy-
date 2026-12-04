@@ -1016,7 +1016,7 @@ const copy = {
 export function DoterraPage({ lang = "hu" }) {
   const t = copy[lang] || copy.hu;
   return (
-    <main className="brandPage">
+    <main className="brandPage doterraPage">
       <TopicHero
         eyebrow={t.eyebrow}
         title={t.title}
