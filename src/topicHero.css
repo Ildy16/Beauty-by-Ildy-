@@ -191,3 +191,11 @@
   .topicHeroNav a{transition:none}
 }
 .topicHeroNav a svg{flex-shrink:0}
+
+/* Phones: narrower rail on the remaining content pages (Beauty Tech, doTERRA,
+   Solutions and OlyLife have their own; the Nu Skin page keeps the default). */
+@media(max-width:620px){
+  :is(.ingredientsPage,.longevityPage,.magPage,.productsPage,.finderPage) .topicHeroRail{width:min(50vw,200px);margin-left:18px;padding:18px 12px}
+  :is(.ingredientsPage,.longevityPage,.magPage,.productsPage,.finderPage) .topicHeroRail h1{font-size:22px}
+  :is(.ingredientsPage,.longevityPage,.magPage,.productsPage,.finderPage) .topicHeroNav a{font-size:12px;gap:8px}
+}

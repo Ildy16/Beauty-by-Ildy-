@@ -238,3 +238,5 @@
 @media(prefers-reduced-motion:reduce){
   .wellnessSlide,.wellnessTopicNav a{transition:none}
 }
+/* Phones: narrower translucent panel, same width as the other content pages. */
+@media(max-width:620px){.wellnessTopicPanel{width:min(50vw,200px);margin-left:18px;padding:18px 12px}.wellnessTopicPanel h1{font-size:22px}.wellnessTopicNav a{font-size:12px;gap:8px}}
