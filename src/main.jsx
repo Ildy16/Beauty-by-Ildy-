@@ -19,7 +19,6 @@ import { BeautyFinder } from "./beautyFinder.jsx";
 import { NuSkinPage } from "./brandPages.jsx";
 import { OlyLifePage } from "./olylife.jsx";
 import { DoterraPage } from "./doterra.jsx";
-import { Promotions } from "./promotions.jsx";
 import { MagazinePage } from "./magazine.jsx";
 import { KbeautyOffer } from "./kbeautyOffer.jsx";
 import { SolutionsVisualNav } from "./solutionsVisualNav.jsx";
@@ -39,7 +38,6 @@ const copy = {
       ["NU SKIN", "nuskin"],
       ["ILLÓOLAJOK", "doterra"],
       ["MAGAZIN", "magazine"],
-      ["AKCIÓK", "promotions"],
     ],
     eyebrow: "BEAUTY • TECHNOLOGY • WELLNESS",
     title: "A szépség új dimenziója",
@@ -135,7 +133,6 @@ const copy = {
       ["NU SKIN", "nuskin"],
       ["ESSENTIAL OILS", "doterra"],
       ["MAGAZINE", "magazine"],
-      ["OFFERS", "promotions"],
     ],
     eyebrow: "BEAUTY • TECHNOLOGY • WELLNESS",
     title: "A new dimension of beauty",
@@ -231,7 +228,6 @@ const copy = {
       ["NU SKIN", "nuskin"],
       ["ÄTHERISCHE ÖLE", "doterra"],
       ["MAGAZIN", "magazine"],
-      ["ANGEBOTE", "promotions"],
     ],
     eyebrow: "BEAUTY • TECHNOLOGIE • WELLNESS",
     title: "Eine neue Dimension der Schönheit",
@@ -407,7 +403,6 @@ function currentPage() {
       "olylife",
       "doterra",
       "magazine",
-      "promotions",
       "product-medicube-pdrn",
     ].includes(h)
   )
@@ -580,7 +575,6 @@ function App() {
   else if (page === "olylife") content = <OlyLifePage lang={lang} />;
   else if (page === "doterra") content = <DoterraPage lang={lang} />;
   else if (page === "magazine") content = <MagazinePage lang={lang} />;
-  else if (page === "promotions") content = <Promotions lang={lang} />;
   else if (page === "product-medicube-pdrn")
     content = <MedicubePdrnProduct lang={lang} />;
   else if (page && page.startsWith("product-"))
