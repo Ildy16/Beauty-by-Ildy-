@@ -517,3 +517,5 @@
 .nuskinProductDetails p{font:400 12px/1.75 Montserrat,sans-serif;margin:0 0 12px}
 .nuskinProductDetails a{display:inline-flex;align-items:center;gap:5px;font:600 10px/1.5 Montserrat,sans-serif;color:#80653c;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 @media(max-width:620px){.nuskinProductDetails p{font-size:12px;line-height:1.7}.nuskinProductDetails summary{font-size:11px}}
+/* doTERRA page only: narrower translucent rail on phones so more of the video shows. */
+@media(max-width:620px){.doterraPage .topicHeroRail{width:min(50vw,200px);margin-left:18px;padding:18px 12px}.doterraPage .topicHeroRail h1{font-size:22px}}
