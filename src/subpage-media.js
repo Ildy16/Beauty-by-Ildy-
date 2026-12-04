@@ -11,5 +11,5 @@ export const subpageMedia = Object.freeze({
   beautyFinder: { video: null, poster: null, status: "awaiting-photos" },
   nuskin: { video: null, poster: null, status: "awaiting-photos" },
   doterra: { video: "/media/doterra/doterra-hero.mp4", poster: "/media/doterra/doterra-hero-poster.jpg", status: "user-supplied-video" },
-  magazine: { video: null, poster: null, status: "awaiting-photos" }
+  magazine: { video: "/media/olylife/olylife-tech-hero.mp4", poster: "/media/olylife/olylife-tech-hero-poster.jpg", status: "user-supplied-video" }
 });
