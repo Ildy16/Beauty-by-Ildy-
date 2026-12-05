@@ -199,3 +199,4 @@
   :is(.ingredientsPage,.longevityPage,.magPage,.productsPage,.finderPage) .topicHeroRail h1{font-size:22px}
   :is(.ingredientsPage,.longevityPage,.magPage,.productsPage,.finderPage) .topicHeroNav a{font-size:12px;gap:8px}
 }
+@media(max-width:620px){.topicHero.hasPhoneVideo .topicHeroVideo{object-position:50% center}}
