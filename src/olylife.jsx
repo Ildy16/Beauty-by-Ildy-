@@ -147,7 +147,7 @@ export function OlyLifePage({lang="hu"}){
     {p.infographic?.[lang]&&<figure className="olyInfographic"><a href={p.infographic[lang]} target="_blank" rel="noopener noreferrer"><img src={p.infographic[lang]} alt={p.name+" – termékismertető"} loading="lazy" decoding="async"/></a><figcaption>Koppints a képre a nagyításhoz.</figcaption></figure>}
     {olyDetails[p.name]&&<details className="olyDetails"><summary>{lang==="hu"?"Részletes termékismertető":lang==="de"?"Ausführliche Produktinformationen":"Detailed product information"}</summary>
     {(()=>{const detail=lang==="hu"?olyDetails[p.name]:olyDetailsTranslated[p.name]?.[lang]||olyDetails[p.name];const headings=lang==="de"?["Technologien und Funktionsweise","Funktionen und Ausstattung","Was es bietet"]:lang==="en"?["Technologies and operation","Features and design","What it offers"]:["Technológiák és működés","Funkciók és kialakítás","Amit nyújt"];return <><p>{detail.intro}</p><h3>{headings[0]}</h3><p>{detail.technology}</p><h3>{headings[1]}</h3><p>{detail.features}</p><h3>{headings[2]}</h3><p>{detail.claims}</p></>;})()}
-    </details>}{p.price&&<p className="olyPrice">{p.price}</p>}{p.page?<a className="olyMore" href={"#olylife/"+p.page}>{p.price?(lang==="hu"?"Részletek és ár":lang==="de"?"Details und Preis":"Details and price"):(lang==="hu"?"Részletek":lang==="de"?"Details":"Details")}</a>:null}</div>
+    </details>}{p.page?<a className="olyMore" href={"#olylife/"+p.page}>{p.price?(lang==="hu"?"Részletek és ár":lang==="de"?"Details und Preis":"Details and price"):(lang==="hu"?"Részletek":lang==="de"?"Details":"Details")}</a>:null}</div>
    </article>)}</div>
   </div>
  </main>;
