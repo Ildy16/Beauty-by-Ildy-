@@ -200,3 +200,5 @@
   :is(.ingredientsPage,.longevityPage,.magPage,.productsPage,.finderPage) .topicHeroNav a{font-size:12px;gap:8px}
 }
 @media(max-width:620px){.topicHero.hasPhoneVideo .topicHeroVideo{object-position:50% center}}
+/* Products hero video has a white background: deepen the rail so it reads navy like the other pages. */
+.productsPage .topicHeroRail{background:linear-gradient(180deg,rgba(8,30,58,.9),rgba(6,23,45,.95))}
