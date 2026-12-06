@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useRef } from "react";
 import { ExternalLink } from "lucide-react";
 import "./magazine.css";
 import {TopicHero} from "./topicHero.jsx";
@@ -498,17 +498,23 @@ export function MagazinePage({lang="hu"}){
   const filtered=articles
     .map((a,i)=>({...a,_cat:CATEGORY_BY_INDEX[i]||"TREND RADAR"}))
     .filter(a=>active==="ALL"||a._cat===active);
+  const bodyRef=useRef(null);
+  // A chosen topic shows only its articles (the pinned feature stays under ALL) and scrolls to the first one.
+  const choose=cat=>{
+    setActive(cat);
+    requestAnimationFrame(()=>{const el=bodyRef.current;if(!el)return;const header=document.querySelector("header");const off=(header?header.getBoundingClientRect().height:0)+12;window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-off,behavior:"smooth"});});
+  };
   return <main className="magPage">
     <TopicHero eyebrow={t.eyebrow} title={t.title} lead={t.lead} backLabel={t.back} videoSrc={subpageMedia.magazine.video} videoPoster={subpageMedia.magazine.poster}/>
-    <nav className="magFilters" aria-label="Magazine categories">
-      <button className={active==="ALL"?"active":""} onClick={()=>setActive("ALL")}>{t.all}</button>
+    <nav className="magFilters" aria-label="Magazine categories" ref={bodyRef}>
+      <button className={active==="ALL"?"active":""} aria-pressed={active==="ALL"} onClick={()=>choose("ALL")}>{t.all}</button>
       {t.cats.map((label,i)=>{
         const cat=MAG_CATS[i];
-        return <button key={cat} className={active===cat?"active":""} onClick={()=>setActive(cat)}>{label}</button>
+        return <button key={cat} className={active===cat?"active":""} aria-pressed={active===cat} onClick={()=>choose(cat)}>{label}</button>
       })}
     </nav>
     <section className="magBody">
-      {(()=>{const f=FEATURED[lang]||FEATURED.hu;return <article className="magArticle isFeatured" id="mag-featured">
+      {active==="ALL"&&(()=>{const f=FEATURED[lang]||FEATURED.hu;return <article className="magArticle isFeatured" id="mag-featured">
         <div className="magArticleHead"><span>{f.tag}</span></div>
         <h2>{f.title}</h2>
         <p className="magDek">{f.dek}</p>
