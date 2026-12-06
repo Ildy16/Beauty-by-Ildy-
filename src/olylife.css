@@ -160,3 +160,16 @@
 .olyOrdDone p{font:400 14px/1.8 Montserrat,sans-serif;color:#4c5764;margin:0 0 20px}
 @media(max-width:560px){.olyOrdGrid{grid-template-columns:1fr}.olyOrdOverlay{padding:0}.olyOrdModal{min-height:100%}}
 .olyPdpPartner{font:500 12px/1.7 Montserrat,sans-serif;color:#13253b;text-align:center;margin:10px auto 0}
+/* 2027 launch reel block (Aqua Splash colour) */
+.olyAqua{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;max-width:1000px;margin:0 auto 64px;padding:clamp(22px,4vw,44px);background:linear-gradient(160deg,#d6f0f0 0%,#a9dcdd 55%,#86cfd1 100%);color:#071b33}
+.olyAquaVideo{margin:0}
+.olyAquaVideo video{display:block;width:100%;aspect-ratio:9/16;height:auto;background:#86cfd1;border-radius:4px;box-shadow:0 18px 40px rgba(7,27,51,.22);object-fit:cover}
+.olyAquaVideo figcaption{margin-top:8px;color:#20465a;font:400 11px/1.6 Montserrat,sans-serif;text-align:center}
+.olyAquaKicker{font:600 12px/1.4 Montserrat,sans-serif;letter-spacing:.28em;margin:0 0 14px;color:#071b33}
+.olyAquaText h2{font:500 clamp(36px,5vw,56px)/1.05 Montserrat,sans-serif;margin:0 0 8px;color:#071b33}
+.olyAquaSub{font:600 13px/1.5 Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin:0 0 18px;color:#071b33}
+.olyAquaText p{font:400 14px/1.8 Montserrat,sans-serif;color:#0d2a40;margin:0 0 12px}
+.olyAquaText .olyAquaDate{font-weight:600;color:#071b33}
+.olyAquaBtn{display:inline-block;margin-top:10px;padding:14px 26px;background:#071b33;color:#fff!important;font:600 12px/1 Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.olyPdp .olyAqua{margin-bottom:48px}
+@media(max-width:760px){.olyAqua{grid-template-columns:1fr;text-align:center;padding:24px 18px 30px}.olyAquaVideo{max-width:300px;margin:0 auto}}

@@ -2,6 +2,7 @@ import React from "react";
 import { ArrowLeft, Check } from "lucide-react";
 import { olyProductText, olyUi } from "./olylifeProductsI18n.js";
 import { OlyOrder } from "./olylifeOrder.jsx";
+import { OlyAquaReel } from "./olylifeAqua.jsx";
 
 // Full OlyLife product pages (#olylife/<slug>). Own editorial wording,
 // wellness and cosmetic language only – no medical or therapeutic claims.
@@ -401,6 +402,8 @@ export function OlyProductPage({ slug, lang = "hu" }) {
           <ul className="olyPdpChecks">{p.box.map((x) => <li key={x}><Check size={15} />{x}</li>)}</ul></>}
         </div>
       </header>
+
+      {slug === "galaxy-g1-max" && !tr && <OlyAquaReel withLink={false} />}
 
       {p.hook && <section className="olyPdpHook">
         <h2>{p.hook.title}</h2>
