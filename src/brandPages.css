@@ -519,3 +519,10 @@
 @media(max-width:620px){.nuskinProductDetails p{font-size:12px;line-height:1.7}.nuskinProductDetails summary{font-size:11px}}
 /* doTERRA page only: narrower translucent rail on phones so more of the video shows. */
 @media(max-width:620px){.doterraPage .topicHeroRail{width:min(50vw,200px);margin-left:18px;padding:18px 12px}.doterraPage .topicHeroRail h1{font-size:22px}}
+/* Nu Skin: official product photo on top of each card */
+.nuskinCard.hasPhoto{padding-top:0}
+.nuskinCardPhoto{margin:0 -22px 18px;aspect-ratio:4/3;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.nuskinCardPhoto img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:620px){.nuskinCardPhoto{margin:0 -20px 16px}}
+/* Phones: same narrow rail as the other content pages */
+@media(max-width:620px){.nuskinPage .topicHeroRail{width:min(50vw,200px);margin-left:18px;padding:18px 12px}.nuskinPage .topicHeroRail h1{font-size:22px}.nuskinPage .topicHeroNav a{font-size:12px;gap:8px}}

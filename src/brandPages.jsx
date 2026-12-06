@@ -2,6 +2,7 @@ import React from "react";
 import { ExternalLink } from "lucide-react";
 import "./brandPages.css";
 import {TopicHero} from './topicHero.jsx';
+import {NUSKIN_IMAGES} from './nuskinImages.js';
 import {subpageMedia} from './subpage-media.js';
 
 // Reviewed, product-specific copy; remaining catalogue entries retain their original
@@ -391,12 +392,12 @@ const nuskinGuidance=(group,name,lang)=>{
 };
 
 function BrandHero({title,lead,note,t,media}) {
-  return <TopicHero eyebrow="BEAUTY BY ILDY · BRAND EDIT" title={title} lead={lead} note={note} backLabel={t.back} videoSrc={media?.video} videoPoster={media?.poster}/>;
+  return <TopicHero eyebrow="BEAUTY BY ILDY · BRAND EDIT" title={title} lead={lead} note={note} backLabel={t.back} videoSrc={media?.video} videoPoster={media?.poster} videoSrcMobile={media?.videoMobile} videoPosterMobile={media?.posterMobile}/>;
 }
 
 export function NuSkinPage({lang="hu"}) {
   const t=copy[lang]||copy.hu;
-  return <main className="brandPage">
+  return <main className="brandPage nuskinPage">
     <BrandHero title={t.nuskinTitle} lead={t.nuskinLead} note={t.nuskinNote} t={t} media={subpageMedia.nuskin}/>
     <section className="brandPageBody">
       <div className="brandPageMeta"><span>{NUSKIN.length} {t.products}</span><small>{t.verified}</small></div><p className="brandPageNote">{t.localeNote}</p>
@@ -407,7 +408,8 @@ export function NuSkinPage({lang="hu"}) {
             {NUSKIN.filter(([,g])=>g===group).map(([name,,desc,url])=>{
               const direct=url.includes("mysite.mynuskin.com");
               const special=archivedNuSkin.has(name)||name==="ageLOC TRMe"||!direct;
-              return <article className={`brandProductCard nuskinCard ${direct&&!special?"isPurchasable":"isInfo"}`} key={name}>
+              return <article className={`brandProductCard nuskinCard ${direct&&!special?"isPurchasable":"isInfo"}${NUSKIN_IMAGES[name]?" hasPhoto":""}`} key={name}>
+                {NUSKIN_IMAGES[name]&&<figure className="nuskinCardPhoto"><img src={NUSKIN_IMAGES[name]} alt={name} loading="lazy"/></figure>}
                 <div className="brandCardTopline"><span>{localGroup(group,lang)}</span><em>{direct&&!special?t.available:t.infoOnly}</em></div>
                 <h2>{name}</h2><p>{NUSKIN_LOCALIZED_DESCRIPTIONS[name]?.[lang] || (lang==="en" ? desc : localGroupDescription(group,lang))}</p>
                 <details className="nuskinProductDetails">
