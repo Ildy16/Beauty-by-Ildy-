@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-06T07:38:51.190Z",
+  "checkedAt": "2026-12-06T17:55:45.687Z",
   "sources": [
     {
       "brand": "Nu Skin",
       "sourceUrl": "https://www.nuskin.com/hu/hu/product/ageloc-galvanic-spa",
       "reachable": true,
       "verified": false,
-      "checkedAt": "2026-12-06T07:38:51.190Z",
+      "checkedAt": "2026-12-06T17:55:45.687Z",
       "note": "No individually verified live offer on this page"
     },
     {
@@ -15,14 +15,14 @@
       "reachable": false,
       "verified": false,
       "error": "HTTP 404",
-      "checkedAt": "2026-12-06T07:38:51.190Z"
+      "checkedAt": "2026-12-06T17:55:45.687Z"
     },
     {
       "brand": "doTERRA",
       "sourceUrl": "https://www.doterra.com/ME/hu_ME/promotions-monthly-promo",
       "reachable": true,
       "verified": false,
-      "checkedAt": "2026-12-06T07:38:51.190Z",
+      "checkedAt": "2026-12-06T17:55:45.687Z",
       "note": "Current month/year not verified; no offer published"
     },
     {
@@ -30,7 +30,7 @@
       "sourceUrl": "https://www.doterra.com/ME/hu_ME/promotions",
       "reachable": true,
       "verified": false,
-      "checkedAt": "2026-12-06T07:38:51.190Z",
+      "checkedAt": "2026-12-06T17:55:45.687Z",
       "note": "Current month/year not verified; no offer published"
     }
   ],
