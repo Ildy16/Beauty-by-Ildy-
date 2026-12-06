@@ -1,0 +1,162 @@
+.olyPage{background:#f7f2e9;color:#13253b;min-height:70vh}.olyHero{padding:clamp(64px,9vw,125px) 24px 68px;text-align:center;background:linear-gradient(135deg,#0c2036,#19354b);color:#fff}.olyHero>p:first-child{font:500 10px Montserrat,sans-serif;letter-spacing:.26em;color:#d5b985}.olyHero h1{font:400 clamp(56px,10vw,112px) 'Cormorant Garamond',serif;letter-spacing:.1em;margin:12px 0}.olyGoldRule{height:1px;width:80px;background:#c7a96c;margin:18px auto}.olyLead{font:400 clamp(16px,2vw,20px) Montserrat,sans-serif;max-width:680px;margin:24px auto 0;line-height:1.7;color:#eee7da}.olyContent{max-width:1260px;padding:55px 22px 80px;margin:auto}.olyNotice{font:400 13px/1.8 Montserrat,sans-serif;color:#5a6470;text-align:center;max-width:780px;margin:0 auto 44px}.olyGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}.olyCard{background:#fffdf9;border:1px solid #e9e0d1;overflow:hidden;box-shadow:0 7px 30px #13253b0a}.olyVisual{height:220px;background:radial-gradient(ellipse at 80% 20%,#c7b18b44,transparent 48%),linear-gradient(145deg,#e7e0d4,#f7f2e9);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:22px;text-align:center}.olyVisual span{font:500 10px Montserrat,sans-serif;letter-spacing:.3em;color:#8c7552}.olyVisual strong{font:400 28px 'Cormorant Garamond',serif;color:#23354a}.olyCardBody{padding:25px}.olyCardBody small{font:500 10px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.16em;color:#a58a58}.olyCardBody h2{font:400 30px/1.1 'Cormorant Garamond',serif;margin:13px 0}.olyCardBody p{font:400 13px/1.7 Montserrat,sans-serif;color:#4c5764}.olyCardBody .olyTech{font-size:11px;color:#967a4d;margin:18px 0}.olyDisabled{display:inline-block;border:1px solid #c7b99f;padding:11px 15px;font:500 10px Montserrat,sans-serif;letter-spacing:.08em;color:#6e6c68;cursor:not-allowed}.olySource{display:block;margin-top:45px;text-align:center;color:#9a7847;font:500 12px Montserrat,sans-serif}@media(max-width:900px){.olyGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.olyGrid{grid-template-columns:1fr}.olyHero{padding:70px 18px 55px}.olyVisual{height:190px}.olyContent{padding-top:35px}}\n.olyVisual img{width:100%;height:100%;object-fit:contain;background:#fff}.olyVisual:has(img){padding:0;background:#fff}.olyVisualFallback{display:flex;flex-direction:column;align-items:center;gap:14px}.olyVisualFallback[hidden]{display:none}\n
+.olyDetails{margin:20px 0;border-top:1px solid #e4d7c1;padding-top:15px}.olyDetails summary{cursor:pointer;color:#95764a;font:600 12px/1.5 Montserrat,sans-serif;padding:8px 0}.olyDetails h3{font:500 18px/1.25 'Cormorant Garamond',serif;margin:20px 0 6px;color:#152c43}.olyDetails p{font:400 12px/1.8 Montserrat,sans-serif;margin:9px 0}.olyDetails a{font:500 11px Montserrat,sans-serif;color:#997646;display:inline-block;margin:12px 0 20px}
+
+/* Keep product photos and copy in separate, non-overlapping card regions.
+   Explicit scoped rules override older global image/card styles. */
+.olyPage .olyGrid{align-items:stretch}
+.olyPage .olyCard{display:flex;flex-direction:column;min-width:0;position:relative;isolation:isolate;overflow:hidden;background:#fffdf9}
+.olyPage .olyCard .olyVisual{box-sizing:border-box;position:relative;display:flex;align-items:center;justify-content:center;flex:0 0 auto;width:100%;height:auto;aspect-ratio:4/3;min-height:0;max-height:none;overflow:hidden;padding:18px;background:#f4f0e8}
+.olyPage .olyCard .olyVisual:has(img){padding:18px;background:#f4f0e8}
+.olyPage .olyCard .olyVisual img{position:static!important;display:block;flex:none;box-sizing:border-box;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;min-height:0!important;object-fit:contain!important;object-position:center!important;margin:0!important;transform:none!important;filter:none;opacity:1;float:none;background:transparent}
+.olyPage .olyCard .olyCardBody{box-sizing:border-box;position:relative;z-index:1;display:block;flex:1 1 auto;width:100%;min-width:0;padding:24px;background:#fffdf9;overflow-wrap:break-word}
+.olyPage .olyCard .olyCardBody h2{position:static;display:block;margin:12px 0 16px;font:400 clamp(27px,3vw,34px)/1.12 'Cormorant Garamond',serif;letter-spacing:0;color:#13253b;overflow-wrap:anywhere}
+.olyPage .olyCard .olyCardBody>p{position:static;display:block;margin:0 0 16px;line-height:1.7}
+.olyPage .olyCard .olyCardBody .olyTech{margin:16px 0 20px}
+@media(max-width:600px){.olyPage .olyCard .olyVisual{aspect-ratio:4/3}.olyPage .olyCard .olyCardBody{padding:22px 20px}.olyPage .olyCard .olyCardBody h2{font-size:31px}}
+
+/* Editorial OlyLife brand story */
+.olyPage .olyStory{max-width:1000px;margin:0 auto 62px;padding:0 8px;color:#14283c}
+.olyPage .olyStoryKicker{font:500 11px/1.6 Montserrat,sans-serif;letter-spacing:.22em;color:#a58a58;text-align:center;margin:0 0 16px}
+.olyPage .olyStory>h2{font:400 clamp(34px,5vw,60px)/1.13 'Cormorant Garamond',serif;text-align:center;margin:0 auto 15px;max-width:850px}
+.olyPage .olyStoryTagline{font:500 clamp(13px,1.7vw,16px)/1.7 Montserrat,sans-serif;color:#a18559;text-align:center;margin:0 auto 42px}
+.olyPage .olyStorySections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:50px;row-gap:32px}
+.olyPage .olyStorySection{min-width:0;border-top:1px solid #d9c9ad;padding-top:18px}
+.olyPage .olyStorySection h3{font:400 clamp(25px,3vw,34px)/1.18 'Cormorant Garamond',serif;margin:0 0 14px}
+.olyPage .olyStorySection p{font:400 13px/1.85 Montserrat,sans-serif;color:#4e5963;margin:0 0 13px}
+.olyPage .olyStoryClosing{font:500 15px/1.7 Montserrat,sans-serif;color:#92754a;text-align:center;margin:38px auto 0;max-width:680px}
+.olyPage .olyCollectionTitle{font:400 clamp(34px,5vw,52px)/1.2 'Cormorant Garamond',serif;text-align:center;margin:0 0 34px}
+@media(max-width:650px){.olyPage .olyStory{margin-bottom:46px;padding:0}.olyPage .olyStorySections{grid-template-columns:1fr;row-gap:23px}.olyPage .olyStoryTagline{margin-bottom:32px}.olyPage .olyStorySection p{font-size:13px}}
+
+/* OlyLife hero follows the existing Beauty by Ildy master design system.
+   Match the approved Beauty Tech hero lead rather than inventing page-specific sizes. */
+.olyPage .olyHero .olyLead{
+  font:300 var(--bbi-intro)/1.9 var(--bbi-font-body);
+  color:#dce3eb;
+  max-width:760px;
+  margin:24px auto 0;
+  letter-spacing:normal;
+  text-align:center;
+}
+@media(max-width:600px){
+  .olyPage .olyHero .olyLead{
+    font:300 var(--bbi-intro)/1.9 var(--bbi-font-body);
+    max-width:760px;
+    margin:24px auto 0;
+  }
+}
+
+/* Product video inside the detailed description: portrait 9:16, framed,
+   full width on phones, capped and centred on larger screens. */
+.olyVideo{margin:6px auto 18px;max-width:360px}
+.olyVideo video{display:block;width:100%;aspect-ratio:9/16;height:auto;background:#071b33;border:1px solid #e4d7c1;border-radius:2px;object-fit:cover}
+.olyVideo figcaption{margin-top:8px;color:#7a817f;font:400 11px/1.6 Montserrat,sans-serif}
+.olyInfographic{margin:6px auto 18px;max-width:420px}.olyInfographic img{display:block;width:100%;height:auto;border:1px solid #e4d7c1;border-radius:2px}.olyInfographic figcaption{margin-top:8px;color:#7a817f;font:400 11px/1.6 Montserrat,sans-serif}
+.olyPage .olyWhy{margin:58px 0 0}.olyPage .olyWhy>h2{text-align:center;margin:0 0 26px;color:#14283c}.olyPage .olyWhyGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.olyPage .olyWhyGrid article{background:#fffdf8;border:1px solid #e4d7c1;border-top:3px solid var(--bbi-gold);padding:22px 22px 20px;min-width:0}.olyPage .olyWhyGrid small{display:block;color:#95764a;font:500 9px/1.4 Montserrat,sans-serif;letter-spacing:.2em;margin-bottom:10px}.olyPage .olyWhyGrid h3{margin:0 0 10px;color:#152c43}.olyPage .olyWhyGrid p{margin:0;color:#4d5964}
+@media(max-width:650px){.olyPage .olyWhy{margin-top:40px}.olyPage .olyWhyGrid{grid-template-columns:1fr;gap:14px}.olyPage .olyWhyGrid article{padding:18px 18px 16px}}
+.olyPage .olyTechBand{margin:48px -8px 0;padding:40px 28px 34px;background:linear-gradient(135deg,#0c2036,#19354b);color:#fff}.olyPage .olyTechBand>h2{text-align:center;margin:0 0 26px;color:#fff}.olyPage .olyTechGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px}.olyPage .olyTechGrid article{border-top:1px solid rgba(213,185,133,.7);padding-top:14px;min-width:0}.olyPage .olyTechGrid strong{display:block;color:#d5b985;font:600 15px/1.2 Montserrat,sans-serif;letter-spacing:.14em;margin-bottom:6px}.olyPage .olyTechGrid h3{margin:0 0 8px;color:#fff}.olyPage .olyTechGrid p{margin:0;color:rgba(255,255,255,.82)}.olyPage .olyTechGrid p.olyTechDevices{margin-top:10px;color:#d5b985}.olyPage .olyTechDevices span{color:rgba(255,255,255,.62)}
+@media(max-width:1100px){.olyPage .olyTechGrid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}}
+@media(max-width:650px){.olyPage .olyTechBand{margin:36px 0 0;padding:30px 18px 26px}.olyPage .olyTechGrid{grid-template-columns:1fr}}
+
+
+/* OlyLife hero: narrower translucent rail so more of the video shows. */
+.olyPage .topicHeroRail{width:min(300px,26vw);padding-left:28px;padding-right:28px}
+@media(max-width:900px){.olyPage .topicHeroRail{width:min(300px,40vw)}}
+@media(max-width:620px){.olyPage .topicHeroRail{width:min(52vw,205px);padding-left:14px;padding-right:14px}}
+
+/* Card: price and link to the full product page */
+.olyPage .olyPrice{font:500 22px/1.2 'Cormorant Garamond',serif;color:#13253b;margin:4px 0 14px}
+.olyPage .olyMore{display:inline-block;margin:0 10px 10px 0;padding:11px 15px;background:#13253b;color:#fff;font:500 10px Montserrat,sans-serif;letter-spacing:.08em;text-decoration:none;border:1px solid #13253b}
+.olyPage .olyMore:hover{background:#a58a58;border-color:#a58a58}
+
+/* Full OlyLife product page (#olylife/<slug>) */
+.olyPdp{max-width:1100px;margin:0 auto;color:#13253b}
+.olyPdpBack{display:inline-flex;align-items:center;gap:8px;font:500 11px Montserrat,sans-serif;letter-spacing:.06em;color:#8c7552;text-decoration:none;margin-bottom:28px}
+.olyPdpTop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start;margin-bottom:56px}
+.olyPdpImage{background:#fff;border:1px solid #e9e0d1;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;padding:24px}
+.olyPdpImage img{max-width:100%;max-height:100%;object-fit:contain}
+.olyPdpEyebrow{font:500 10px Montserrat,sans-serif;letter-spacing:.24em;color:#a58a58;margin:0 0 12px}
+.olyPdp h1{font:400 clamp(34px,4.4vw,50px)/1.08 'Cormorant Garamond',serif;margin:0 0 10px}
+.olyPdpSubtitle{font:400 20px/1.4 'Cormorant Garamond',serif;font-style:italic;color:#4c5764;margin:0 0 18px}
+.olyPdpPrice{font:500 30px/1 'Cormorant Garamond',serif;color:#13253b;margin:0 0 20px;padding:14px 0;border-top:1px solid #e3d7c2;border-bottom:1px solid #e3d7c2}
+.olyPdpIntro,.olyPdp section>p{font:400 14px/1.85 Montserrat,sans-serif;color:#4c5764}
+.olyPdpSmallTitle{font:500 11px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a58a58;margin:22px 0 10px}
+.olyPdpChecks{list-style:none;padding:0;margin:0 0 20px}
+.olyPdpChecks li{display:flex;gap:10px;align-items:flex-start;font:400 13.5px/1.6 Montserrat,sans-serif;color:#2c3a4a;padding:5px 0}
+.olyPdpChecks svg{flex-shrink:0;margin-top:3px;color:#a58a58}
+.olyPdpHook{background:linear-gradient(135deg,#0c2036,#19354b);color:#fff;padding:clamp(28px,4vw,48px);margin-bottom:48px}
+.olyPdpHook h2{font:400 clamp(28px,3.4vw,40px)/1.15 'Cormorant Garamond',serif;margin:0 0 14px;color:#fff}
+.olyPdpHook p{font:400 14px/1.85 Montserrat,sans-serif;color:#dce3eb!important;margin:0;max-width:760px}
+.olyPdp section>h2{font:400 clamp(26px,3vw,34px)/1.15 'Cormorant Garamond',serif;margin:0 0 10px}
+.olyPdpTechs{margin-bottom:48px}
+.olyPdpTechs>div{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
+.olyPdpTechs>div>div{flex:1 1 180px;background:#fffdf9;border:1px solid #e9e0d1;padding:18px 16px}
+.olyPdpTechs strong{display:block;font:500 11px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a58a58;margin-bottom:8px}
+.olyPdpTechs p{font:400 13px/1.6 Montserrat,sans-serif;color:#4c5764;margin:0}
+.olyPdpModule{border-top:1px solid #e3d7c2;padding:34px 0 10px}
+.olyPdpLead{font:600 13px Montserrat,sans-serif!important;color:#13253b!important;margin:0 0 12px}
+.olyPdpModule h3{font:500 11px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a58a58;margin:18px 0 8px}
+.olyPdp .olyPdpNote{background:#efe7d8;padding:12px 16px;font-size:13px!important;color:#13253b!important}
+.olyPdpSpecs{border-top:1px solid #e3d7c2;padding:34px 0 20px}
+.olyPdpSpecs table{width:100%;border-collapse:collapse;margin-top:14px;background:#fffdf9;border:1px solid #e9e0d1}
+.olyPdpSpecs th,.olyPdpSpecs td{text-align:left;vertical-align:top;padding:12px 16px;border-bottom:1px solid #eee5d6;font:400 13px/1.6 Montserrat,sans-serif}
+.olyPdpSpecs th{width:32%;font-weight:600;color:#13253b}
+.olyPdpSpecs td{color:#4c5764}
+.olyPdpTwo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:26px 0}
+.olyPdpBox{background:#fffdf9;border:1px solid #e9e0d1;padding:26px}
+.olyPdpBox h2{font-size:28px!important}
+.olyPdpWarn{border-color:#d9b9a0;background:#fbf4ee}
+.olyPdpWarn ul{margin:6px 0 14px;padding-left:18px}
+.olyPdpWarn li{font:400 13px/1.6 Montserrat,sans-serif;color:#2c3a4a;padding:3px 0}
+.olyPdpWarn h3{font:500 11px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#a58a58;margin:16px 0 6px}
+.olyPdpSubs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0 18px}
+.olyPdpSubs>div{background:#fffdf9;border:1px solid #e9e0d1;padding:20px}
+.olyPdpSubs h4{font:600 13px Montserrat,sans-serif;color:#13253b;margin:0 0 8px}
+.olyPdpSubs p{font-size:13.5px!important;line-height:1.7!important}
+@media(max-width:900px){.olyPdpSubs{grid-template-columns:1fr}}
+.olyPdpWarn p{font-size:12.5px!important}
+.olyPdpDisclaimer{font:400 12px/1.7 Montserrat,sans-serif;color:#6b7480;text-align:center;max-width:760px;margin:30px auto 0}
+@media(max-width:900px){.olyPdpTechs>div>div{flex-basis:40%}}
+@media(max-width:700px){.olyPdpTop,.olyPdpTwo{grid-template-columns:1fr}.olyPdpTechs>div>div{flex-basis:100%}.olyPdpSpecs th{width:40%}}
+
+.olyPdpBenefits{background:#efe7d8;border-left:3px solid #a58a58;padding:26px 30px;margin:0 0 48px}
+.olyPdpBenefits h2{margin-top:0}
+.olyPdpBenefits .olyPdpChecks{columns:2;column-gap:40px}
+.olyPdpBenefits .olyPdpChecks li{break-inside:avoid}
+@media(max-width:700px){.olyPdpBenefits{padding:22px 18px}.olyPdpBenefits .olyPdpChecks{columns:1}}
+/* Order request */
+.olyOrdBtn{display:inline-block;background:#13253b;color:#fff;border:0;padding:15px 28px;font:500 12px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;margin:6px 0 22px}
+.olyOrdBtn:hover{background:#1f3a58}
+.olyOrdBtn:disabled{opacity:.6;cursor:wait}
+.olyOrdOverlay{position:fixed;inset:0;background:rgba(10,22,36,.55);z-index:1000;display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;padding:40px 16px}
+.olyOrdModal{position:relative;background:#fbf8f2;width:100%;max-width:640px;padding:clamp(24px,4vw,40px);box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.olyOrdClose{position:absolute;top:14px;right:14px;background:none;border:0;cursor:pointer;color:#13253b;padding:6px}
+.olyOrdModal h2{font:400 clamp(28px,4vw,36px)/1.1 'Cormorant Garamond',serif;color:#13253b;margin:0 0 16px}
+.olyOrdModal h3{font:500 11px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a58a58;margin:24px 0 10px}
+.olyOrdProduct{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-top:1px solid #e3d7c2;border-bottom:1px solid #e3d7c2;padding:12px 0;font:400 22px 'Cormorant Garamond',serif;color:#13253b}
+.olyOrdProduct strong{font-weight:500}
+.olyOrdPre{background:#efe7d8;padding:10px 14px;font:400 13px/1.6 Montserrat,sans-serif;color:#13253b;margin:12px 0 0}
+.olyOrdRow{display:flex;gap:18px;align-items:flex-end;justify-content:space-between;margin-top:14px}
+.olyOrdQty{max-width:120px}
+.olyOrdShip{display:flex;flex-direction:column;gap:6px;margin:0 0 10px;font:400 12px Montserrat,sans-serif;color:#4c5764;text-align:right}
+.olyOrdShip strong{font:600 13px Montserrat,sans-serif;color:#13253b;letter-spacing:.06em;text-transform:uppercase}
+.olyOrdInfo{background:#fff;border:1px solid #e9e0d1;border-left:3px solid #a58a58;padding:14px 16px;margin-top:16px}
+.olyOrdInfo h3{margin:0 0 6px}
+.olyOrdInfo p{font:400 12.5px/1.7 Montserrat,sans-serif;color:#4c5764;margin:0}
+.olyOrdField{display:block;margin:0 0 12px}
+.olyOrdField span{display:block;font:500 12px Montserrat,sans-serif;color:#13253b;margin-bottom:5px}
+.olyOrdField em,.olyOrdCheck em{color:#a58a58;font-style:normal}
+.olyOrdField input,.olyOrdField textarea{width:100%;box-sizing:border-box;border:1px solid #d9ccb5;background:#fff;padding:12px;font:400 15px Montserrat,sans-serif;color:#13253b;border-radius:0}
+.olyOrdField input:focus,.olyOrdField textarea:focus{outline:2px solid #a58a58;outline-offset:-1px}
+.olyOrdField small{display:block;font:400 11.5px/1.5 Montserrat,sans-serif;color:#7a6a4d;margin-top:5px}
+.olyOrdGrid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.olyOrdCheck{display:flex;gap:10px;align-items:flex-start;font:400 13px/1.5 Montserrat,sans-serif;color:#2c3a4a;margin:6px 0 14px;cursor:pointer}
+.olyOrdCheck input{margin-top:3px;width:17px;height:17px;accent-color:#13253b;flex-shrink:0}
+.olyOrdCheck a{color:#13253b;text-decoration:underline}
+.olyOrdHp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.olyOrdErr{background:#f6e3e0;color:#7a2a1f;padding:10px 14px;font:400 13px/1.5 Montserrat,sans-serif}
+.olyOrdSubmit{width:100%;margin:8px 0 0}
+.olyOrdDone{text-align:center;padding:20px 0}
+.olyOrdDone svg{color:#a58a58}
+.olyOrdDone p{font:400 14px/1.8 Montserrat,sans-serif;color:#4c5764;margin:0 0 20px}
+@media(max-width:560px){.olyOrdGrid{grid-template-columns:1fr}.olyOrdOverlay{padding:0}.olyOrdModal{min-height:100%}}
+.olyPdpPartner{font:500 12px/1.7 Montserrat,sans-serif;color:#13253b;text-align:center;margin:10px auto 0}

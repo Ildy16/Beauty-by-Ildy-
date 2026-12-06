@@ -1,0 +1,69 @@
+/* The Box and Beauty partner section, code banner and purchase routes. */
+.tbbShop{background:var(--bbi-ivory,#fbf8f1);border-bottom:1px solid var(--bbi-line,#ddd3c2);padding:46px 6vw 52px;color:var(--bbi-ink,#17232a)}
+.tbbShop>*{max-width:1100px}
+.tbbEyebrow{margin:0 0 10px;color:#9a7c45;font:600 10px/1.4 var(--bbi-font-body);letter-spacing:1.6px}
+.tbbShop h2{margin:0 0 12px;font:500 34px/1.1 var(--bbi-font-heading);color:var(--bbi-navy,#071b33)}
+.tbbLead{margin:0 0 22px;max-width:760px;font:400 13px/1.7 var(--bbi-font-body);color:var(--bbi-muted,#66737a)}
+
+.tbbBanner{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 22px;background:linear-gradient(120deg,#c7a96b 0%,#dcc28c 55%,#c7a96b 100%);color:#071b33;box-shadow:0 10px 26px rgba(122,94,40,.18)}
+.tbbBanner p{margin:0}
+.tbbBannerTitle{font:600 21px/1.2 var(--bbi-font-heading);letter-spacing:.2px}
+.tbbBannerText{margin-top:4px!important;font:500 12px/1.5 var(--bbi-font-body)}
+.tbbCode{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tbbCode strong{padding:8px 14px;background:#071b33;color:#f3e2b8;font:600 16px/1 var(--bbi-font-body);letter-spacing:1.4px;border:1px dashed rgba(243,226,184,.7)}
+.tbbCode button{display:inline-flex;align-items:center;gap:6px;padding:9px 12px;border:1px solid #071b33;background:#fbf8f1;color:#071b33;font:600 10px/1 var(--bbi-font-body);letter-spacing:.8px;text-transform:uppercase;cursor:pointer}
+.tbbCode button:hover,.tbbCode button:focus-visible{background:#071b33;color:#fbf8f1}
+
+.tbbSteps{list-style:none;margin:18px 0 30px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tbbSteps li{display:flex;align-items:flex-start;gap:10px;padding:12px 14px;background:#fff;border:1px solid var(--bbi-line,#ddd3c2);font:400 12px/1.55 var(--bbi-font-body)}
+.tbbSteps li span{flex:none;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:#071b33;color:#f3e2b8;font:600 11px/1 var(--bbi-font-body)}
+
+.tbbSearch{margin:0 0 30px}
+.tbbSearch label{display:block;margin:0 0 8px;font:600 10px/1.4 var(--bbi-font-body);letter-spacing:1.2px;text-transform:uppercase;color:var(--bbi-navy,#071b33)}
+.tbbSearchRow{display:flex;align-items:center;gap:10px;max-width:640px;background:#fff;border:1px solid rgba(170,150,115,.5);padding:0 0 0 14px}
+.tbbSearchRow svg{color:#9a7c45;flex:none}
+.tbbSearchRow input{flex:1;min-width:0;border:0;outline:0;background:transparent;padding:13px 0;font:400 13px var(--bbi-font-body);color:var(--bbi-ink,#17232a)}
+.tbbSearchRow button{display:inline-flex;align-items:center;gap:6px;align-self:stretch;padding:0 18px;border:0;background:#071b33;color:#fff;font:600 10px/1 var(--bbi-font-body);letter-spacing:1px;text-transform:uppercase;cursor:pointer}
+.tbbInlineCode{margin:8px 0 0;font:400 12px/1.5 var(--bbi-font-body);color:var(--bbi-muted,#66737a)}
+.tbbInlineCode strong{color:#071b33;background:#f3e2b8;padding:2px 7px;letter-spacing:.8px;font-weight:600}
+
+.tbbSubTitle{margin:0 0 12px;font:600 11px/1.4 var(--bbi-font-body);letter-spacing:1.4px;text-transform:uppercase;color:var(--bbi-navy,#071b33)}
+.tbbCategories{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 30px}
+.tbbCategories a{display:inline-flex;align-items:center;gap:7px;padding:10px 14px;background:#fff;border:1px solid var(--bbi-line,#ddd3c2);color:#071b33;text-decoration:none;font:500 11px/1.3 var(--bbi-font-body)}
+.tbbCategories a:hover,.tbbCategories a:focus-visible{border-color:#071b33;background:#071b33;color:#fff}
+
+.tbbFeatured{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 30px}
+.tbbFeatured a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:62px;padding:12px 16px;background:linear-gradient(125deg,#06172d 0%,#09264a 70%,#103a6a 100%);color:#fff;text-decoration:none;font:500 12px/1.3 var(--bbi-font-body);letter-spacing:1px}
+.tbbFeatured a svg{color:#c7a96b;flex:none}
+.tbbFeatured a:hover,.tbbFeatured a:focus-visible{outline:2px solid #c7a96b;outline-offset:-2px}
+.tbbFeatured a.tbbHubis{background:linear-gradient(125deg,#9a7c45 0%,#c7a96b 60%,#dcc28c 100%);color:#071b33;font-weight:600}
+.tbbFeatured a.tbbHubis svg{color:#071b33}
+
+.tbbAllBrands{display:flex;flex-wrap:wrap;gap:6px}
+.tbbAllBrands a{padding:7px 10px;border:1px solid var(--bbi-line,#ddd3c2);background:#fff;color:#33424a;text-decoration:none;font:500 10px/1.2 var(--bbi-font-body);letter-spacing:.6px}
+.tbbAllBrands a:hover,.tbbAllBrands a:focus-visible{border-color:#9a7c45;color:#071b33}
+.tbbAllCode{margin-top:14px}
+.tbbPartnerNote{margin:16px 0 0;font:400 10px/1.5 var(--bbi-font-body);color:#7c878c}
+
+.tbbBuy{margin-top:16px}
+.tbbBuyTitle{margin:0 0 10px;font:600 11px/1.4 var(--bbi-font-body);letter-spacing:1.2px;text-transform:uppercase}
+.tbbBuy a{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;background:#071b33;color:#fff;text-decoration:none;font:600 10px/1 var(--bbi-font-body);letter-spacing:1px;text-transform:uppercase}
+.tbbBuy a:hover,.tbbBuy a:focus-visible{background:#9a7c45}
+.tbbBuy.compact{margin-top:12px}
+.tbbBuy.compact a{padding:10px 14px}
+
+.tbbFinder{margin:34px 0;padding:24px;background:#fbf8f1;border:1px solid var(--bbi-line,#ddd3c2)}
+.tbbFinder h2{margin:0 0 6px;font:500 24px/1.2 var(--bbi-font-heading);color:#071b33}
+.tbbFinder>p{margin:0 0 16px;font:400 12px/1.6 var(--bbi-font-body);color:var(--bbi-muted,#66737a)}
+.tbbFinder .tbbCategories{margin-bottom:18px}
+
+@media(max-width:900px){.tbbFeatured{grid-template-columns:repeat(2,1fr)}.tbbSteps{grid-template-columns:1fr}}
+@media(max-width:620px){
+  .tbbShop{padding:34px 16px 40px}
+  .tbbShop h2{font-size:27px}
+  .tbbBanner{padding:16px}
+  .tbbBannerTitle{font-size:19px}
+  .tbbFeatured a{min-height:52px;padding:10px 12px;font-size:11px}
+  .tbbSearchRow button{padding:0 12px}
+  .tbbFinder{padding:18px 16px}
+}

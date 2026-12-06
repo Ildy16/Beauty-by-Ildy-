@@ -17,8 +17,11 @@ import { MedicubePdrnProduct } from "./product.jsx";
 import { ProductsPage, ProductDetail } from "./products.jsx";
 import { BeautyFinder } from "./beautyFinder.jsx";
 import { NuSkinPage } from "./brandPages.jsx";
+import { OlyLifePage } from "./olylife.jsx";
 import { DoterraPage } from "./doterra.jsx";
 import { MagazinePage } from "./magazine.jsx";
+import { KbeautyOffer } from "./kbeautyOffer.jsx";
+import { SolutionsVisualNav } from "./solutionsVisualNav.jsx";
 import "./styles.css";
 
 const copy = {
@@ -31,6 +34,7 @@ const copy = {
       ["HATÓANYAGOK", "ingredients"],
       ["TERMÉKEK", "products"],
       ["BEAUTY ÚTVONAL", "beauty-finder"],
+      ["OLYLIFE", "olylife"],
       ["NU SKIN", "nuskin"],
       ["ILLÓOLAJOK", "doterra"],
       ["MAGAZIN", "magazine"],
@@ -40,6 +44,7 @@ const copy = {
     sub: "Bőrápolás, innovatív technológia és wellness – kívül-belül.",
     cta: "Fedezd fel a válogatást",
     finderCta: "PRÓBÁLD KI A BEAUTY ÚTVONALAT",
+    solutionsTitle: "Megoldások",
     choose: "MIRE VAN SZÜKSÉGED?",
     needs: [
       "Ráncok & feszesség",
@@ -103,7 +108,7 @@ const copy = {
       "Innováció, minőség és valódi hozzáadott érték alapján válogatott márkák.",
     magTitle: "MAGAZIN & ÚTMUTATÓK",
     magCards: [
-      ["Hőhullámok világszerte","2026. szeptemberi metaanalízis arról, mennyire gyakoriak a menopauzális vazomotoros tünetek."],
+      ["A menopauzás hőhullámok gyakorisága","2026. szeptemberi metaanalízis arról, mennyire gyakoriak a menopauzális vazomotoros tünetek."],
       ["Exoszóma-hype után: minőségellenőrzés","Friss áttekintés arról, miért fontosabb a forrás és a standardizálás, mint maga az „exoszóma” szó."],
       ["Otthoni beauty készülékek: hol a legerősebb evidencia?","A 2026-os GRADE-alapú áttekintés különbséget tesz lézer, LED, RF és más technológiák között."],
     ],
@@ -124,6 +129,7 @@ const copy = {
       ["SOLUTIONS", "solutions"],
       ["PRODUCTS", "products"],
       ["BEAUTY FINDER", "beauty-finder"],
+      ["OLYLIFE", "olylife"],
       ["NU SKIN", "nuskin"],
       ["ESSENTIAL OILS", "doterra"],
       ["MAGAZINE", "magazine"],
@@ -133,6 +139,7 @@ const copy = {
     sub: "Skincare, innovative technology and wellness – inside and out.",
     cta: "Explore the edit",
     finderCta: "TRY THE BEAUTY FINDER",
+    solutionsTitle: "Solutions",
     choose: "WHAT DO YOU NEED?",
     needs: [
       "Wrinkles & firmness",
@@ -196,7 +203,7 @@ const copy = {
       "Brands selected for innovation, quality and meaningful added value.",
     magTitle: "MAGAZINE & GUIDES",
     magCards: [
-      ["Hot flushes worldwide","A September 2026 meta-analysis maps the global prevalence of menopausal vasomotor symptoms."],
+      ["How common are menopausal hot flashes?","A September 2026 meta-analysis maps the global prevalence of menopausal vasomotor symptoms."],
       ["After the exosome hype: quality control","A fresh review asks why source, characterisation and standardisation matter more than the fashionable keyword itself."],
       ["At-home beauty devices: where is the evidence strongest?","A 2026 GRADE-based review distinguishes laser, LED, RF and other technologies by evidence level."],
     ],
@@ -217,6 +224,7 @@ const copy = {
       ["LÖSUNGEN", "solutions"],
       ["PRODUKTE", "products"],
       ["BEAUTY FINDER", "beauty-finder"],
+      ["OLYLIFE", "olylife"],
       ["NU SKIN", "nuskin"],
       ["ÄTHERISCHE ÖLE", "doterra"],
       ["MAGAZIN", "magazine"],
@@ -226,6 +234,7 @@ const copy = {
     sub: "Hautpflege, innovative Technologie und Wellness – von innen und außen.",
     cta: "Auswahl entdecken",
     finderCta: "BEAUTY FINDER TESTEN",
+    solutionsTitle: "Lösungen",
     choose: "WAS BRAUCHST DU?",
     needs: [
       "Falten & Festigkeit",
@@ -295,7 +304,7 @@ const copy = {
       "Ausgewählte Marken mit Fokus auf Innovation, Qualität und echten Mehrwert.",
     magTitle: "MAGAZIN & GUIDES",
     magCards: [
-      ["Hitzewallungen weltweit","Eine Metaanalyse vom September 2026 untersucht die globale Häufigkeit menopausaler vasomotorischer Symptome."],
+      ["Wie häufig sind Hitzewallungen in den Wechseljahren?","Eine Metaanalyse vom September 2026 untersucht die globale Häufigkeit menopausaler vasomotorischer Symptome."],
       ["Nach dem Exosomen-Hype: Qualitätskontrolle","Ein aktueller Review zeigt, warum Quelle, Charakterisierung und Standardisierung wichtiger sind als das Trendwort allein."],
       ["Home-Beauty-Geräte: Wo ist die Evidenz am stärksten?","Ein GRADE-basierter Review von 2026 unterscheidet Laser, LED, RF und weitere Technologien nach Evidenzniveau."],
     ],
@@ -312,6 +321,7 @@ const copy = {
 const brands = {
   hu: [
     ["Nu Skin", "MÁR ELÉRHETŐ", "Beauty tech + bőrápolás + wellness"],
+    ["OlyLife", "BEMUTATÓ", "Wellness- és beauty készülékek"],
     ["doTERRA", "MÁR ELÉRHETŐ", "Illóolajok + aromás wellness"],
     ["HubisLab", "VÁLOGATOTT", "Professzionális K-beauty"],
     ["Biodance", "VÁLOGATOTT", "K-beauty + PDRN"],
@@ -325,6 +335,7 @@ const brands = {
   ],
   en: [
     ["Nu Skin", "AVAILABLE NOW", "Beauty tech + skincare + wellness"],
+    ["OlyLife", "PREVIEW", "Wellness and beauty devices"],
     ["doTERRA", "AVAILABLE NOW", "Essential oils + aromatic wellness"],
     ["HubisLab", "CURATED", "Professional K-beauty"],
     ["Biodance", "CURATED", "K-beauty + PDRN"],
@@ -338,6 +349,7 @@ const brands = {
   ],
   de: [
     ["Nu Skin", "JETZT VERFÜGBAR", "Beauty Tech + Hautpflege + Wellness"],
+    ["OlyLife", "VORSCHAU", "Wellness- und Beauty-Geräte"],
     ["doTERRA", "JETZT VERFÜGBAR", "Ätherische Öle + aromatisches Wellness"],
     ["HubisLab", "AUSGEWÄHLT", "Professionelle K-Beauty"],
     ["Biodance", "AUSGEWÄHLT", "K-Beauty + PDRN"],
@@ -388,6 +400,7 @@ function currentPage() {
       "products",
       "beauty-finder",
       "nuskin",
+      "olylife",
       "doterra",
       "magazine",
       "product-medicube-pdrn",
@@ -407,6 +420,7 @@ const seoCopy={
     longevity:["Longevity | Beauty by Ildy","Longevity, skin longevity és healthy aging témák tudományos háttérrel és reális értelmezéssel."],
     products:["Válogatott termékek | Beauty by Ildy","Gondosan válogatott bőrápolási, hajápolási és beauty termékek formula- és evidenciaszemlélettel."],
     "beauty-finder":["Beauty Útvonal | Beauty by Ildy","Személyre szabott Beauty Útvonal bőrápolási, hajápolási és beauty tech lehetőségek áttekintéséhez."],
+    olylife:["OlyLife készülékek | Beauty by Ildy","Az OlyLife wellness- és szépségápolási készülékeinek bemutatása."],
     nuskin:["Nu Skin válogatás | Beauty by Ildy","Beauty by Ildy Nu Skin és Pharmanex válogatás közvetlen hivatalos My Site vásárlási útvonalakkal."],
     doterra:["Illóolajok & aromás wellness | Beauty by Ildy","Illóolajok, aromás wellness és otthoni rituálék független szerkesztői válogatásban, hivatalos partneri vásárlási útvonallal."],
     magazine:["Beauty Magazin | Beauty by Ildy","Friss beauty, beauty tech, menopauza és longevity kutatások értelmezve, forrásokkal."]
@@ -419,6 +433,7 @@ const seoCopy={
     longevity:["Longevity | Beauty by Ildy","Longevity, skin longevity and healthy aging with scientific context and realistic interpretation."],
     products:["Curated Products | Beauty by Ildy","Curated skincare, haircare and beauty products reviewed through formulation and evidence."],
     "beauty-finder":["Beauty Finder | Beauty by Ildy","A personalised Beauty Finder for organising relevant skincare, haircare and beauty-tech options."],
+    olylife:["OlyLife Devices | Beauty by Ildy","OlyLife wellness and beauty device collection."],
     nuskin:["Nu Skin Edit | Beauty by Ildy","Beauty by Ildy Nu Skin and Pharmanex edit with direct official My Site purchase routes."],
     doterra:["Essential Oils & Aromatic Wellness | Beauty by Ildy","An independent editorial edit of essential oils, aromatic wellness and at-home rituals with an official partner purchase route."],
     magazine:["Beauty Magazine | Beauty by Ildy","Fresh beauty, beauty-tech, menopause and longevity research interpreted with sources."]
@@ -432,6 +447,7 @@ const seoCopy={
     longevity:["Longevity | Beauty by Ildy","Longevity, Skin Longevity und Healthy Aging mit wissenschaftlichem Kontext und realistischer Einordnung."],
     products:["Ausgewählte Produkte | Beauty by Ildy","Kuratierte Hautpflege-, Haarpflege- und Beauty-Produkte mit Fokus auf Formulierung und Evidenz."],
     "beauty-finder":["Beauty Finder | Beauty by Ildy","Ein personalisierter Beauty Finder zur Orientierung bei Hautpflege, Haarpflege und Beauty Tech."],
+    olylife:["OlyLife Geräte | Beauty by Ildy","OlyLife Wellness- und Beauty-Geräte."],
     nuskin:["Nu Skin Auswahl | Beauty by Ildy","Beauty by Ildy Nu Skin und Pharmanex Auswahl mit direkten offiziellen My-Site-Kaufwegen."],
     doterra:["Ätherische Öle & aromatisches Wellness | Beauty by Ildy","Eine unabhängige redaktionelle Auswahl zu ätherischen Ölen, aromatischem Wellness und Ritualen für zu Hause mit offiziellem Partner-Kaufweg."],
     magazine:["Beauty Magazin | Beauty by Ildy","Aktuelle Beauty-, Beauty-Tech-, Menopause- und Longevity-Forschung eingeordnet und mit Quellen."]
@@ -491,7 +507,9 @@ function App() {
   let content;
   if (legal) content = <LegalPage lang={lang} type={legal} />;
   else if (page === "solutions") content = (
-    <main className="solutionsPage">
+    <main id="solutionsPage" className="solutionsPage">
+      <h1 className="visuallyHidden">{t.solutionsTitle}</h1>
+      <SolutionsVisualNav lang={lang} />
       <section className="needs">
         <p>{t.choose}</p>
         <div>
@@ -535,7 +553,7 @@ function App() {
         <h2>{t.brands}</h2><p className="brandIntro">{t.brandSub}</p>
         <div className="brandGrid">
           {brands[lang].map((b)=>{
-            const target=b[0]==="Nu Skin"?"#nuskin":b[0]==="doTERRA"?"#doterra":null;
+            const target=b[0]==="Nu Skin"?"#nuskin":b[0]==="OlyLife"?"#olylife":b[0]==="doTERRA"?"#doterra":null;
             const card=<><strong>{b[0]}</strong><small>{b[1]}</small><em>{b[2]}</em></>;
             return target?<a className="brandCardLink" href={target} key={b[0]}>{card}</a>:<div key={b[0]}>{card}</div>;
           })}
@@ -554,6 +572,7 @@ function App() {
   else if (page === "products") content = <ProductsPage lang={lang} />;
   else if (page === "beauty-finder") content = <BeautyFinder lang={lang} />;
   else if (page === "nuskin") content = <NuSkinPage lang={lang} />;
+  else if (page === "olylife") content = <OlyLifePage lang={lang} />;
   else if (page === "doterra") content = <DoterraPage lang={lang} />;
   else if (page === "magazine") content = <MagazinePage lang={lang} />;
   else if (page === "product-medicube-pdrn")
@@ -572,6 +591,7 @@ function App() {
             <p className="eyebrow">{t.eyebrow}</p>
             <h1><span className="heroTitleDesktop">{t.title}</span><span className="heroTitleMobile">{t.title.split(" / ").map((part,i)=><span key={i}>{part}</span>)}</span></h1>
             <p className="lead">{t.sub}</p>
+            <KbeautyOffer lang={lang} />
             <nav className="heroTopicNav" aria-label="Fő témák">
               {t.nav.map(([label,target]) => (
                 <a key={target} href={`#${target}`}>{label}</a>
