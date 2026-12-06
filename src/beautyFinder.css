@@ -173,3 +173,6 @@
   background:#103a6a;
   border-color:#103a6a;
 }
+.finderResultPhoto{flex:none;width:88px;height:88px;object-fit:cover;border:1px solid var(--line);background:#fff}
+.finderResultTop>div:not(.finderResultBadges){flex:1;min-width:0}
+@media(max-width:760px){.finderResultPhoto{display:block;width:96px;height:96px;margin-bottom:14px}}

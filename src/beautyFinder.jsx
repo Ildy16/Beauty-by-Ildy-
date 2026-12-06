@@ -4,6 +4,7 @@ import {products,localIngredient} from './products.jsx';
 import {goalLabels} from './finderData.js';
 import {TbbBuy,TbbFinderGoals} from './tbbShop.jsx';
 import {tbbProductUrls} from './tbb.js';
+import {productImage} from './productImages.js';
 import {recommend} from './finderEngine.js';
 import './beautyFinder.css';
 import {TopicHero} from './topicHero.jsx';
@@ -143,7 +144,7 @@ function ProductResult({item,t,lang}){
  const cautions=item.reasons.filter(x=>['medication_interaction_check','verification_pending','eye_sensitivity','fragrance_sensitivity','mechanical_irritation','retinoid_stack','sensitive_retinoid'].includes(x)&&t.reasons[x]).slice(0,2);
  const confidence=item.score>=70?'high':item.score>=45?'good':'explore';
  return <article className="finderResultCard">
-  <div className="finderResultTop"><div><small>{item.product.brand}</small><h3>{item.product.name}</h3></div><div className="finderResultBadges"><span className="finderConfidence">{t.confidence[confidence]}</span><span className={'finderStatus '+item.status.toLowerCase()}>{t.warnings[item.status]}</span></div></div>
+  <div className="finderResultTop">{productImage(item.product.slug)&&<img className="finderResultPhoto" src={productImage(item.product.slug)} alt="" loading="lazy" decoding="async"/>}<div><small>{item.product.brand}</small><h3>{item.product.name}</h3></div><div className="finderResultBadges"><span className="finderConfidence">{t.confidence[confidence]}</span><span className={'finderStatus '+item.status.toLowerCase()}>{t.warnings[item.status]}</span></div></div>
   <p className="finderWhy"><strong>{t.why}</strong> {why.map(x=>t.reasons[x]).join(' · ')||t.reasons.profile_match}</p>
   {!!cautions.length&&<div className="finderCaution"><strong>{t.attention}</strong><span>{cautions.map(x=>t.reasons[x]).join(' · ')}</span></div>}
   <div className="finderIngredients">{item.product.ingredients.slice(0,4).map(x=><span key={x}>{localIngredient(x,lang)}</span>)}</div>

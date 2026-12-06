@@ -14,7 +14,7 @@ const INCI='Water, Glycereth-26, Butylene Glycol, Caprylic/Capric Triglyceride, 
 export function MedicubePdrnProduct({lang='hu'}){
  const t=txt[lang]||txt.hu;
  return <main className="productPage">
-  <section className="productHero"><div><a className="productBack" href="#top"><ArrowLeft size={14}/>{t.back}</a><p className="productEyebrow">{t.eye}</p><p className="productBrand">{t.brand}</p><h1>{t.name}</h1><p className="productLead">{t.lead}</p></div></section>
+  <section className="productHero"><div><a className="productBack" href="#top"><ArrowLeft size={14}/>{t.back}</a><p className="productEyebrow">{t.eye}</p><p className="productBrand">{t.brand}</p><h1>{t.name}</h1><p className="productLead">{t.lead}</p></div><figure className="productHeroPhoto"><img src="/media/products/items/medicube-pdrn.webp" alt="MEDICUBE PDRN Pink Hyaluronic Moisturizing Cream"/></figure></section>
   <section className="productVerdict"><p>{t.verdict}</p><h2>{t.verdictText}</h2></section>
   <section className="productSection"><h2>{t.inside}</h2><div className="formulaCards">{formula.map(x=><article key={x}><h3>{x}</h3></article>)}</div></section>
   <section className="productScience"><AlertTriangle size={22}/><div><h2>{t.science}</h2><p>{t.scienceText}</p></div></section>
