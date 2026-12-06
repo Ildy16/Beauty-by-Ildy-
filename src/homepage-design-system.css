@@ -677,7 +677,7 @@
   display:flex;
   flex-direction:column;
   justify-content:center;
-  background:linear-gradient(180deg,rgba(9,38,74,.20),rgba(9,38,74,.30));
+  background:var(--bbi-rail);
   border-left:1px solid rgba(183,154,91,.32);
   border-right:1px solid rgba(183,154,91,.32);
   backdrop-filter:blur(2px);
@@ -703,7 +703,7 @@
     min-width:300px;
     margin-left:20px;
     padding:44px 28px 34px;
-    background:linear-gradient(180deg,rgba(9,38,74,.22),rgba(9,38,74,.34));
+    background:var(--bbi-rail);
   }
 }
 @media(max-width:620px){
@@ -730,7 +730,7 @@
     margin:0;
     padding:18px 20px 16px;
     display:block;
-    background:linear-gradient(180deg,rgba(9,38,74,.26),rgba(9,38,74,.38));
+    background:var(--bbi-rail);
     border:1px solid rgba(183,154,91,.30);
     backdrop-filter:blur(2px);
   }
@@ -946,7 +946,7 @@
     flex-direction:column;
     justify-content:flex-start;
     overflow:hidden;
-    background:linear-gradient(180deg,rgba(9,38,74,.38),rgba(9,38,74,.56));
+    background:var(--bbi-rail);
     border:0;
     border-left:1px solid rgba(183,154,91,.34);
     border-right:1px solid rgba(183,154,91,.34);

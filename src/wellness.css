@@ -87,7 +87,7 @@
   display:flex;
   flex-direction:column;
   justify-content:center;
-  background:linear-gradient(180deg,rgba(9,38,74,.58),rgba(9,38,74,.72));
+  background:var(--bbi-rail);
   border-left:1px solid rgba(183,154,91,.42);
   border-right:1px solid rgba(183,154,91,.42);
   backdrop-filter:blur(8px);
@@ -218,7 +218,7 @@
     margin-left:26px;
     padding:22px 16px;
     justify-content:flex-start;
-    background:linear-gradient(180deg,rgba(9,38,74,.46),rgba(9,38,74,.64));
+    background:var(--bbi-rail);
     backdrop-filter:blur(2px);
   }
   .wellnessTopicPanel .wellnessBack{margin-bottom:18px;font-size:9px;letter-spacing:.8px}

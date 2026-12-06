@@ -4,6 +4,8 @@
 */
 :root {
   --bbi-navy: #071b33;
+  /* Hero rail / text panel: the brand deep navy (#071b33), the same on every page. */
+  --bbi-rail: rgba(7,27,51,.94);
   --bbi-gold: #c7a96b;
   --bbi-sand: #eee8dc;
   --bbi-ivory: #fbf8f1;
