@@ -323,3 +323,6 @@ footer > div:first-child {
   .topbar nav{gap:10px}
   .topbar nav a{font-size:9.5px;letter-spacing:.4px}
 }
+/* YouTube channel link next to the e-mail address */
+.footerContact{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.footerContact .footerYoutube{display:inline-flex;align-items:center;gap:6px}

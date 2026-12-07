@@ -713,6 +713,10 @@ function App() {
         </div>
         <div className="footerContact">
           <a href="mailto:beauty@beautybyildy.com">beauty@beautybyildy.com</a>
+          <a className="footerYoutube" href="https://www.youtube.com/@BeautybyIldy" target="_blank" rel="noopener noreferrer" aria-label="YouTube: Beauty by Ildy">
+            <svg viewBox="0 0 24 17" width="15" height="11" aria-hidden="true"><rect width="24" height="17" rx="4" fill="currentColor" /><path d="M9.5 4.8v7.4l6.3-3.7z" fill="#071b33" /></svg>
+            YouTube · @BeautybyIldy
+          </a>
         </div>
         <p className="fineprint">{t.disclaimer}</p>
       </footer>
