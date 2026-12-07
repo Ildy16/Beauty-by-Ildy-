@@ -17,6 +17,11 @@ const preorder = {
     en: "Pre-order – available to order from 1 March 2027.",
     de: "Vormerkung – bestellbar ab 1. März 2027.",
   },
+  "sw-max": {
+    hu: "Előjegyzés – rendelhető 2027. március 1-jétől.",
+    en: "Pre-order – available to order from 1 March 2027.",
+    de: "Vormerkung – bestellbar ab 1. März 2027.",
+  },
 };
 
 const T = {
