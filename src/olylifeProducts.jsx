@@ -451,7 +451,7 @@ export function OlyProductPage({ slug, lang = "hu" }) {
         </div>
       </header>
 
-      {slug === "galaxy-g1-max" && !tr && <OlyAquaReel withLink={false} />}
+      {(slug === "galaxy-g1-max" || slug === "sw-max") && !tr && <OlyAquaReel slug={slug} withLink={false} />}
 
       {p.hook && <section className="olyPdpHook">
         <h2>{p.hook.title}</h2>
