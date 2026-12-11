@@ -38,3 +38,12 @@
 }
 /* Pinned feature article: gold top rule marks it as the lead story. */
 .magArticle.isFeatured{border-top:3px solid var(--bbi-gold)}
+
+/* Article photos, tips list and outro (tired eyes article, 2026-12) */
+.magFigure{margin:4px 0 22px;max-width:850px}
+.magFigure img{display:block;width:100%;height:auto;max-height:440px;object-fit:cover;object-position:center 45%;border-radius:6px}
+.magTips ul{list-style:none;padding:0;margin:0 0 14px}
+.magTips li{display:flex;gap:10px;font:400 11px/1.85 Montserrat;color:#39464d;margin:0 0 6px}
+.magTips li span{flex:0 0 auto}
+.magTipsTitle{font-weight:600!important;color:#1f2b31!important}
+.magOutro{font-weight:500!important;color:#1f2b31!important}

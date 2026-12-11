@@ -7,6 +7,35 @@ import {subpageMedia} from "./subpage-media.js";
 const ARTICLES = {
   hu: [
     {
+        "tag": "SZEMPIHENTETÉS · 2026. DECEMBER",
+        "title": "Fáradt a szemed a nap végére?",
+        "dek": "Átlagosan napi 7–9 órát töltünk képernyő előtt: telefon, laptop, tévé. Nem csoda, ha estére a szem fáradt, feszült, és nehezebb kikapcsolni. Ezt hívjuk digitális szemfáradtságnak, és ma ez az egyik leggyakoribb szemmel kapcsolatos panasz.",
+        "image": {
+            "src": "/media/magazine/faradt-szem-kek.jpg",
+            "alt": "Kék szem közelről, fénycsíkkal"
+        },
+        "body": [
+            "Miért fárad el a szem? A képernyő előtt a szem szinte megállás nélkül fókuszál, és közben jóval ritkábban pislogunk. Ehhez sokszor túl erős vagy túl gyenge fény és görnyedt testtartás is társul. Ilyenkor jelentkezhet szemszárazság, fejfájás, homályos látás, és a nyak meg a váll is megfeszülhet."
+        ],
+        "image2": {
+            "src": "/media/magazine/kepernyo-feny-szemuveg.jpg",
+            "alt": "Szemüveges arc képernyőfénnyel és számsorokkal"
+        },
+        "tipsTitle": "Néhány egyszerű szokás, ami sokat segíthet:",
+        "tips": [
+            "20-20-20 szabály: 20 percenként nézz 20 másodpercig valami 6 méternél távolabbi pontra",
+            "Pislogj tudatosan, mert képernyő előtt sokkal ritkábban pislogunk",
+            "Állítsd be a fényerőt a környezethez, és figyelj, hogy ne essen közvetlen fény a képernyőre",
+            "A monitor szemmagasságban, nagyjából 50–70 centire legyen tőled, és ülj egyenesen",
+            "Este kapcsold be az éjszakai módot, és lefekvés előtt egy órával tedd le a telefont",
+            "Adj a szemednek pár perc meleget és teljes sötétséget, ez az egyik legjobb módja az ellazulásnak",
+            "Ha a panaszok gyakran visszatérnek, érdemes szemvizsgálatra menni"
+        ],
+        "outro": "A Beauty by Ildy oldalán olyan modern eszközöket is bemutatunk, amelyek melegítéssel, masszázzsal és nyugtató programokkal segíthetnek a szem és a test ellazulásában. 🩵",
+        "cta": "SZEMPIHENTETŐ ESZKÖZ MEGTEKINTÉSE",
+        "href": "#olylife/galaxy-g1-max"
+    },
+    {
         "tag": "MENOPAUZA 40+/50+ · 2026. NOVEMBER 18.",
         "title": "Menopauza hormonok nélkül: mit ajánl az új európai szakmai állásfoglalás?",
         "dek": "A European Society of Gynecology 2026. november 18-án közzétett konszenzusdokumentuma értékeli a hőhullámok, az alvási és hangulati panaszok, valamint a hüvelyi és húgyúti tünetek hormonmentes kezelési lehetőségeit.",
@@ -147,6 +176,35 @@ const ARTICLES = {
   ],
   en: [
     {
+        "tag": "EYE RELAXATION · DECEMBER 2026",
+        "title": "Tired eyes by the end of the day?",
+        "dek": "On average we spend 7–9 hours a day in front of screens: phone, laptop, TV. No wonder our eyes feel tired and tense by the evening, and switching off becomes harder. This is called digital eye strain, and today it is one of the most common eye-related complaints.",
+        "image": {
+            "src": "/media/magazine/faradt-szem-kek.jpg",
+            "alt": "Close-up of a blue eye in a strip of light"
+        },
+        "body": [
+            "Why do eyes get tired? In front of a screen the eyes focus almost non-stop, and we blink far less often. Light that is too bright or too dim and a hunched posture often add to this. Dry eyes, headaches and blurred vision may follow, and the neck and shoulders can tense up too."
+        ],
+        "image2": {
+            "src": "/media/magazine/kepernyo-feny-szemuveg.jpg",
+            "alt": "Face with glasses lit by screen light and code"
+        },
+        "tipsTitle": "A few simple habits that can help a lot:",
+        "tips": [
+            "The 20-20-20 rule: every 20 minutes, look at something more than 6 metres (20 feet) away for 20 seconds",
+            "Blink consciously, because we blink much less in front of a screen",
+            "Match the screen brightness to your surroundings and avoid direct light falling on the screen",
+            "Keep the monitor at eye level, about 50–70 cm away, and sit upright",
+            "Switch on night mode in the evening and put your phone down an hour before bed",
+            "Give your eyes a few minutes of warmth and complete darkness, one of the best ways to relax",
+            "If the discomfort keeps coming back, it is worth having an eye examination"
+        ],
+        "outro": "On Beauty by Ildy we also present modern devices that can help the eyes and body relax with warmth, massage and soothing programmes. 🩵",
+        "cta": "VIEW THE EYE RELAXATION DEVICE",
+        "href": "#olylife/galaxy-g1-max"
+    },
+    {
         "tag": "MENOPAUSE 40+/50+ · 18 NOVEMBER 2026",
         "title": "Menopause without hormones: what does the new European consensus recommend?",
         "dek": "A European Society of Gynecology statement published on 18 November 2026 reviews evidence-based non-hormonal approaches to hot flushes, sleep and mood symptoms, and genitourinary symptoms.",
@@ -285,6 +343,35 @@ const ARTICLES = {
     }
   ],
   de: [
+    {
+        "tag": "AUGENENTSPANNUNG · DEZEMBER 2026",
+        "title": "Müde Augen am Ende des Tages?",
+        "dek": "Im Durchschnitt verbringen wir täglich 7–9 Stunden vor Bildschirmen: Handy, Laptop, Fernseher. Kein Wunder, dass die Augen abends müde und angespannt sind und das Abschalten schwerer fällt. Man spricht von digitaler Augenbelastung, heute eine der häufigsten Beschwerden rund um die Augen.",
+        "image": {
+            "src": "/media/magazine/faradt-szem-kek.jpg",
+            "alt": "Nahaufnahme eines blauen Auges im Lichtstreifen"
+        },
+        "body": [
+            "Warum ermüden die Augen? Vor dem Bildschirm fokussieren die Augen fast ununterbrochen, und wir blinzeln deutlich seltener. Hinzu kommen oft zu helles oder zu schwaches Licht und eine gebeugte Haltung. Dann können trockene Augen, Kopfschmerzen und verschwommenes Sehen auftreten, und auch Nacken und Schultern verspannen sich leicht."
+        ],
+        "image2": {
+            "src": "/media/magazine/kepernyo-feny-szemuveg.jpg",
+            "alt": "Gesicht mit Brille im Bildschirmlicht mit Zahlenreihen"
+        },
+        "tipsTitle": "Ein paar einfache Gewohnheiten, die viel bewirken können:",
+        "tips": [
+            "Die 20-20-20-Regel: Schau alle 20 Minuten 20 Sekunden lang auf einen Punkt, der mehr als 6 Meter entfernt ist",
+            "Blinzle bewusst, denn vor dem Bildschirm blinzeln wir viel seltener",
+            "Passe die Helligkeit an die Umgebung an und achte darauf, dass kein direktes Licht auf den Bildschirm fällt",
+            "Der Monitor sollte auf Augenhöhe und etwa 50–70 cm entfernt stehen, und sitz aufrecht",
+            "Schalte abends den Nachtmodus ein und leg das Handy eine Stunde vor dem Schlafengehen weg",
+            "Gönn deinen Augen ein paar Minuten Wärme und völlige Dunkelheit, eine der besten Arten zu entspannen",
+            "Wenn die Beschwerden immer wiederkehren, lohnt sich eine augenärztliche Untersuchung"
+        ],
+        "outro": "Bei Beauty by Ildy stellen wir auch moderne Geräte vor, die mit Wärme, Massage und beruhigenden Programmen helfen können, Augen und Körper zu entspannen. 🩵",
+        "cta": "ZUM AUGENENTSPANNUNGSGERÄT",
+        "href": "#olylife/galaxy-g1-max"
+    },
     {
         "tag": "MENOPAUSE 40+/50+ · 18. NOVEMBER 2026",
         "title": "Menopause ohne Hormone: Was empfiehlt die neue europäische Stellungnahme?",
@@ -478,6 +565,7 @@ const COPY={
 const MAG_CATS=["LONGEVITY","BEAUTY TECH","MENOPAUSE 40+/50+","NEW SCIENCE","TREND RADAR"];
 
 const CATEGORY_BY_INDEX=[
+  "BEAUTY TECH",      // tired eyes / screen time (2026-12)
   "MENOPAUSE 40+/50+", // 2026 ESG consensus
   "MENOPAUSE 40+/50+", // global vasomotor symptoms meta-analysis
   "NEW SCIENCE",      // exosome
@@ -525,8 +613,13 @@ export function MagazinePage({lang="hu"}){
         <div className="magArticleHead"><span>{(()=>{const label=t.cats[MAG_CATS.indexOf(a._cat)]||a._cat;return a.tag.startsWith(label)?a.tag:`${label} · ${a.tag}`;})()}</span><span>{String(i+1).padStart(2,"0")}</span></div>
         <h2>{a.title}</h2>
         <p className="magDek">{a.dek}</p>
+        {a.image&&<figure className="magFigure"><img src={a.image.src} alt={a.image.alt} loading="lazy" decoding="async"/></figure>}
         <div className="magArticleText">{a.body.map((p,idx)=><p key={idx}>{p}</p>)}</div>
-        <a className="magSource" href={a.url} target="_blank" rel="noopener noreferrer">{t.source}: {a.source}<ExternalLink size={13}/></a>
+        {a.image2&&<figure className="magFigure"><img src={a.image2.src} alt={a.image2.alt} loading="lazy" decoding="async"/></figure>}
+        {a.tips&&<div className="magArticleText magTips">{a.tipsTitle&&<p className="magTipsTitle">{a.tipsTitle}</p>}<ul>{a.tips.map((tip,idx)=><li key={idx}><span aria-hidden="true">💠</span>{tip}</li>)}</ul></div>}
+        {a.outro&&<div className="magArticleText"><p className="magOutro">{a.outro}</p></div>}
+        {a.href?<a className="magSource" href={a.href}>{a.cta} →</a>
+          :<a className="magSource" href={a.url} target="_blank" rel="noopener noreferrer">{t.source}: {a.source}<ExternalLink size={13}/></a>}
       </article>)}
     </section>
   </main>;
