@@ -2,6 +2,7 @@ import React from "react";
 import { ArrowLeft, Check } from "lucide-react";
 import { olyProductText, olyUi } from "./olylifeProductsI18n.js";
 import { OlyOrder } from "./olylifeOrder.jsx";
+import { OlyAquaReel } from "./olylifeAqua.jsx";
 
 // Full OlyLife product pages (#olylife/<slug>). Own editorial wording,
 // wellness and cosmetic language only – no medical or therapeutic claims.
@@ -332,6 +333,54 @@ export const olyProductPages = {
       ["Elérhetőség", "Várhatóan 2027. március 1-jétől"],
     ],
   },
+  "sw-max": {
+    name: "OlyLife SW-MAX",
+    image: "/media/olylife/olylife-sw-max.jpg",
+    price: "2000 USD",
+    eyebrow: "OLYLIFE · INTELLIGENS VÍZRENDSZER",
+    subtitle: "Személyre szabott víz, egy készülékben.",
+    intro: "Az SW-MAX az OlyLife intelligens, személyre szabható vízrendszere. Egyetlen készülékben ötvözi a víztisztítást, az ásványianyag-dúsítást, a hidrogénben gazdag vizet, az azonnali melegítést és az intelligens adagolást, mindezt egy összekapcsolt wellness-rendszer részeként.",
+    availability: "Várhatóan 2027. március 1-jétől rendelhető.",
+    hook: {
+      title: "Tisztább víz, a te igényeidhez igazítva",
+      text: "Az okoskarkötővel és az Otralive alkalmazással összekapcsolva az SW-MAX a felhasználói adatok alapján személyre szabottabb hidratálást támogat – így a vízfogyasztás tudatosabb része lehet az egészségtudatos életmódnak.",
+    },
+    techsTitle: "Amit tud",
+    techs: [
+      ["Víztisztítás", "Segít eltávolítani a szennyeződéseket a tisztább, jobb ízű vízért."],
+      ["Ásványianyag-dúsítás", "Ásványi anyagokkal egészíti ki a vizet a kiegyensúlyozott, jó ízért."],
+      ["Hidrogénben gazdag víz", "Hidrogénben gazdag vizet ad a napi rutinhoz."],
+      ["Azonnali melegítés", "Forró víz, amikor szükséged van rá."],
+      ["Intelligens adagolás", "A kívánt hőmérsékletű és mennyiségű vizet adja."],
+    ],
+    modules: [
+      {
+        title: "Beépített technológia",
+        lead: "Egy rendszer, sok funkció",
+        text: "",
+        list: ["fejlett víztisztítás", "ásványianyag-dúsító technológia", "hidrogénfejlesztés", "azonnali melegítés", "vezérlés alkalmazással", "okoskarkötő-kapcsolat", "fiókos szűrőcsere", "intelligens vízrendszer"],
+      },
+      {
+        title: "Okosabb, személyre szabott élmény",
+        lead: "Okoskarkötő · Otralive app · adatelemzés",
+        text: "Az SW-MAX együttműködik az okoskarkötővel és az Otralive alkalmazással. A wellness-adataid elemzése alapján a készülék az igényeidhez igazodva támogatja a hidratálásodat, és idővel egyre jobban alkalmazkodik hozzád.",
+      },
+      {
+        title: "SW-LITE vagy SW-MAX?",
+        lead: "Melyik illik hozzád?",
+        text: "Az SW-LITE (600 USD) a H Bar továbbfejlesztett utódja: hidrogénben gazdag, szűrt vizet ad otthonra vagy az irodába. Az SW-MAX (2000 USD) ennél többet tud: ásványianyag-dúsítással, azonnali melegítéssel, intelligens adagolással, appos vezérléssel és okoskarkötő-kapcsolattal teljes, személyre szabott vízrendszer.",
+        note: "Röviden: aki egyszerű, hidrogénben gazdag vizet szeretne, annak az SW-LITE; aki mindent egy készülékben, annak az SW-MAX.",
+      },
+    ],
+    specs: [
+      ["Márka", "OlyLife"],
+      ["Modell", "SW-MAX"],
+      ["Funkciók", "Víztisztítás · ásványianyag-dúsítás · hidrogénben gazdag víz · azonnali melegítés · intelligens adagolás"],
+      ["Kapcsolat", "Okoskarkötő · Otralive alkalmazás"],
+      ["Szűrőcsere", "Fiókos kialakítás"],
+      ["Elérhetőség", "Várhatóan 2027. március 1-jétől"],
+    ],
+  },
   "galaxy-g1-max": {
     name: "OlyLife Galaxy G1-MAX",
     image: "/media/olylife/olylife-galaxy-g1-max.jpg",
@@ -401,6 +450,8 @@ export function OlyProductPage({ slug, lang = "hu" }) {
           <ul className="olyPdpChecks">{p.box.map((x) => <li key={x}><Check size={15} />{x}</li>)}</ul></>}
         </div>
       </header>
+
+      {(slug === "galaxy-g1-max" || slug === "sw-max") && !tr && <OlyAquaReel slug={slug} withLink={false} />}
 
       {p.hook && <section className="olyPdpHook">
         <h2>{p.hook.title}</h2>

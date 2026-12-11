@@ -61,3 +61,7 @@
 @media(max-width:1180px){.formulaCards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){.formulaCards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.productScience{margin:0 20px 40px;padding:26px 22px;grid-template-columns:1fr;gap:12px}.productBuy{margin:0 20px 40px;padding:24px 22px}.formulaCards{grid-template-columns:1fr}}
+
+.productHeroPhoto{margin:0;align-self:center;justify-self:end;width:100%;max-width:340px;aspect-ratio:1/1;background:#fff;border:1px solid rgba(183,154,91,.42);overflow:hidden}.productHeroPhoto img{display:block;width:100%;height:100%;object-fit:cover}@media(max-width:760px){.productHeroPhoto{justify-self:start;max-width:240px}}
+.productPage .productHero:has(.productHeroPhoto){display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,340px);gap:48px;align-items:center}
+@media(max-width:760px){.productPage .productHero:has(.productHeroPhoto){grid-template-columns:1fr;gap:26px}}

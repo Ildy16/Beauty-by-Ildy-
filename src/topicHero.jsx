@@ -26,11 +26,15 @@ export function TopicHero({
   images=[],
   videoSrc=null,
   videoPoster=null,
+  videoSrcMobile=null,
+  videoPosterMobile=null,
   items=[],
   ariaLabel="Témák",
   navSize="regular",
   children
 }){
+  const phone=Boolean(videoSrcMobile)&&typeof window!=="undefined"&&window.matchMedia?.("(max-width: 620px)").matches;
+  if(phone){videoSrc=videoSrcMobile;videoPoster=videoPosterMobile||videoPoster;}
   const [active,setActive]=useState(0);
   const [videoFailed,setVideoFailed]=useState(false);
   const reduceMotion=usePrefersReducedMotion();
@@ -53,9 +57,9 @@ export function TopicHero({
   },[images.length,showVideo,reduceMotion]);
 
   const medialess=!showVideo&&images.length===0;
-  return <section className={"topicHero"+(medialess?" isMedialess":"")} aria-label={title}>
+  return <section className={"topicHero"+(medialess?" isMedialess":"")+(phone?" hasPhoneVideo":"")} aria-label={title}>
     {showVideo&&<>
-      <video className="topicHeroVideo" autoPlay muted loop playsInline preload="metadata" poster={videoPoster||images[0]||undefined} aria-hidden="true" onError={()=>setVideoFailed(true)}>
+      <video key={videoSrc} className="topicHeroVideo" autoPlay muted loop playsInline preload="metadata" poster={videoPoster||images[0]||undefined} aria-hidden="true" onError={()=>setVideoFailed(true)}>
         <source src={videoSrc} type="video/mp4" onError={()=>setVideoFailed(true)}/>
       </video>
       <div className="topicHeroVideoShade" aria-hidden="true"/>

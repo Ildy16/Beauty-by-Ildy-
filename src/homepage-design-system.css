@@ -677,7 +677,7 @@
   display:flex;
   flex-direction:column;
   justify-content:center;
-  background:linear-gradient(180deg,rgba(9,38,74,.20),rgba(9,38,74,.30));
+  background:var(--bbi-rail);
   border-left:1px solid rgba(183,154,91,.32);
   border-right:1px solid rgba(183,154,91,.32);
   backdrop-filter:blur(2px);
@@ -703,7 +703,7 @@
     min-width:300px;
     margin-left:20px;
     padding:44px 28px 34px;
-    background:linear-gradient(180deg,rgba(9,38,74,.22),rgba(9,38,74,.34));
+    background:var(--bbi-rail);
   }
 }
 @media(max-width:620px){
@@ -730,7 +730,7 @@
     margin:0;
     padding:18px 20px 16px;
     display:block;
-    background:linear-gradient(180deg,rgba(9,38,74,.26),rgba(9,38,74,.38));
+    background:var(--bbi-rail);
     border:1px solid rgba(183,154,91,.30);
     backdrop-filter:blur(2px);
   }
@@ -935,18 +935,18 @@
     left:auto;
     right:auto;
     box-sizing:border-box;
-    width:min(64vw,260px);
+    width:min(50vw,200px);
     min-width:0;
     height:auto;
     min-height:clamp(440px,62svh,540px);
     max-height:none;
-    margin:0 0 0 26px;
-    padding:26px 16px 20px;
+    margin:0 0 0 18px;
+    padding:24px 12px 18px;
     display:flex;
     flex-direction:column;
     justify-content:flex-start;
     overflow:hidden;
-    background:linear-gradient(180deg,rgba(9,38,74,.38),rgba(9,38,74,.56));
+    background:var(--bbi-rail);
     border:0;
     border-left:1px solid rgba(183,154,91,.34);
     border-right:1px solid rgba(183,154,91,.34);
@@ -963,7 +963,7 @@
   :is(main#top, main#solutionsPage) .homeVideoHero .heroContent h1{
     display:block;
     margin:0 0 12px;
-    font-size:clamp(28px,8vw,34px);
+    font-size:clamp(24px,6.6vw,28px);
     line-height:1;
   }
   :is(main#top, main#solutionsPage) .homeVideoHero .lead{

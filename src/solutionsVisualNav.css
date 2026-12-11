@@ -2,4 +2,4 @@
 .solutionsHeroNav a span{display:flex;flex-direction:column;gap:6px}
 .solutionsHeroNav a small{font-family:Montserrat,Arial,sans-serif;font-size:12px;font-weight:300;line-height:1.5;letter-spacing:0;text-transform:none;opacity:.82}
 @media(max-width:620px){.solutionsHeroNav a small{font-size:11px}}
-@media(max-width:620px){.solutionsVideoHero .topicHeroRail{width:min(50vw,200px);margin-left:18px;padding:18px 12px}.solutionsVideoHero .topicHeroNav a{font-size:12px;gap:8px}.solutionsHeroNav a small{font-size:10px;line-height:1.4}}
+@media(max-width:620px){.solutionsVideoHero .topicHeroVideo{object-position:50% center}.solutionsVideoHero .topicHeroRail{width:min(50vw,200px);margin-left:18px;padding:18px 12px}.solutionsVideoHero .topicHeroNav a{font-size:12px;gap:8px}.solutionsHeroNav a small{font-size:10px;line-height:1.4}}

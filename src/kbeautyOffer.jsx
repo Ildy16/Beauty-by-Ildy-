@@ -1,7 +1,7 @@
 import React from "react";
 import "./kbeautyOffer.css";
 
-// Korean skincare discount code at The Box and Beauty (Hungarian shop only).
+// Korean skincare discount code at The Box and Beauty.
 // One source for the homepage hero and the Products page hero.
 const offer = {
   hu: {
@@ -9,6 +9,20 @@ const offer = {
     before: "Rendelj a ",
     shop: "The Box and Beauty",
     after: " oldalán, és fizetés előtt írd be a kódot:",
+    code: "Beautyby5",
+  },
+  en: {
+    label: "KOREAN SKINCARE · 5% OFF",
+    before: "Order from ",
+    shop: "The Box and Beauty",
+    after: " and enter the code before checkout:",
+    code: "Beautyby5",
+  },
+  de: {
+    label: "KOREANISCHE HAUTPFLEGE · 5 % RABATT",
+    before: "Bestelle bei ",
+    shop: "The Box and Beauty",
+    after: " und gib vor dem Bezahlen den Code ein:",
     code: "Beautyby5",
   },
 };

@@ -5,3 +5,9 @@
 .hubiFact{min-width:0;overflow-wrap:anywhere}
 @media(max-width:1200px){.hubiFacts{grid-template-columns:repeat(2,minmax(0,1fr))}.hubiFact:nth-child(2){border-right:0}.hubiFact:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 @media(max-width:520px){.hubiFacts{grid-template-columns:1fr}.hubiFact{border-right:0;border-bottom:1px solid var(--line)}.hubiFact:last-child{border-bottom:0}}
+.hubiBuyBox{max-width:760px}
+.hubiBuyBox h2{margin:0 0 12px}
+.hubiBuyBox p{margin:0 0 18px;font:400 13px/1.7 Montserrat;color:var(--ink,#17232a)}
+.hubiCode{display:inline-block;padding:3px 9px;background:#071b33;color:#f3e2b8;font-weight:600;letter-spacing:1.2px}
+.hubiBuyLink{display:inline-block;padding:13px 20px;background:#c7a96b;color:#071b33;text-decoration:none;font:600 10px/1 Montserrat;letter-spacing:1px;text-transform:uppercase}
+.hubiBuyLink:hover,.hubiBuyLink:focus-visible{background:#071b33;color:#fff}

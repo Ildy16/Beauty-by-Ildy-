@@ -251,3 +251,5 @@
   line-height:1.5;
 }
 @media(max-width:620px){.techGuidePage .techCompare > div article h3{font-size:21px}}
+/* Beauty Tech page only: narrower translucent hero rail on phones so more of the video shows. */
+@media(max-width:620px){.techGuidePage .topicHeroRail{width:min(50vw,200px);margin-left:18px;padding:18px 12px}.techGuidePage .topicHeroRail h1{font-size:22px}.techGuidePage .topicHeroNav a{font-size:12px;gap:8px}}

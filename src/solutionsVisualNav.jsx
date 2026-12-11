@@ -34,8 +34,11 @@ const copy = {
   },
 };
 
-const VIDEO = "/media/solutions/solutions-hero.mp4";
-const POSTER = "/media/solutions/solutions-hero-poster.jpg";
+const DESKTOP = { video: "/media/solutions/solutions-hero.mp4", poster: "/media/solutions/solutions-hero-poster.jpg" };
+// Phones get their own cut: the subject of every scene sits to the right of
+// the translucent link panel instead of behind it.
+const PHONE = { video: "/media/solutions/solutions-hero-mobile.mp4", poster: "/media/solutions/solutions-hero-mobile-poster.jpg" };
+const PHONE_QUERY = "(max-width: 620px)";
 
 // Solutions page hero: one looping video (photos and the Galaxy G1-MAX clip
 // cut together) behind a navy rail with the four topic links. The page's
@@ -45,6 +48,8 @@ export function SolutionsVisualNav({ lang = "hu" }) {
   const reduceMotion =
     typeof window !== "undefined" &&
     window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  const phone = typeof window !== "undefined" && window.matchMedia?.(PHONE_QUERY).matches;
+  const { video: VIDEO, poster: POSTER } = phone ? PHONE : DESKTOP;
   return (
     <section className="topicHero solutionsVideoHero" aria-label={t.aria}>
       {reduceMotion ? (
@@ -53,7 +58,7 @@ export function SolutionsVisualNav({ lang = "hu" }) {
         </div>
       ) : (
         <>
-          <video className="topicHeroVideo" autoPlay muted loop playsInline preload="metadata" poster={POSTER} aria-hidden="true">
+          <video key={VIDEO} className="topicHeroVideo" autoPlay muted loop playsInline preload="metadata" poster={POSTER} aria-hidden="true">
             <source src={VIDEO} type="video/mp4" />
           </video>
           <div className="topicHeroVideoShade" aria-hidden="true" />

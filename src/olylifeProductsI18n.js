@@ -185,6 +185,29 @@ export const olyProductText = {
         ["Brand", "OlyLife"], ["Model", "SW-LITE"], ["Technology", "Hydrogen gas generation technology · water filter system"], ["Predecessor", "H Bar – with a larger capacity and a new design"], ["Use", "Home and office"], ["Availability", "Expected from 1 March 2027"],
       ],
     },
+    "sw-max": {
+      eyebrow: "OLYLIFE · INTELLIGENT WATER SYSTEM",
+      subtitle: "Personalised water, in one device.",
+      intro: "SW-MAX is OlyLife's intelligent, personalised water system. In a single device it combines purification, mineralisation, hydrogen-rich water, instant heating and intelligent dispensing, all as part of a connected wellness ecosystem.",
+      availability: "Expected to be available to order from 1 March 2027.",
+      hook: { title: "Cleaner water, tailored to you", text: "Connected to the Smart Bracelet and the Otralive app, SW-MAX uses your data to support more personalised hydration – making water a more mindful part of a healthy lifestyle." },
+      techsTitle: "What it can do",
+      techs: [
+        ["Purification", "Helps remove impurities for cleaner, better-tasting water."],
+        ["Mineralisation", "Adds minerals for balanced, great-tasting water."],
+        ["Hydrogen-rich water", "Delivers hydrogen-rich water as part of your daily routine."],
+        ["Instant heating", "Hot water whenever you need it."],
+        ["Intelligent dispensing", "Dispenses the right water temperature and volume for you."],
+      ],
+      modules: [
+        { title: "Technology inside", lead: "One system, many functions", text: "", list: ["advanced purification", "mineralisation technology", "hydrogen generation", "instant heating", "app control", "Smart Bracelet integration", "drawer-style filter replacement", "intelligent water system"] },
+        { title: "A smarter, more personalised experience", lead: "Smart Bracelet · Otralive app · data analysis", text: "SW-MAX works with the Smart Bracelet and the Otralive app. Based on an analysis of your wellness data, it adapts to your needs to support your hydration and keeps adapting to you over time." },
+        { title: "SW-LITE or SW-MAX?", lead: "Which one suits you?", text: "SW-LITE (600 USD) is the improved successor of the H Bar: hydrogen-rich, filtered water for home or office. SW-MAX (2000 USD) does more: with mineralisation, instant heating, intelligent dispensing, app control and Smart Bracelet connectivity it is a complete, personalised water system.", note: "In short: SW-LITE for simple hydrogen-rich water, SW-MAX for everything in one device." },
+      ],
+      specs: [
+        ["Brand", "OlyLife"], ["Model", "SW-MAX"], ["Functions", "Purification · mineralisation · hydrogen-rich water · instant heating · intelligent dispensing"], ["Connectivity", "Smart Bracelet · Otralive app"], ["Filter replacement", "Drawer-style"], ["Availability", "Expected from 1 March 2027"],
+      ],
+    },
     "galaxy-g1-max": {
       eyebrow: "OLYLIFE · EYE AREA & RELAXATION",
       subtitle: "The new-generation successor of the Galaxy G-One.",
@@ -366,6 +389,29 @@ export const olyProductText = {
       ],
       specs: [
         ["Marke", "OlyLife"], ["Modell", "SW-LITE"], ["Technologie", "Technologie zur Wasserstoffgas-Erzeugung · Wasserfiltersystem"], ["Vorgänger", "H Bar – mit größerer Kapazität und neuem Design"], ["Verwendung", "Zuhause und Büro"], ["Verfügbarkeit", "Voraussichtlich ab 1. März 2027"],
+      ],
+    },
+    "sw-max": {
+      eyebrow: "OLYLIFE · INTELLIGENTES WASSERSYSTEM",
+      subtitle: "Personalisiertes Wasser in einem Gerät.",
+      intro: "SW-MAX ist das intelligente, personalisierte Wassersystem von OlyLife. In einem einzigen Gerät vereint es Reinigung, Mineralisierung, wasserstoffreiches Wasser, sofortiges Erhitzen und intelligente Ausgabe – als Teil eines vernetzten Wellness-Ökosystems.",
+      availability: "Voraussichtlich ab 1. März 2027 bestellbar.",
+      hook: { title: "Reineres Wasser, auf dich abgestimmt", text: "Verbunden mit dem Smart Bracelet und der Otralive-App nutzt SW-MAX deine Daten, um eine individuellere Flüssigkeitszufuhr zu unterstützen – so wird Wasser ein bewussterer Teil eines gesundheitsbewussten Lebensstils." },
+      techsTitle: "Was es kann",
+      techs: [
+        ["Wasserreinigung", "Hilft, Verunreinigungen zu entfernen – für reineres, besser schmeckendes Wasser."],
+        ["Mineralisierung", "Ergänzt Mineralien für ausgewogenes, gut schmeckendes Wasser."],
+        ["Wasserstoffreiches Wasser", "Wasserstoffreiches Wasser für deine tägliche Routine."],
+        ["Sofortiges Erhitzen", "Heißes Wasser, wann immer du es brauchst."],
+        ["Intelligente Ausgabe", "Gibt Wasser in der gewünschten Temperatur und Menge aus."],
+      ],
+      modules: [
+        { title: "Eingebaute Technologie", lead: "Ein System, viele Funktionen", text: "", list: ["fortschrittliche Reinigung", "Mineralisierungstechnologie", "Wasserstofferzeugung", "sofortiges Erhitzen", "App-Steuerung", "Smart-Bracelet-Anbindung", "Filterwechsel per Schublade", "intelligentes Wassersystem"] },
+        { title: "Ein smarteres, persönlicheres Erlebnis", lead: "Smart Bracelet · Otralive-App · Datenanalyse", text: "SW-MAX arbeitet mit dem Smart Bracelet und der Otralive-App zusammen. Auf Grundlage deiner Wellness-Daten passt es sich deinen Bedürfnissen an, unterstützt deine Flüssigkeitszufuhr und stellt sich mit der Zeit immer besser auf dich ein." },
+        { title: "SW-LITE oder SW-MAX?", lead: "Welches passt zu dir?", text: "Der SW-LITE (600 USD) ist der verbesserte Nachfolger der H Bar: wasserstoffreiches, gefiltertes Wasser für Zuhause oder Büro. Der SW-MAX (2000 USD) kann mehr: Mit Mineralisierung, sofortigem Erhitzen, intelligenter Ausgabe, App-Steuerung und Smart-Bracelet-Anbindung ist er ein komplettes, personalisiertes Wassersystem.", note: "Kurz gesagt: SW-LITE für einfaches wasserstoffreiches Wasser, SW-MAX für alles in einem Gerät." },
+      ],
+      specs: [
+        ["Marke", "OlyLife"], ["Modell", "SW-MAX"], ["Funktionen", "Reinigung · Mineralisierung · wasserstoffreiches Wasser · sofortiges Erhitzen · intelligente Ausgabe"], ["Verbindung", "Smart Bracelet · Otralive-App"], ["Filterwechsel", "Schubladenprinzip"], ["Verfügbarkeit", "Voraussichtlich ab 1. März 2027"],
       ],
     },
     "galaxy-g1-max": {
