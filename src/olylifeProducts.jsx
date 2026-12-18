@@ -471,6 +471,14 @@ export function OlyProductPage({ slug, lang = "hu" }) {
       {(p.modules || []).map((m) => (
         <section className="olyPdpModule" key={m.title}>
           <h2>{m.title}</h2>
+          {slug === "tera-p90-plus" && m.title.includes("Frost Age") && lang === "hu" && (
+            <figure style={{textAlign:"center", margin:"1.5rem auto",maxWidth:"42rem",padding:"1.4rem 1rem",borderBlock:"1px solid #c5aa7866",textWrap:"balance"}}>
+              <strong style={{fontFamily:"Georgia, serif",fontSize:"clamp(1.3rem, 3vw, 1.8rem)",lineHeight:1.35}}>Mi minden fér bele 20 percbe, ha ezt az időt kizárólag önmagadra fordítod?</strong>
+              <p>Arcizomstimuláció, rádiófrekvenciás technológia és az otthoni szépségápolás új lehetőségei.</p>
+              <blockquote style={{margin:"1rem auto",font:"italic 1.2rem/1.5 Georgia, serif"}}>„Van, amit ezer szóval sem lehet igazán elmesélni. Azt személyesen kell megtapasztalni.”</blockquote>
+              <figcaption style={{letterSpacing:".06em"}}>Beauty by Ildy – Wellness Select</figcaption>
+            </figure>
+          )}
           <p className="olyPdpLead">{m.lead}</p>
           <p>{m.text}</p>
           {m.list && <h3>{m.listTitle}</h3>}
